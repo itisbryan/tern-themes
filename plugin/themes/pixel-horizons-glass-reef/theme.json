@@ -1,0 +1,14 @@
+{
+  "id": "pixel-horizons-glass-reef",
+  "name": "Glass Reef",
+  "author": "Majkey25",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/Majkey25/t3-pixel-themes/blob/main/themes/pixel-horizons-glass-reef.json",
+  "added": "2026-12-14",
+  "stars": 0,
+  "css": {
+    "dark": "dark-pixel-horizons-glass-reef.css",
+    "light": "light-pixel-horizons-glass-reef.css"
+  }
+}

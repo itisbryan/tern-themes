@@ -1,0 +1,14 @@
+{
+  "id": "blume",
+  "name": "Blume",
+  "author": "chrislaupama",
+  "about": "Soft neutral greys with five bright accents, in matching dark and light modes.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/blume/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-blume.css",
+    "light": "light-blume.css"
+  }
+}

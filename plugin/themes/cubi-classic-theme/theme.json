@@ -1,0 +1,14 @@
+{
+  "id": "cubi-classic-theme",
+  "name": "Cubi-Classic",
+  "author": "cubi-dev",
+  "about": "The Light and Classic Dark from me that I can relax my eyes for daily work",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/cubi-classic-theme/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-cubi-classic-theme.css",
+    "light": "light-cubi-classic-theme.css"
+  }
+}

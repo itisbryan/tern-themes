@@ -1,0 +1,14 @@
+{
+  "id": "living-ascii",
+  "name": "Living ASCII",
+  "author": "RobinFitzek",
+  "about": "Animated ASCII grass by yusen-dev (github.com/yusen-dev/living-ascii, MIT). Glass blur adapts to your T3 Code opacity & contrast settings — or ask your AI to tweak it.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/living-ascii/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-living-ascii.css",
+    "light": "light-living-ascii.css"
+  }
+}

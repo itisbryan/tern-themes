@@ -1,0 +1,14 @@
+{
+  "id": "bfd-agora",
+  "name": "BFD Agora",
+  "author": "black-flag-collective",
+  "about": "The team T3 theme. Every Black Flag T3 Code Nightly install applies themes/bfd-agora.json from main.",
+  "license": "See source repository",
+  "source": "https://github.com/black-flag-collective/bfd-t3-releases/blob/main/themes/bfd-agora.json",
+  "added": "2026-11-02",
+  "stars": 0,
+  "css": {
+    "dark": "dark-bfd-agora.css",
+    "light": "light-bfd-agora.css"
+  }
+}

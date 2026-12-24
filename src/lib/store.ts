@@ -63,7 +63,7 @@ function paint() {
   }, 400);
 }
 
-const FIRST_LOOKS = ["aurora-drift", "koi-pond", "sakura-night", "neon-alley", "golden-hour", "nordic-fjord", "ember-dusk", "mono-ink"];
+const FIRST_LOOKS = ["aurora-drift", "koi-pond", "sakura-night", "neon-alley", "golden-hour", "nordic-fjord", "ember-dusk", "mono-ink", "t3-clawd", "aurora-blue", "catppuccin-space-night", "nord"];
 
 function readPath(): string | null {
   const rest = location.pathname.slice(BASE.length);

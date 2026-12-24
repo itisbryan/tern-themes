@@ -1,0 +1,14 @@
+{
+  "id": "deep-sea-calm",
+  "name": "Deep Sea Calm",
+  "author": "doublezz10",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/doublezz10/t3_themes/blob/main/deep-sea-calm/theme.json",
+  "added": "2026-11-15",
+  "stars": 0,
+  "css": {
+    "dark": "dark-deep-sea-calm.css",
+    "light": "light-deep-sea-calm.css"
+  }
+}

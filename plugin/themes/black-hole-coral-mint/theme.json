@@ -1,0 +1,13 @@
+{
+  "id": "black-hole-coral-mint",
+  "name": "Black hole · coral mint",
+  "author": "JustMeArt",
+  "about": "Animated pixel-art black hole behind the chat: a coral-to-mint disk turning, dust spiralling in, lensed stars circling inside the hole.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/black-hole-coral-mint/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-black-hole-coral-mint.css"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "aura",
+  "name": "Aura",
+  "author": "inovvia",
+  "about": "based on - https://github.com/daltonmenezes/aura-theme/",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/aura/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-aura.css"
+  }
+}

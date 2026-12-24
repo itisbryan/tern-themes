@@ -1,0 +1,14 @@
+{
+  "id": "abyss",
+  "name": "Abyss",
+  "author": "kpatdev",
+  "about": "Deep-sea T3 Code theme: blue-black with a bioluminescent teal accent, plus a sunlit light mode (Shallows). No outlines, frosted panels, a teal glow rising from below, and a light streak around the message box: drifting sea colors while idle, a randomly picked sea-life palette while the agent works.",
+  "license": "See source repository",
+  "source": "https://github.com/kpatdev/t3code-themes/blob/main/themes/abyss.json",
+  "added": "2026-12-13",
+  "stars": 0,
+  "css": {
+    "dark": "dark-abyss.css",
+    "light": "light-abyss.css"
+  }
+}

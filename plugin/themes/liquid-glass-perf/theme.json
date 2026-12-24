@@ -1,0 +1,14 @@
+{
+  "id": "liquid-glass-perf",
+  "name": "liquid-glass-perf",
+  "author": "aliosvictor",
+  "about": "Comic-Tech Super NoNo theme for T3 Code — Light and Dark, zero-blur 165Hz-friendly, animated CodeNoNo companion, plus Liquid Glass Perf.",
+  "license": "See source repository",
+  "source": "https://github.com/aliosvictor/t3code-super-nono-theme/blob/main/themes/liquid-glass-perf.json",
+  "added": "2026-12-20",
+  "stars": 3,
+  "css": {
+    "dark": "dark-liquid-glass-perf.css",
+    "light": "light-liquid-glass-perf.css"
+  }
+}

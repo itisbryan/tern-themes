@@ -1,0 +1,13 @@
+{
+  "id": "yak-shave",
+  "name": "Yak Shave",
+  "author": "thejdubb02",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/thejdubb02/t3-themes/blob/main/themes/yak-shave.json",
+  "added": "2026-12-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-yak-shave.css"
+  }
+}

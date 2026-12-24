@@ -1,0 +1,14 @@
+{
+  "id": "stardew-menu",
+  "name": "星露谷 · 游戏菜单",
+  "author": "TomatoDroid",
+  "about": "Stardew Valley themes for T3 Code (海岛码头 / 游戏菜单 / 封面)",
+  "license": "See source repository",
+  "source": "https://github.com/TomatoDroid/t3code-stardew-themes/blob/main/themes/stardew-menu.json",
+  "added": "2026-11-19",
+  "stars": 0,
+  "css": {
+    "dark": "dark-stardew-menu.css",
+    "light": "light-stardew-menu.css"
+  }
+}

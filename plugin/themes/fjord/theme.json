@@ -1,0 +1,14 @@
+{
+  "id": "fjord",
+  "name": "Fjord",
+  "author": "SunkenInTime",
+  "about": "Nordic blues and glacier greys — overcast light mode, polar-night dark.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/fjord/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-fjord.css",
+    "light": "light-fjord.css"
+  }
+}

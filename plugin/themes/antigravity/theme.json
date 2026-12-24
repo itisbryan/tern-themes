@@ -1,0 +1,14 @@
+{
+  "id": "antigravity",
+  "name": "Antigravity",
+  "author": "defNickTCys",
+  "about": "Antigravity theme family (Dark/Light + High Contrast) for T3 Code",
+  "license": "MIT",
+  "source": "https://github.com/defNickTCys/antigravity-t3-theme/blob/main/src/palettes/antigravity.json",
+  "added": "2026-12-02",
+  "stars": 0,
+  "css": {
+    "dark": "dark-antigravity.css",
+    "light": "light-antigravity.css"
+  }
+}

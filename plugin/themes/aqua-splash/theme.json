@@ -1,0 +1,14 @@
+{
+  "id": "aqua-splash",
+  "name": "Aqua Splash - Pantone 2027",
+  "author": "montagnad",
+  "about": "Inspired by Pantone Aqua Splash, this theme combines refreshing turquoise accents with deep blue-black surfaces for a clean, modern, and calming dark mode experience.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/aqua-splash/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-aqua-splash.css",
+    "light": "light-aqua-splash.css"
+  }
+}

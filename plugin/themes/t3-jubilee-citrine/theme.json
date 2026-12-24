@@ -1,0 +1,14 @@
+{
+  "id": "t3-jubilee-citrine",
+  "name": "Jubilee Citrine",
+  "author": "mako-code",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/mako-code/t3code-themes/blob/main/themes/t3-jubilee-citrine.json",
+  "added": "2026-11-16",
+  "stars": 7,
+  "css": {
+    "dark": "dark-t3-jubilee-citrine.css",
+    "light": "light-t3-jubilee-citrine.css"
+  }
+}

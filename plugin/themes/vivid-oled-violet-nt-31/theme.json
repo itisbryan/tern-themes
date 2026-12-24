@@ -1,0 +1,13 @@
+{
+  "id": "vivid-oled-violet-nt-31",
+  "name": "Vivid OLED Violet NT 3.1",
+  "author": "Lomuss33",
+  "about": "Pure OLED black with vivid multi-color controls, per-project & device sidebar colors, Windows NT 3.1 square bevels, dialog title bars, and Control Panel settings.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/vivid-oled-violet-nt-31/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-vivid-oled-violet-nt-31.css"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "minimalist-color-edges",
+  "name": "Minimalist color edges",
+  "author": "rgrvlsk",
+  "about": "The sidebar does not need to be a hard-to-read mess. Status icons and labels become one bar on the row's edge, shaped by what the thread needs: full, short or dashed. Hover brings the label back.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/minimalist-color-edges/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-minimalist-color-edges.css",
+    "light": "light-minimalist-color-edges.css"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "aurora-abdurahmon27",
+  "name": "Aurora",
+  "author": "abdurahmon27",
+  "about": "My T3 Code themes, settings and keybindings (unofficial), incl. a CSS hack to put the sidebar on the right",
+  "license": "See source repository",
+  "source": "https://github.com/abdurahmon27/t3code-config/blob/main/themes/aurora.json",
+  "added": "2026-12-08",
+  "stars": 0,
+  "css": {
+    "dark": "dark-aurora-abdurahmon27.css",
+    "light": "light-aurora-abdurahmon27.css"
+  }
+}

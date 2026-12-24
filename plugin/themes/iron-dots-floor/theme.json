@@ -1,0 +1,13 @@
+{
+  "id": "iron-dots-floor",
+  "name": "Iron Dots · Floor",
+  "author": "noelrohi",
+  "about": "",
+  "license": "See source repository",
+  "source": "https://github.com/noelrohi/t3-themes/blob/main/archive/iron-dots-floor.json",
+  "added": "2026-11-15",
+  "stars": 0,
+  "css": {
+    "dark": "dark-iron-dots-floor.css"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "t3-tracing-paper",
+  "name": "Tracing Paper",
+  "author": "mako-code",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/mako-code/t3code-themes/blob/main/themes/t3-tracing-paper.json",
+  "added": "2026-11-16",
+  "stars": 7,
+  "css": {
+    "dark": "dark-t3-tracing-paper.css",
+    "light": "light-t3-tracing-paper.css"
+  }
+}

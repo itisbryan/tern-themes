@@ -1,0 +1,14 @@
+{
+  "id": "stone",
+  "name": "Stone",
+  "author": "2dubu",
+  "about": "Stone theme and injected features for T3 Code.",
+  "license": "See source repository",
+  "source": "https://github.com/2dubu/my-t3code/blob/main/stone.json",
+  "added": "2026-12-03",
+  "stars": 0,
+  "css": {
+    "dark": "dark-stone.css",
+    "light": "light-stone.css"
+  }
+}

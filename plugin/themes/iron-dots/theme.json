@@ -1,0 +1,14 @@
+{
+  "id": "iron-dots",
+  "name": "Iron Dots",
+  "author": "noelrohi",
+  "about": "",
+  "license": "See source repository",
+  "source": "https://github.com/noelrohi/t3-themes/blob/main/themes/iron-dots.json",
+  "added": "2026-11-15",
+  "stars": 0,
+  "css": {
+    "dark": "dark-iron-dots.css",
+    "light": "light-iron-dots.css"
+  }
+}

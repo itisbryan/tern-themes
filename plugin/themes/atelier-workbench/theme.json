@@ -1,0 +1,14 @@
+{
+  "id": "atelier-workbench",
+  "name": "Atelier Workbench · 砚纸精工",
+  "author": "haozhanxi-source",
+  "about": "Dual-mode (Dark & Light) editorial workbench theme for T3 Code with embedded Newsreader & IBM Plex Mono typography and procedural 2.5K archival paper wallpaper.",
+  "license": "See source repository",
+  "source": "https://github.com/haozhanxi-source/t3code-atelier-workbench/blob/main/atelier-workbench.json",
+  "added": "2026-11-23",
+  "stars": 0,
+  "css": {
+    "dark": "dark-atelier-workbench.css",
+    "light": "light-atelier-workbench.css"
+  }
+}

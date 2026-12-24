@@ -1,0 +1,13 @@
+{
+  "id": "neon-current",
+  "name": "Neon Current",
+  "author": "tiliakoos",
+  "about": "Synthwave twilight dark theme with hot-pink borders, cyan accents, and an animated retro perspective grid and horizon sun.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/neon-current/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-neon-current.css"
+  }
+}

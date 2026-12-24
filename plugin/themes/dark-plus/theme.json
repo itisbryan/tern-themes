@@ -1,0 +1,13 @@
+{
+  "id": "dark-plus",
+  "name": "Dark+",
+  "author": "juliuszsielski",
+  "about": "A faithful port of VS Code's classic Dark+ theme by Microsoft: neutral greys, the #007ACC blue accent and the original syntax colors you already know.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/dark-plus/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-dark-plus.css"
+  }
+}

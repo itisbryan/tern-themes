@@ -1,0 +1,13 @@
+{
+  "id": "omarchy-vantablack",
+  "name": "Omarchy — Vantablack",
+  "author": "Dwite",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/Dwite/awesome-t3-code-themes/blob/main/themes/omarchy-vantablack/theme.json",
+  "added": "2026-11-14",
+  "stars": 3,
+  "css": {
+    "dark": "dark-omarchy-vantablack.css"
+  }
+}

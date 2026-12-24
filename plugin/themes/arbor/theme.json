@@ -1,0 +1,14 @@
+{
+  "id": "arbor",
+  "name": "Arbor",
+  "author": "aaronvanston",
+  "about": "A theme for T3 Code: the stock look with Arbor's green and two-line thread rows in the sidebar.",
+  "license": "See source repository",
+  "source": "https://github.com/aaronvanston/t3-theme/blob/main/theme.json",
+  "added": "2026-11-15",
+  "stars": 0,
+  "css": {
+    "dark": "dark-arbor.css",
+    "light": "light-arbor.css"
+  }
+}

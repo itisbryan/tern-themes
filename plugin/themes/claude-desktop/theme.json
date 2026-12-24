@@ -1,0 +1,14 @@
+{
+  "id": "claude-desktop",
+  "name": "Claude Desktop",
+  "author": "KevinXC5",
+  "about": "Claude Desktop-inspired theme for T3 Code — warm charcoal & parchment palettes, Anthropic Serif prose, and a 6-tier flowing-laser reasoning selector.",
+  "license": "MIT",
+  "source": "https://github.com/KevinXC5/t3code-claude-desktop-theme/blob/main/claude-desktop.json",
+  "added": "2026-11-15",
+  "stars": 0,
+  "css": {
+    "dark": "dark-claude-desktop.css",
+    "light": "light-claude-desktop.css"
+  }
+}

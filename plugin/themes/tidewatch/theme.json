@@ -1,0 +1,14 @@
+{
+  "id": "tidewatch",
+  "name": "Tidewatch",
+  "author": "XelaJr",
+  "about": "Rounded ink marks on cool paper with a single orange registration point; light and dark palettes plus instrument-style CSS details.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/tidewatch/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-tidewatch.css",
+    "light": "light-tidewatch.css"
+  }
+}

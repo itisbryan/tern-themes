@@ -1,0 +1,14 @@
+{
+  "id": "meadow-day-night",
+  "name": "Meadow Day and Night",
+  "author": "niroula-kushal",
+  "about": "",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/meadow-day-night/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-meadow-day-night.css",
+    "light": "light-meadow-day-night.css"
+  }
+}

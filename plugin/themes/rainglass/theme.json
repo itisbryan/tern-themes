@@ -1,0 +1,13 @@
+{
+  "id": "rainglass",
+  "name": "Rainglass",
+  "author": "joshsaintjacque",
+  "about": "Rainglass: a calm T3 Code theme of rain on a night window that thickens while your agent works",
+  "license": "MIT",
+  "source": "https://github.com/joshsaintjacque/t3code-theme-rainglass/blob/main/rainglass.json",
+  "added": "2026-11-21",
+  "stars": 0,
+  "css": {
+    "dark": "dark-rainglass.css"
+  }
+}

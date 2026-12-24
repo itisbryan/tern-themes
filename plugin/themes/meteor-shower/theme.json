@@ -1,0 +1,13 @@
+{
+  "id": "meteor-shower",
+  "name": "Meteor Shower Lake",
+  "author": "azixxxxx",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/azixxxxx/azi-t3-themes/blob/main/themes/meteor-shower.json",
+  "added": "2026-12-10",
+  "stars": 0,
+  "css": {
+    "dark": "dark-meteor-shower.css"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "obsidian-orbit",
+  "name": "Obsidian Orbit",
+  "author": "victorcode1",
+  "about": "A dark T3 Code theme with a live particle sphere and network behind the chat.",
+  "license": "MIT",
+  "source": "https://github.com/victorcode1/obsidian-orbit/blob/main/obsidian-orbit.json",
+  "added": "2026-11-18",
+  "stars": 0,
+  "css": {
+    "dark": "dark-obsidian-orbit.css"
+  }
+}

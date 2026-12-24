@@ -1,0 +1,14 @@
+{
+  "id": "stillwater",
+  "name": "Stillwater",
+  "author": "AkiVonAkira",
+  "about": "Warm parchment text on a soft charcoal canvas, with a still teal accent. Light variant included.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/stillwater/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-stillwater.css",
+    "light": "light-stillwater.css"
+  }
+}

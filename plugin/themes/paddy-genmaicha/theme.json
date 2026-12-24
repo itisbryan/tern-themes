@@ -1,0 +1,14 @@
+{
+  "id": "paddy-genmaicha",
+  "name": "Paddy Genmaicha",
+  "author": "speerdo",
+  "about": "Ported from the P. Upright \\ Genmaicha VS Code theme by yile-ou: deep slate on sand, accented in teal",
+  "license": "See source repository",
+  "source": "https://github.com/speerdo/t3-code-themes-speerdo/blob/main/themes/paddy-genmaicha.json",
+  "added": "2026-08-27",
+  "stars": 0,
+  "css": {
+    "dark": "dark-paddy-genmaicha.css",
+    "light": "light-paddy-genmaicha.css"
+  }
+}

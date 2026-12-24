@@ -1,0 +1,13 @@
+{
+  "id": "skyglass",
+  "name": "Skyglass",
+  "author": "valenxi0",
+  "about": "A dithered comet drifting behind blue liquid glass. When your agent starts work, the comet flies off and an aurora rises from the horizon.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/skyglass/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-skyglass.css"
+  }
+}

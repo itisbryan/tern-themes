@@ -1,0 +1,13 @@
+{
+  "id": "frosted-ember",
+  "name": "Frosted Ember",
+  "author": "PranavG19",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/PranavG19/t3-frosted-theme/blob/main/frosted-ember.json",
+  "added": "2026-12-02",
+  "stars": 2,
+  "css": {
+    "dark": "dark-frosted-ember.css"
+  }
+}

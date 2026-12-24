@@ -1,0 +1,14 @@
+{
+  "id": "paddy-haze",
+  "name": "Paddy Haze",
+  "author": "speerdo",
+  "about": "Ported from the P. Upright \\ Haze VS Code theme by yile-ou: salmon on muted magenta, accented in cyan",
+  "license": "See source repository",
+  "source": "https://github.com/speerdo/t3-code-themes-speerdo/blob/main/themes/paddy-haze.json",
+  "added": "2026-08-27",
+  "stars": 0,
+  "css": {
+    "dark": "dark-paddy-haze.css",
+    "light": "light-paddy-haze.css"
+  }
+}

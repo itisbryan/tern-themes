@@ -1,0 +1,14 @@
+{
+  "id": "pixel-quest-enhanced",
+  "name": "Pixel Quest Enhanced",
+  "author": "Majkey25",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/Majkey25/t3-pixel-themes/blob/main/themes/pixel-quest-enhanced.json",
+  "added": "2026-12-14",
+  "stars": 0,
+  "css": {
+    "dark": "dark-pixel-quest-enhanced.css",
+    "light": "light-pixel-quest-enhanced.css"
+  }
+}

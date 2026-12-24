@@ -1,0 +1,13 @@
+{
+  "id": "gargantua-escuro",
+  "name": "Gargantua escuro",
+  "author": "mnribeiro",
+  "about": "Gargantua, an Interstellar inspired dark theme for T3 Code",
+  "license": "See source repository",
+  "source": "https://github.com/mnribeiro/t3code-gargantua/blob/main/gargantua-escuro.json",
+  "added": "2026-12-21",
+  "stars": 0,
+  "css": {
+    "dark": "dark-gargantua-escuro.css"
+  }
+}

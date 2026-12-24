@@ -1,0 +1,13 @@
+{
+  "id": "steel-ball-run",
+  "name": "Steel Ball Run",
+  "author": "noelrohi",
+  "about": "",
+  "license": "See source repository",
+  "source": "https://github.com/noelrohi/t3-themes/blob/main/archive/steel-ball-run.json",
+  "added": "2026-11-15",
+  "stars": 0,
+  "css": {
+    "dark": "dark-steel-ball-run.css"
+  }
+}

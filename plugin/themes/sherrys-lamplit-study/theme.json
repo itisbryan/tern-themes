@@ -1,0 +1,14 @@
+{
+  "id": "sherrys-lamplit-study",
+  "name": "Sherry's Lamplit Study",
+  "author": "EliotOK",
+  "about": "A lamplit study turns into Sherry’s writing desk with your first message. Glass chat bubbles, a tiny finch, and light and dark palettes. 非公式のファンメイド作品 · AI利用",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/sherrys-lamplit-study/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-sherrys-lamplit-study.css",
+    "light": "light-sherrys-lamplit-study.css"
+  }
+}

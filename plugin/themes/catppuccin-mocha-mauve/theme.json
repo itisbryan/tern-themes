@@ -1,0 +1,14 @@
+{
+  "id": "catppuccin-mocha-mauve",
+  "name": "Catppuccin Mocha (Mauve)",
+  "author": "ncn1issad",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/ncn1issad/t3-code/blob/main/themes/mocha/catppuccin-mocha-mauve.json",
+  "added": "2026-11-27",
+  "stars": 0,
+  "css": {
+    "dark": "dark-catppuccin-mocha-mauve.css",
+    "light": "light-catppuccin-mocha-mauve.css"
+  }
+}

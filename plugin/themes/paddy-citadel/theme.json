@@ -1,0 +1,14 @@
+{
+  "id": "paddy-citadel",
+  "name": "Paddy Citadel",
+  "author": "speerdo",
+  "about": "Ported from the P. Upright \\ Citadel VS Code theme by yile-ou: warm sand on deep teal-navy, lit by amber and neon teal",
+  "license": "See source repository",
+  "source": "https://github.com/speerdo/t3-code-themes-speerdo/blob/main/themes/paddy-citadel.json",
+  "added": "2026-08-27",
+  "stars": 0,
+  "css": {
+    "dark": "dark-paddy-citadel.css",
+    "light": "light-paddy-citadel.css"
+  }
+}

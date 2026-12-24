@@ -1,0 +1,14 @@
+{
+  "id": "islands-grove",
+  "name": "Islands · Grove",
+  "author": "dalbeck",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/dalbeck/t3-islands/blob/main/themes/islands-grove.json",
+  "added": "2026-12-21",
+  "stars": 0,
+  "css": {
+    "dark": "dark-islands-grove.css",
+    "light": "light-islands-grove.css"
+  }
+}

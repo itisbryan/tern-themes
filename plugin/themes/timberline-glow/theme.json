@@ -1,0 +1,13 @@
+{
+  "id": "timberline-glow",
+  "name": "Moonlit Timberline",
+  "author": "ArcticSlayy",
+  "about": "A snowy night-forest lodge theme for T3 Code: soft, high-contrast, 0 idle repaints",
+  "license": "See source repository",
+  "source": "https://github.com/ArcticSlayy/moonlit-timberline/blob/main/theme/timberline-glow.json",
+  "added": "2026-12-16",
+  "stars": 0,
+  "css": {
+    "dark": "dark-timberline-glow.css"
+  }
+}

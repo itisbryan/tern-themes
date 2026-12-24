@@ -1,0 +1,14 @@
+{
+  "id": "red-dragon-emperor",
+  "name": "Red Dragon Emperor",
+  "author": "Celestial-0",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/Celestial-0/t3-shades/blob/main/shades/red-dragon-emperor/theme.json",
+  "added": "2026-12-06",
+  "stars": 7,
+  "css": {
+    "dark": "dark-red-dragon-emperor.css",
+    "light": "light-red-dragon-emperor.css"
+  }
+}

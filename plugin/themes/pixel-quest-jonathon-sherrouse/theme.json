@@ -1,0 +1,13 @@
+{
+  "id": "pixel-quest-jonathon-sherrouse",
+  "name": "Pixel Quest",
+  "author": "Jonathon-Sherrouse",
+  "about": "Pixel Quest: an animated JRPG pixel-art night theme for T3 Code",
+  "license": "See source repository",
+  "source": "https://github.com/Jonathon-Sherrouse/t3code-pixel-quest/blob/main/pixel-quest.json",
+  "added": "2026-11-14",
+  "stars": 17,
+  "css": {
+    "dark": "dark-pixel-quest-jonathon-sherrouse.css"
+  }
+}

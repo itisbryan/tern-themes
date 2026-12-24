@@ -1,0 +1,14 @@
+{
+  "id": "pixel-horizons-signal-city",
+  "name": "Signal City",
+  "author": "Majkey25",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/Majkey25/t3-pixel-themes/blob/main/themes/pixel-horizons-signal-city.json",
+  "added": "2026-12-14",
+  "stars": 0,
+  "css": {
+    "dark": "dark-pixel-horizons-signal-city.css",
+    "light": "light-pixel-horizons-signal-city.css"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "irc",
+  "name": "IRC",
+  "author": "OscarGalindo",
+  "about": "",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/irc/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-irc.css"
+  }
+}

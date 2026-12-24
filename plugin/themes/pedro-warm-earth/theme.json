@@ -1,0 +1,13 @@
+{
+  "id": "pedro-warm-earth",
+  "name": "Warm Earth",
+  "author": "pedrinhopagan",
+  "about": "Tema escuro personalizado a partir de Gruvbox Medium, NieR: Automata e Ember.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/pedro-warm-earth/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-pedro-warm-earth.css"
+  }
+}

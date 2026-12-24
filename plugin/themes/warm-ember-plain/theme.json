@@ -1,0 +1,14 @@
+{
+  "id": "warm-ember-plain",
+  "name": "Warm Ember Plain",
+  "author": "kpatdev",
+  "about": "Charcoal and amber theme for T3 Code, with a light variant (Ash). No outlines, frosted panels. Plain version: the same colors with no streak, effects or glows.",
+  "license": "See source repository",
+  "source": "https://github.com/kpatdev/t3code-themes/blob/main/themes/warm-ember-plain.json",
+  "added": "2026-12-13",
+  "stars": 0,
+  "css": {
+    "dark": "dark-warm-ember-plain.css",
+    "light": "light-warm-ember-plain.css"
+  }
+}

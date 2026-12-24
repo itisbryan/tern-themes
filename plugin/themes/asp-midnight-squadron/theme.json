@@ -1,0 +1,13 @@
+{
+  "id": "asp-midnight-squadron",
+  "name": "Midnight Squadron",
+  "author": "VPDPersonal",
+  "about": "A pixel-art orbital station turns above a midnight starfield. Patrol fighters cross an Ayu-inspired dark workspace with ice-blue accents.",
+  "license": "See source repository",
+  "source": "https://github.com/VPDPersonal/Aspid.T3Code.Themes/blob/main/Midnight%20Squadron/asp-midnight-squadron.json",
+  "added": "2026-11-25",
+  "stars": 0,
+  "css": {
+    "dark": "dark-asp-midnight-squadron.css"
+  }
+}

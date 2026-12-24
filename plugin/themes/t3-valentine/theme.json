@@ -1,0 +1,14 @@
+{
+  "id": "t3-valentine",
+  "name": "Valentine",
+  "author": "mako-code",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/mako-code/t3code-themes/blob/main/themes/t3-valentine.json",
+  "added": "2026-11-16",
+  "stars": 7,
+  "css": {
+    "dark": "dark-t3-valentine.css",
+    "light": "light-t3-valentine.css"
+  }
+}

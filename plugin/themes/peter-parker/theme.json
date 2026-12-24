@@ -1,0 +1,13 @@
+{
+  "id": "peter-parker",
+  "name": "Peter Parker",
+  "author": "NMasters52",
+  "about": "Deep navy surfaces, one Spidey red driving every action, ring, cursor and hover tint, and pale blue text tuned for WCAG AA contrast.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/peter-parker/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-peter-parker.css"
+  }
+}

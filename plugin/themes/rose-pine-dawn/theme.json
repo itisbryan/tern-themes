@@ -1,0 +1,13 @@
+{
+  "id": "rose-pine-dawn",
+  "name": "Rosé Pine Dawn",
+  "author": "Williawar",
+  "about": "Rosé Pine Dawn for T3Code — warm dawn canvas, pine accents, iris chat bubbles, and a misty veil sidebar. Light-only.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/rose-pine-dawn/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "light": "light-rose-pine-dawn.css"
+  }
+}

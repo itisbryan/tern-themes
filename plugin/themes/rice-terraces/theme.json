@@ -1,0 +1,14 @@
+{
+  "id": "rice-terraces",
+  "name": "Rice Terraces",
+  "author": "niroula-kushal",
+  "about": "",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/rice-terraces/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-rice-terraces.css",
+    "light": "light-rice-terraces.css"
+  }
+}

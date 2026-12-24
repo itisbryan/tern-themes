@@ -1,0 +1,14 @@
+{
+  "id": "inkgrid",
+  "name": "Inkgrid",
+  "author": "juninaba",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/juninaba/t3code-inkgrid-theme/blob/main/inkgrid.json",
+  "added": "2026-11-26",
+  "stars": 0,
+  "css": {
+    "dark": "dark-inkgrid.css",
+    "light": "light-inkgrid.css"
+  }
+}

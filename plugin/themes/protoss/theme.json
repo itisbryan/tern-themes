@@ -1,0 +1,13 @@
+{
+  "id": "protoss",
+  "name": "Protoss",
+  "author": "zolem",
+  "about": "",
+  "license": "See source repository",
+  "source": "https://github.com/zolem/t3-themes/blob/main/themes/starcraft-protoss/theme.json",
+  "added": "2026-11-17",
+  "stars": 0,
+  "css": {
+    "dark": "dark-protoss.css"
+  }
+}

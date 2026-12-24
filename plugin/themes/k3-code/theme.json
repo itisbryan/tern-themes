@@ -1,0 +1,14 @@
+{
+  "id": "k3-code",
+  "name": "K3 Code",
+  "author": "KyrosHendrix",
+  "about": "Monochrome terminal look: near-black canvas, soft cards, quiet markdown and solid green send key.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/k3-code/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-k3-code.css",
+    "light": "light-k3-code.css"
+  }
+}

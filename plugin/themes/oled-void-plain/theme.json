@@ -1,0 +1,14 @@
+{
+  "id": "oled-void-plain",
+  "name": "OLED Void Plain",
+  "author": "kpatdev",
+  "about": "True-black T3 Code theme for OLED screens: no grain, no outlines. Plain version: the same colors with no streak, effects or glows.",
+  "license": "See source repository",
+  "source": "https://github.com/kpatdev/t3code-themes/blob/main/themes/oled-void-plain.json",
+  "added": "2026-12-13",
+  "stars": 0,
+  "css": {
+    "dark": "dark-oled-void-plain.css",
+    "light": "light-oled-void-plain.css"
+  }
+}

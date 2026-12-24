@@ -1,0 +1,14 @@
+{
+  "id": "catppuccin-macchiato-pink",
+  "name": "Catppuccin Macchiato (Pink)",
+  "author": "ncn1issad",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/ncn1issad/t3-code/blob/main/themes/macchiato/catppuccin-macchiato-pink.json",
+  "added": "2026-11-27",
+  "stars": 0,
+  "css": {
+    "dark": "dark-catppuccin-macchiato-pink.css",
+    "light": "light-catppuccin-macchiato-pink.css"
+  }
+}

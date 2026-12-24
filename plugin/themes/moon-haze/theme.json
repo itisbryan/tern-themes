@@ -1,0 +1,14 @@
+{
+  "id": "moon-haze",
+  "name": "Moon Haze",
+  "author": "mzhakuda",
+  "about": "Dusk slate to moonlit linen: a vertical haze with fine film grain.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/moon-haze/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-moon-haze.css",
+    "light": "light-moon-haze.css"
+  }
+}

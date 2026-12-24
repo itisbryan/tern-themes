@@ -1,0 +1,14 @@
+{
+  "id": "claude-warm",
+  "name": "Claude Warm",
+  "author": "ump45nose",
+  "about": "Portrait layout for T3 Code Desktop, injected from outside the app, plus a Claude-style theme",
+  "license": "MIT",
+  "source": "https://github.com/ump45nose/t3code-portrait/blob/main/theme/claude.json",
+  "added": "2026-11-23",
+  "stars": 0,
+  "css": {
+    "dark": "dark-claude-warm.css",
+    "light": "light-claude-warm.css"
+  }
+}

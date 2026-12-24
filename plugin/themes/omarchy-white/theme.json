@@ -1,0 +1,13 @@
+{
+  "id": "omarchy-white",
+  "name": "Omarchy — White",
+  "author": "Dwite",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/Dwite/awesome-t3-code-themes/blob/main/themes/omarchy-white/theme.json",
+  "added": "2026-11-14",
+  "stars": 3,
+  "css": {
+    "light": "light-omarchy-white.css"
+  }
+}

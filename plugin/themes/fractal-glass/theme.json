@@ -1,0 +1,13 @@
+{
+  "id": "fractal-glass",
+  "name": "Fractal Glass",
+  "author": "DeepExtrema",
+  "about": "Fractal Glass: the Backdrops scene by neverblinks as a T3 Code theme",
+  "license": "See source repository",
+  "source": "https://github.com/DeepExtrema/t3code-fractal-glass/blob/main/theme.json",
+  "added": "2026-11-18",
+  "stars": 0,
+  "css": {
+    "dark": "dark-fractal-glass.css"
+  }
+}

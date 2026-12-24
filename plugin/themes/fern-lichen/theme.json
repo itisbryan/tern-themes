@@ -1,0 +1,13 @@
+{
+  "id": "fern-lichen",
+  "name": "Fern Lichen",
+  "author": "tiliakoos",
+  "about": "Botanical sage-and-fern light theme with crisp forest-green text, moss surfaces, and bright lichen-lime active highlights.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/fern-lichen/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "light": "light-fern-lichen.css"
+  }
+}

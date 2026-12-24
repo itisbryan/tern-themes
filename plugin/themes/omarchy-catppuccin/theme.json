@@ -1,0 +1,13 @@
+{
+  "id": "omarchy-catppuccin",
+  "name": "Omarchy — Catppuccin",
+  "author": "Dwite",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/Dwite/awesome-t3-code-themes/blob/main/themes/omarchy-catppuccin/theme.json",
+  "added": "2026-11-14",
+  "stars": 3,
+  "css": {
+    "dark": "dark-omarchy-catppuccin.css"
+  }
+}

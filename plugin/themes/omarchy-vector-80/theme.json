@@ -1,0 +1,14 @@
+{
+  "id": "omarchy-vector-80",
+  "name": "Omarchy Vector 80",
+  "author": "DeV-433",
+  "about": "With the Omarchy Vector 80 sync hook installed, T3 Code automatically picks up your colors whenever you switch Omarchy themes. On other systems, use Vector 80.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/omarchy-vector-80/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-omarchy-vector-80.css",
+    "light": "light-omarchy-vector-80.css"
+  }
+}

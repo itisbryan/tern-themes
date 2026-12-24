@@ -1,0 +1,13 @@
+{
+  "id": "kiln",
+  "name": "Kiln",
+  "author": "pankajkgarg",
+  "about": "A calm, matte charcoal dark theme with terracotta clay accents for T3 Code",
+  "license": "MIT",
+  "source": "https://github.com/pankajkgarg/t3code-theme-kiln/blob/main/kiln.json",
+  "added": "2026-12-07",
+  "stars": 0,
+  "css": {
+    "dark": "dark-kiln.css"
+  }
+}

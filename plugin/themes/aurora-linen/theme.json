@@ -1,0 +1,14 @@
+{
+  "id": "aurora-linen",
+  "name": "Aurora Linen",
+  "author": "Alchemilla1",
+  "about": "Modern, 120fps, low-VRAM dual-variant themes for T3 Code (Aurora Blue & Aurora Linen)",
+  "license": "MIT",
+  "source": "https://github.com/Alchemilla1/t3-aurora-themes/blob/main/themes/aurora-linen.json",
+  "added": "2026-11-28",
+  "stars": 10,
+  "css": {
+    "dark": "dark-aurora-linen.css",
+    "light": "light-aurora-linen.css"
+  }
+}

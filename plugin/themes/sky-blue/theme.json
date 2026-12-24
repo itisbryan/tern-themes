@@ -1,0 +1,14 @@
+{
+  "id": "sky-blue",
+  "name": "Sky Blue",
+  "author": "michaelogunjimi",
+  "about": "Clear-sky blues on cloud white, paired with a calm midnight-navy dark mode.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/sky-blue/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-sky-blue.css",
+    "light": "light-sky-blue.css"
+  }
+}

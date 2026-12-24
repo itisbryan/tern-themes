@@ -1,0 +1,13 @@
+{
+  "id": "catppuccin-macchiato",
+  "name": "Catppuccin Macchiato",
+  "author": "carsso",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/carsso/catppuccin-t3-code/blob/main/themes/catppuccin-macchiato.json",
+  "added": "2026-12-08",
+  "stars": 0,
+  "css": {
+    "dark": "dark-catppuccin-macchiato.css"
+  }
+}

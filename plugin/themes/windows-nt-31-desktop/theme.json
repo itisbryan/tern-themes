@@ -1,0 +1,13 @@
+{
+  "id": "windows-nt-31-desktop",
+  "name": "Windows NT 3.1",
+  "author": "qpwoei0123",
+  "about": "Silver bevels, navy title bars and square corners on a teal NT desktop; alerts become silver message boxes.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/windows-nt-31-desktop/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "light": "light-windows-nt-31-desktop.css"
+  }
+}

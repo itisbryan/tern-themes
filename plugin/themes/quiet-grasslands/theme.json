@@ -1,0 +1,14 @@
+{
+  "id": "quiet-grasslands",
+  "name": "Quiet Grasslands",
+  "author": "niroula-kushal",
+  "about": "",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/quiet-grasslands/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-quiet-grasslands.css",
+    "light": "light-quiet-grasslands.css"
+  }
+}

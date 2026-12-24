@@ -1,0 +1,14 @@
+{
+  "id": "miku-afterglow",
+  "name": "Hatsune Miku · 03:39 Afterglow",
+  "author": "deeno13",
+  "about": "An unofficial Hatsune Miku theme with a midnight Tokyo skyline, a sleeping Miku on the composer, and a softer backdrop as you chat. Includes light and dark modes.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/miku-afterglow/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-miku-afterglow.css",
+    "light": "light-miku-afterglow.css"
+  }
+}

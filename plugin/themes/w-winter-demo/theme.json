@@ -1,0 +1,14 @@
+{
+  "id": "w-winter-demo",
+  "name": "W · Winter",
+  "author": "wanony",
+  "about": "",
+  "license": "See source repository",
+  "source": "https://github.com/wanony/w-t3-theme/blob/main/themes/w-winter-demo.json",
+  "added": "2026-12-20",
+  "stars": 0,
+  "css": {
+    "dark": "dark-w-winter-demo.css",
+    "light": "light-w-winter-demo.css"
+  }
+}

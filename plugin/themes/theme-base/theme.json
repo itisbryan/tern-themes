@@ -1,0 +1,13 @@
+{
+  "id": "theme-base",
+  "name": "Counter-Strike 1.6",
+  "author": "sblvitor",
+  "about": "Pixel-art Counter-Strike 1.6 fan theme for T3 Code",
+  "license": "See source repository",
+  "source": "https://github.com/sblvitor/t3-cs16-theme/blob/main/src/theme.base.json",
+  "added": "2026-11-14",
+  "stars": 0,
+  "css": {
+    "dark": "dark-theme-base.css"
+  }
+}

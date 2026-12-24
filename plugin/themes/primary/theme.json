@@ -1,0 +1,13 @@
+{
+  "id": "primary",
+  "name": "Primary",
+  "author": "joshsaintjacque",
+  "about": "Primary: a Bauhaus T3 Code theme whose circles, squares and triangles recompose while your agent works",
+  "license": "MIT",
+  "source": "https://github.com/joshsaintjacque/t3code-theme-primary/blob/main/primary.json",
+  "added": "2026-11-21",
+  "stars": 0,
+  "css": {
+    "light": "light-primary.css"
+  }
+}

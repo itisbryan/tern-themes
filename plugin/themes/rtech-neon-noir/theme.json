@@ -1,0 +1,13 @@
+{
+  "id": "rtech-neon-noir",
+  "name": "rTech · Neon Noir (Animated)",
+  "author": "rodaddy",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/rodaddy/rTech-themes/blob/main/themes/rtech-neon-noir.json",
+  "added": "2026-12-18",
+  "stars": 0,
+  "css": {
+    "dark": "dark-rtech-neon-noir.css"
+  }
+}

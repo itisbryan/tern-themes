@@ -1,0 +1,14 @@
+{
+  "id": "yorha-theme",
+  "name": "YoRHa",
+  "author": "mths-mcfs",
+  "about": "YoRHa: a NieR: Automata inspired theme for T3 Code, with light and dark variants",
+  "license": "MIT",
+  "source": "https://github.com/mths-mcfs/t3code-yorha-theme/blob/main/yorha.theme.json",
+  "added": "2026-11-14",
+  "stars": 0,
+  "css": {
+    "dark": "dark-yorha-theme.css",
+    "light": "light-yorha-theme.css"
+  }
+}

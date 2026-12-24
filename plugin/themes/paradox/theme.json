@@ -1,0 +1,14 @@
+{
+  "id": "paradox",
+  "name": "Paradox",
+  "author": "beardwhocodes",
+  "about": "Custom themes for T3 Code",
+  "license": "MIT",
+  "source": "https://github.com/beardwhocodes/t3-themes/blob/main/themes/paradox/paradox.json",
+  "added": "2026-11-16",
+  "stars": 0,
+  "css": {
+    "dark": "dark-paradox.css",
+    "light": "light-paradox.css"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "paper-wind",
+  "name": "Paper Wind",
+  "author": "Noah-Airmet",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/Noah-Airmet/windcode-theme/blob/main/themes/paper-wind.json",
+  "added": "2026-11-14",
+  "stars": 0,
+  "css": {
+    "light": "light-paper-wind.css"
+  }
+}

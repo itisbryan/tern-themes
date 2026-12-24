@@ -1,0 +1,13 @@
+{
+  "id": "rtech-space-amber",
+  "name": "rTech · Space · Amber",
+  "author": "rodaddy",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/rodaddy/rTech-themes/blob/main/themes/rtech-space-amber.json",
+  "added": "2026-12-18",
+  "stars": 0,
+  "css": {
+    "dark": "dark-rtech-space-amber.css"
+  }
+}

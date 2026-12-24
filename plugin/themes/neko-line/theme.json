@@ -1,0 +1,14 @@
+{
+  "id": "neko-line",
+  "name": "Neko Line",
+  "author": "juninaba",
+  "about": "A little orange cat watches the local train cross the bay. Moonlit indigo after dark, sea glass and cherry blossoms by day.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/neko-line/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-neko-line.css",
+    "light": "light-neko-line.css"
+  }
+}

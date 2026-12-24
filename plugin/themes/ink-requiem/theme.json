@@ -1,0 +1,14 @@
+{
+  "id": "ink-requiem",
+  "name": "Ink Requiem",
+  "author": "arvindmanikandan",
+  "about": "Teal ink, crimson accents, and bold serif typography inspired by Metaphor: ReFantazio.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/ink-requiem/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-ink-requiem.css",
+    "light": "light-ink-requiem.css"
+  }
+}

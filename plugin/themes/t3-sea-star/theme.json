@@ -1,0 +1,14 @@
+{
+  "id": "t3-sea-star",
+  "name": "Sea Star",
+  "author": "mako-code",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/mako-code/t3code-themes/blob/main/themes/t3-sea-star.json",
+  "added": "2026-11-16",
+  "stars": 7,
+  "css": {
+    "dark": "dark-t3-sea-star.css",
+    "light": "light-t3-sea-star.css"
+  }
+}

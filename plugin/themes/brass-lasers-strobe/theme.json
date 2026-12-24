@@ -1,0 +1,13 @@
+{
+  "id": "brass-lasers-strobe",
+  "name": "Brass Lasers Strobe",
+  "author": "heyoub",
+  "about": "Brass Lasers at full strobe: pure black, UV magenta, electric cyan, AAA contrast everywhere it counts.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/brass-lasers-strobe/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-brass-lasers-strobe.css"
+  }
+}

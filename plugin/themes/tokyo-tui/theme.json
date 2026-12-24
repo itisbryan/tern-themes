@@ -1,0 +1,13 @@
+{
+  "id": "tokyo-tui",
+  "name": "Tokyo TUI",
+  "author": "peerasak-u",
+  "about": "Terminal-style themes for T3 Code: monospace, square corners, pixel-dot sidebar strip",
+  "license": "MIT",
+  "source": "https://github.com/peerasak-u/t3code-themes/blob/main/themes/tokyo-tui/tokyo-tui.json",
+  "added": "2026-12-10",
+  "stars": 0,
+  "css": {
+    "dark": "dark-tokyo-tui.css"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "claude-desktop-dark",
+  "name": "Claude Desktop Dark",
+  "author": "ClickPM",
+  "about": "Warm charcoal (#21201d), parchment off-white text, and terracotta accent (#d97757) inspired by Claude Desktop dark mode.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/claude-desktop-dark/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-claude-desktop-dark.css"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "classic-steam-green",
+  "name": "Classic Steam Green",
+  "author": "Microck",
+  "about": "Muted olive greens and charcoal inspired by the classic Steam client, with a yellow-green accent.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/classic-steam-green/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-classic-steam-green.css",
+    "light": "light-classic-steam-green.css"
+  }
+}

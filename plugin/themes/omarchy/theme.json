@@ -1,0 +1,13 @@
+{
+  "id": "omarchy",
+  "name": "Omarchy",
+  "author": "andy-spike",
+  "about": "Monokai-inspired themes for T3 Code: Monokai Soft (dark and light) and Omarchy",
+  "license": "MIT",
+  "source": "https://github.com/andy-spike/t3code-themes/blob/main/themes/omarchy.json",
+  "added": "2026-11-18",
+  "stars": 0,
+  "css": {
+    "dark": "dark-omarchy.css"
+  }
+}

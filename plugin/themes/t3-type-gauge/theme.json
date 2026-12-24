@@ -1,0 +1,14 @@
+{
+  "id": "t3-type-gauge",
+  "name": "Type Gauge",
+  "author": "mako-code",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/mako-code/t3code-themes/blob/main/themes/t3-type-gauge.json",
+  "added": "2026-11-16",
+  "stars": 7,
+  "css": {
+    "dark": "dark-t3-type-gauge.css",
+    "light": "light-t3-type-gauge.css"
+  }
+}

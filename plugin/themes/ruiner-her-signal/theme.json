@@ -1,0 +1,14 @@
+{
+  "id": "ruiner-her-signal",
+  "name": "HER // RUINER SIGNAL",
+  "author": "ih8eay-toska",
+  "about": "Unofficial RUINER theme around HER: crimson HUD bars, thin red rules, big uppercase type and official HER art. SIGNAL adds a dithered sidebar, meters, brackets and a red minimap.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/ruiner-her-signal/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-ruiner-her-signal.css",
+    "light": "light-ruiner-her-signal.css"
+  }
+}

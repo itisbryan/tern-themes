@@ -1,0 +1,14 @@
+{
+  "id": "abyss-plain",
+  "name": "Abyss Plain",
+  "author": "kpatdev",
+  "about": "Deep-sea T3 Code theme: blue-black with a bioluminescent teal accent, plus a sunlit light mode (Shallows). No outlines, frosted panels. Plain version: the same colors with no streak, effects or glows.",
+  "license": "See source repository",
+  "source": "https://github.com/kpatdev/t3code-themes/blob/main/themes/abyss-plain.json",
+  "added": "2026-12-13",
+  "stars": 0,
+  "css": {
+    "dark": "dark-abyss-plain.css",
+    "light": "light-abyss-plain.css"
+  }
+}

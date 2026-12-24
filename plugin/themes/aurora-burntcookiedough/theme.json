@@ -1,0 +1,13 @@
+{
+  "id": "aurora-burntcookiedough",
+  "name": "Aurora",
+  "author": "burntcookiedough",
+  "about": "",
+  "license": "See source repository",
+  "source": "https://github.com/burntcookiedough/t3code-themes/blob/main/themes/aurora.json",
+  "added": "2026-11-16",
+  "stars": 1,
+  "css": {
+    "dark": "dark-aurora-burntcookiedough.css"
+  }
+}

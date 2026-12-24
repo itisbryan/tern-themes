@@ -1,0 +1,14 @@
+{
+  "id": "pantheon-apollo",
+  "name": "Pantheon Apollo",
+  "author": "bigot41",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/bigot41/t3-olympus/blob/main/themes/pantheon-apollo.json",
+  "added": "2026-10-21",
+  "stars": 0,
+  "css": {
+    "dark": "dark-pantheon-apollo.css",
+    "light": "light-pantheon-apollo.css"
+  }
+}

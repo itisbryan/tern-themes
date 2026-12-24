@@ -1,0 +1,13 @@
+{
+  "id": "marquee",
+  "name": "Marquee",
+  "author": "joshsaintjacque",
+  "about": "Marquee: a theatre-marquee T3 Code theme with chasing bulbs and house lights that dim while your agent works",
+  "license": "MIT",
+  "source": "https://github.com/joshsaintjacque/t3code-theme-marquee/blob/main/marquee.json",
+  "added": "2026-11-21",
+  "stars": 0,
+  "css": {
+    "dark": "dark-marquee.css"
+  }
+}

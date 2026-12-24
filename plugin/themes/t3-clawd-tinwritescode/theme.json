@@ -1,0 +1,14 @@
+{
+  "id": "t3-clawd-tinwritescode",
+  "name": "T3 Clawd",
+  "author": "tinwritescode",
+  "about": "Remix of T3 Clawd theme for T3 Code with a pixel aquarium",
+  "license": "MIT",
+  "source": "https://github.com/tinwritescode/t3-clawd-aquarium/blob/main/t3-clawd.json",
+  "added": "2026-11-15",
+  "stars": 0,
+  "css": {
+    "dark": "dark-t3-clawd-tinwritescode.css",
+    "light": "light-t3-clawd-tinwritescode.css"
+  }
+}

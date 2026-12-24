@@ -1,0 +1,13 @@
+{
+  "id": "cozy-christmas",
+  "name": "Cozy Christmas",
+  "author": "lukaspoloki",
+  "about": "Animated pixel-art living room: crackling fireplace, twinkling snowy tree, presents, a sleeping cat and snow falling outside the window.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/cozy-christmas/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-cozy-christmas.css"
+  }
+}

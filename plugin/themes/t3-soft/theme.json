@@ -1,0 +1,14 @@
+{
+  "id": "t3-soft",
+  "name": "T3 Soft",
+  "author": "vinistoisr",
+  "about": "Electro: a T3 Code theme for electrical engineers. Engineering drawings draw themselves behind your chat.",
+  "license": "MIT",
+  "source": "https://github.com/vinistoisr/electro-t3-theme/blob/main/t3-soft.json",
+  "added": "2026-11-28",
+  "stars": 0,
+  "css": {
+    "dark": "dark-t3-soft.css",
+    "light": "light-t3-soft.css"
+  }
+}

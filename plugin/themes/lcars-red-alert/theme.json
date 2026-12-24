@@ -1,0 +1,14 @@
+{
+  "id": "lcars-red-alert",
+  "name": "LCARS Red Alert",
+  "author": "peter-lewis",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/peter-lewis/t3-lcars-theme/blob/main/themes/lcars-red-alert.json",
+  "added": "2026-11-17",
+  "stars": 1,
+  "css": {
+    "dark": "dark-lcars-red-alert.css",
+    "light": "light-lcars-red-alert.css"
+  }
+}

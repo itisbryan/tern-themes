@@ -1,0 +1,13 @@
+{
+  "id": "newton-messagepad",
+  "name": "Newton MessagePad",
+  "author": "mike",
+  "about": "Sage LCD, ruled note paper, note dividers and rounded ink controls.",
+  "license": "See source repository",
+  "source": "https://github.com/mvarian/t3-classic-mac-themes/blob/main/themes/newton-messagepad.json",
+  "added": "2026-12-18",
+  "stars": 0,
+  "css": {
+    "light": "light-newton-messagepad.css"
+  }
+}

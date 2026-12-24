@@ -1,0 +1,14 @@
+{
+  "id": "paper",
+  "name": "Paper",
+  "author": "kpatdev",
+  "about": "Light-first T3 Code theme: warm paper, ink-blue accent, no outlines and no background glow, made for daytime, with a soft dark variant. A fine ink streak circles the message box: graphite while idle, a randomly picked ink while the agent works.",
+  "license": "See source repository",
+  "source": "https://github.com/kpatdev/t3code-themes/blob/main/themes/paper.json",
+  "added": "2026-12-13",
+  "stars": 0,
+  "css": {
+    "dark": "dark-paper.css",
+    "light": "light-paper.css"
+  }
+}

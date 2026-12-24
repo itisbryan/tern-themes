@@ -1,0 +1,13 @@
+{
+  "id": "dracula-parth5012",
+  "name": "Dracula",
+  "author": "parth5012",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/parth5012/t3-plugins/blob/main/themes/community/dracula.json",
+  "added": "2026-11-21",
+  "stars": 0,
+  "css": {
+    "dark": "dark-dracula-parth5012.css"
+  }
+}

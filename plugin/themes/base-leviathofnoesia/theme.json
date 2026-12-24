@@ -1,0 +1,13 @@
+{
+  "id": "base-leviathofnoesia",
+  "name": "Nov Pax · Fuchsia Mint",
+  "author": "leviathofnoesia",
+  "about": "Themes for T3 Code, starting with Nov Pax · Fuchsia Mint: a living pixel-art valley under liquid glass",
+  "license": "See source repository",
+  "source": "https://github.com/leviathofnoesia/T3Themes/blob/main/nov-pax-fuchsia-mint/nov-pax-sky/base.json",
+  "added": "2026-11-28",
+  "stars": 1,
+  "css": {
+    "dark": "dark-base-leviathofnoesia.css"
+  }
+}

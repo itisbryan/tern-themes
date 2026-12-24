@@ -1,0 +1,13 @@
+{
+  "id": "live-nordic-aurora",
+  "name": "Live Nordic Aurora Borealis",
+  "author": "parth5012",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/parth5012/t3-plugins/blob/main/themes/community/live-nordic-aurora.json",
+  "added": "2026-11-21",
+  "stars": 0,
+  "css": {
+    "dark": "dark-live-nordic-aurora.css"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "ocean-lang",
+  "name": "Ocean Lang",
+  "author": "ocean-foundation",
+  "about": "Ocean Programming Language themes and plugins for Helix, Zed, Rex, T3 Code, bat, and more.",
+  "license": "Unlicense",
+  "source": "https://github.com/ocean-foundation/ocean-plugin/blob/main/t3code/ocean-lang.json",
+  "added": "2026-11-24",
+  "stars": 2,
+  "css": {
+    "dark": "dark-ocean-lang.css",
+    "light": "light-ocean-lang.css"
+  }
+}

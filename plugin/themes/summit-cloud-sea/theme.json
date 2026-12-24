@@ -1,0 +1,13 @@
+{
+  "id": "summit-cloud-sea",
+  "name": "Summit Above Clouds",
+  "author": "azixxxxx",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/azixxxxx/azi-t3-themes/blob/main/themes/summit-cloud-sea.json",
+  "added": "2026-12-10",
+  "stars": 0,
+  "css": {
+    "dark": "dark-summit-cloud-sea.css"
+  }
+}

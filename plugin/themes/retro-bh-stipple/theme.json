@@ -1,0 +1,13 @@
+{
+  "id": "retro-bh-stipple",
+  "name": "Event Horizon · Stipple",
+  "author": "8heart-under-blade",
+  "about": "A collection of custom themes for T3 Code",
+  "license": "See source repository",
+  "source": "https://github.com/8heart-under-blade/T3code_themes/blob/main/themes/retro-bh-stipple/retro-bh-stipple.json",
+  "added": "2026-11-29",
+  "stars": 0,
+  "css": {
+    "dark": "dark-retro-bh-stipple.css"
+  }
+}

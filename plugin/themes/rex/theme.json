@@ -1,0 +1,14 @@
+{
+  "id": "rex",
+  "name": "Rex",
+  "author": "KevinXC5",
+  "about": "Rex Terminal-inspired theme for T3 Code — obsidian shell, 12px rounded inset workspace pane, Merino Dark/Light palettes, frosted tab pills, and 6-tier comet-laser effort selector.",
+  "license": "MIT",
+  "source": "https://github.com/KevinXC5/t3code-rex-theme/blob/main/rex.json",
+  "added": "2026-11-17",
+  "stars": 0,
+  "css": {
+    "dark": "dark-rex.css",
+    "light": "light-rex.css"
+  }
+}

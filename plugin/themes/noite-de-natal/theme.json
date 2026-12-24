@@ -1,0 +1,14 @@
+{
+  "id": "noite-de-natal",
+  "name": "Noite de Natal",
+  "author": "LucasSouza76",
+  "about": "Pixel-art Christmas night: a decorated tree, a snowy village with lit eaves, an aurora, and Santa's sleigh crossing a big moon above the composer. Falling snow stops with reduced motion.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/noite-de-natal/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-noite-de-natal.css",
+    "light": "light-noite-de-natal.css"
+  }
+}

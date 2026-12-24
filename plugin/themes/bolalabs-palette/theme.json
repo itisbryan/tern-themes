@@ -1,0 +1,14 @@
+{
+  "id": "bolalabs-palette",
+  "name": "BolaLabs Palette",
+  "author": "brunobola",
+  "about": "Blabs: an unofficial fork of T3 Code with a status bar for agents and usage, a built-in theme and native menus. Windows.",
+  "license": "MIT",
+  "source": "https://github.com/brunobola/blabs/blob/main/apps/web/src/fork/themes/bolalabs-palette.json",
+  "added": "2026-11-30",
+  "stars": 0,
+  "css": {
+    "dark": "dark-bolalabs-palette.css",
+    "light": "light-bolalabs-palette.css"
+  }
+}

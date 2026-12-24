@@ -1,0 +1,14 @@
+{
+  "id": "nightfox",
+  "name": "Nightfox",
+  "author": "eboye",
+  "about": "Deep indigo-slate Nightfox dark palette with warm Dawnfox light mode, adapted from GNOME/libadwaita Rewaita.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/nightfox/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-nightfox.css",
+    "light": "light-nightfox.css"
+  }
+}

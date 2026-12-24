@@ -1,0 +1,14 @@
+{
+  "id": "palette",
+  "name": "Torchlight",
+  "author": "HitBox38",
+  "about": "Torchlight: a firelit T3 Code theme with drifting embers, sidebar sparks, and dark and light palettes. Install with one command or ask your agent.",
+  "license": "MIT",
+  "source": "https://github.com/HitBox38/t3-torchlight-theme/blob/main/palette.json",
+  "added": "2026-11-16",
+  "stars": 0,
+  "css": {
+    "dark": "dark-palette.css",
+    "light": "light-palette.css"
+  }
+}

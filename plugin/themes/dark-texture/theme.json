@@ -1,0 +1,14 @@
+{
+  "id": "dark-texture",
+  "name": "Dark texture",
+  "author": "wrestle-R",
+  "about": "",
+  "license": "See source repository",
+  "source": "https://github.com/wrestle-R/T3code-Themes/blob/main/next/public/downloads/dark-texture.json",
+  "added": "2026-11-26",
+  "stars": 4,
+  "css": {
+    "dark": "dark-dark-texture.css",
+    "light": "light-dark-texture.css"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "catppuccin-mocha-parth5012",
+  "name": "Catppuccin Mocha",
+  "author": "parth5012",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/parth5012/t3-plugins/blob/main/themes/community/catppuccin-mocha.json",
+  "added": "2026-11-21",
+  "stars": 0,
+  "css": {
+    "dark": "dark-catppuccin-mocha-parth5012.css",
+    "light": "light-catppuccin-mocha-parth5012.css"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "departures",
+  "name": "Departures",
+  "author": "joshsaintjacque",
+  "about": "Departures: a split-flap board T3 Code theme that rattles to BOARDING while your agent works",
+  "license": "MIT",
+  "source": "https://github.com/joshsaintjacque/t3code-theme-departures/blob/main/departures.json",
+  "added": "2026-11-21",
+  "stars": 0,
+  "css": {
+    "dark": "dark-departures.css"
+  }
+}

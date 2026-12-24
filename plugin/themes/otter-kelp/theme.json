@@ -1,0 +1,13 @@
+{
+  "id": "otter-kelp",
+  "name": "Otter Kelp",
+  "author": "key1v9",
+  "about": "Deep-sea navy dark theme. A sea otter floats on its back on the composer's top-left corner, bobbing gently and lifting its head as each fish swims in.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/otter-kelp/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-otter-kelp.css"
+  }
+}

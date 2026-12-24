@@ -1,0 +1,14 @@
+{
+  "id": "paddy-zenith",
+  "name": "Paddy Zenith",
+  "author": "speerdo",
+  "about": "Ported from the P. Upright \\ Zenith VS Code theme by yile-ou: salmon on deep violet, accented in violet",
+  "license": "See source repository",
+  "source": "https://github.com/speerdo/t3-code-themes-speerdo/blob/main/themes/paddy-zenith.json",
+  "added": "2026-08-27",
+  "stars": 0,
+  "css": {
+    "dark": "dark-paddy-zenith.css",
+    "light": "light-paddy-zenith.css"
+  }
+}

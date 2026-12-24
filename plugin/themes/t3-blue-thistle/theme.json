@@ -1,0 +1,14 @@
+{
+  "id": "t3-blue-thistle",
+  "name": "Blue Thistle",
+  "author": "mako-code",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/mako-code/t3code-themes/blob/main/themes/t3-blue-thistle.json",
+  "added": "2026-11-16",
+  "stars": 7,
+  "css": {
+    "dark": "dark-t3-blue-thistle.css",
+    "light": "light-t3-blue-thistle.css"
+  }
+}

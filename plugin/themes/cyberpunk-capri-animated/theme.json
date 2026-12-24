@@ -1,0 +1,14 @@
+{
+  "id": "cyberpunk-capri-animated",
+  "name": "Cyberpunk Capri Animated",
+  "author": "jianwei0510",
+  "about": "Cyberpunk Capri: an animated dark and light theme for T3 Code, inspired by Cyberpunk: Edgerunners 2. Unofficial fan theme.",
+  "license": "See source repository",
+  "source": "https://github.com/jianwei0510/t3-theme-cyberpunk-capri/blob/main/theme/cyberpunk-capri-animated.json",
+  "added": "2026-11-22",
+  "stars": 0,
+  "css": {
+    "dark": "dark-cyberpunk-capri-animated.css",
+    "light": "light-cyberpunk-capri-animated.css"
+  }
+}

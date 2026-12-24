@@ -1,0 +1,14 @@
+{
+  "id": "paddy-inkstone",
+  "name": "Paddy Inkstone",
+  "author": "speerdo",
+  "about": "Ported from the P. Upright \\ Inkstone VS Code theme by yile-ou: sand on deep cyan, accented in teal",
+  "license": "See source repository",
+  "source": "https://github.com/speerdo/t3-code-themes-speerdo/blob/main/themes/paddy-inkstone.json",
+  "added": "2026-08-27",
+  "stars": 0,
+  "css": {
+    "dark": "dark-paddy-inkstone.css",
+    "light": "light-paddy-inkstone.css"
+  }
+}

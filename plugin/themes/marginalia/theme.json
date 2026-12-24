@@ -1,0 +1,14 @@
+{
+  "id": "marginalia",
+  "name": "Marginalia",
+  "author": "0xVirlx",
+  "about": "A community-compiled gallery of unofficial custom frontends, UI components and themes for T3 Code, with screenshots and official source links.",
+  "license": "MIT",
+  "source": "https://github.com/0xVirlx/awesome-t3code-frontends/blob/master/themes/marginalia.json",
+  "added": "2026-12-16",
+  "stars": 1,
+  "css": {
+    "dark": "dark-marginalia.css",
+    "light": "light-marginalia.css"
+  }
+}

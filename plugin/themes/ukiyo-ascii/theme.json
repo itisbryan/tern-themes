@@ -1,0 +1,14 @@
+{
+  "id": "ukiyo-ascii",
+  "name": "Ukiyo ASCII",
+  "author": "jvz-devx",
+  "about": "Ukiyo ASCII: an ASCII-art Japanese night theme for T3 Code, with a Nyx-style model picker",
+  "license": "See source repository",
+  "source": "https://github.com/jvz-devx/t3-ukiyo-ascii-theme/blob/main/ukiyo-ascii.json",
+  "added": "2026-11-21",
+  "stars": 0,
+  "css": {
+    "dark": "dark-ukiyo-ascii.css",
+    "light": "light-ukiyo-ascii.css"
+  }
+}

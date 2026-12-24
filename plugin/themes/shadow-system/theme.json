@@ -1,0 +1,13 @@
+{
+  "id": "shadow-system",
+  "name": "Shadow Monarch: System",
+  "author": "ArcticSlayy",
+  "about": "Shadow System: a reactive OLED-black, Solo Leveling-inspired theme for T3 Code",
+  "license": "See source repository",
+  "source": "https://github.com/ArcticSlayy/shadow-system-t3-theme/blob/main/theme/shadow-system.json",
+  "added": "2026-11-21",
+  "stars": 0,
+  "css": {
+    "dark": "dark-shadow-system.css"
+  }
+}

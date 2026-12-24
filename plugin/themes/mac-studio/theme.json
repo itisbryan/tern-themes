@@ -1,0 +1,14 @@
+{
+  "id": "mac-studio",
+  "name": "Mac Studio Blue",
+  "author": "EmmadUsmani",
+  "about": "",
+  "license": "See source repository",
+  "source": "https://github.com/EmmadUsmani/t3-themes/blob/main/themes/mac-studio.json",
+  "added": "2026-11-23",
+  "stars": 1,
+  "css": {
+    "dark": "dark-mac-studio.css",
+    "light": "light-mac-studio.css"
+  }
+}

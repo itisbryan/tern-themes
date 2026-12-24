@@ -1,0 +1,14 @@
+{
+  "id": "selenized",
+  "name": "Selenized",
+  "author": "chadhs",
+  "about": "Jan Warchoł's Selenized: Solarized redesigned for readability. Warm sepia light, teal dark, and accents that actually tell apart.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/selenized/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-selenized.css",
+    "light": "light-selenized.css"
+  }
+}

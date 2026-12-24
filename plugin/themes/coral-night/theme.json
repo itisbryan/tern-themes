@@ -1,0 +1,14 @@
+{
+  "id": "coral-night",
+  "name": "Coral Night",
+  "author": "batmajk",
+  "about": "Night violet with a coral signature. Light mode mirrors dark: card-style sidebar, dot-grid sky, readable syntax and diffs (4.5:1+). A pixel bat perches on the composer.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/coral-night/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-coral-night.css",
+    "light": "light-coral-night.css"
+  }
+}

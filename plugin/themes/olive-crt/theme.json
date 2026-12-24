@@ -1,0 +1,14 @@
+{
+  "id": "olive-crt",
+  "name": "Olive CRT",
+  "author": "loukotal",
+  "about": "",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/olive-crt/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-olive-crt.css",
+    "light": "light-olive-crt.css"
+  }
+}

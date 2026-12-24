@@ -1,0 +1,13 @@
+{
+  "id": "sublime-mariana",
+  "name": "Sublime Mariana",
+  "author": "Gabriel-p",
+  "about": "A dark T3 Code theme based on Sublime Text's Mariana color scheme",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/sublime-mariana/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-sublime-mariana.css"
+  }
+}

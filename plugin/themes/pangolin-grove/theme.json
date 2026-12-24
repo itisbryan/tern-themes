@@ -1,0 +1,13 @@
+{
+  "id": "pangolin-grove",
+  "name": "Pangolin Grove",
+  "author": "ngthaotrang",
+  "about": "T3 Code themes by Tee N: Pangolin Grove, Trout and Rainbow Trout, each with embedded artwork and a showcase.",
+  "license": "See source repository",
+  "source": "https://github.com/ngthaotrang/t3-theme/blob/main/pangolin-grove/pangolin-grove.json",
+  "added": "2026-11-30",
+  "stars": 0,
+  "css": {
+    "dark": "dark-pangolin-grove.css"
+  }
+}

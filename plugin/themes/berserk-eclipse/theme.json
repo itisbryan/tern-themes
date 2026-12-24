@@ -1,0 +1,13 @@
+{
+  "id": "berserk-eclipse",
+  "name": "Berserk - Eclipse",
+  "author": "Shryansh107",
+  "about": "Portable backups of Berserk Eclipse and Eclipse Illustrated themes for T3 Code",
+  "license": "See source repository",
+  "source": "https://github.com/Shryansh107/t3-code-berserk-themes/blob/main/themes/berserk-eclipse.json",
+  "added": "2026-11-16",
+  "stars": 0,
+  "css": {
+    "dark": "dark-berserk-eclipse.css"
+  }
+}

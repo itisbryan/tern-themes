@@ -1,0 +1,14 @@
+{
+  "id": "islands-tinted",
+  "name": "Islands Tinted",
+  "author": "dalbeck",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/dalbeck/t3-islands/blob/main/themes/islands-tinted.json",
+  "added": "2026-12-21",
+  "stars": 0,
+  "css": {
+    "dark": "dark-islands-tinted.css",
+    "light": "light-islands-tinted.css"
+  }
+}

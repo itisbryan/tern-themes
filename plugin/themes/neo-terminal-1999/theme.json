@@ -1,0 +1,13 @@
+{
+  "id": "neo-terminal-1999",
+  "name": "Neo's Terminal 1999",
+  "author": "rgolbs",
+  "about": "1999 CRT phosphor terminal with scanlines, falling katakana Matrix rain, command-prompt user bubbles, and 'Wake up, Neo...' intro.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/neo-terminal-1999/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-neo-terminal-1999.css"
+  }
+}

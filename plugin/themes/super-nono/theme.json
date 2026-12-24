@@ -1,0 +1,14 @@
+{
+  "id": "super-nono",
+  "name": "super-nono",
+  "author": "aliosvictor",
+  "about": "Comic-Tech Super NoNo theme for T3 Code — Light and Dark, zero-blur 165Hz-friendly, animated CodeNoNo companion, plus Liquid Glass Perf.",
+  "license": "See source repository",
+  "source": "https://github.com/aliosvictor/t3code-super-nono-theme/blob/main/themes/super-nono.json",
+  "added": "2026-12-20",
+  "stars": 3,
+  "css": {
+    "dark": "dark-super-nono.css",
+    "light": "light-super-nono.css"
+  }
+}

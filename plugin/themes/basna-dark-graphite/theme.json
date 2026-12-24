@@ -1,0 +1,13 @@
+{
+  "id": "basna-dark-graphite",
+  "name": "Basna Dark - Graphite",
+  "author": "snipjest",
+  "about": "Редактор тем T3 Code с живым предпросмотром",
+  "license": "See source repository",
+  "source": "https://github.com/snipjest/Theme-Editor/blob/main/themes/basna-dark-graphite.json",
+  "added": "2026-12-14",
+  "stars": 0,
+  "css": {
+    "dark": "dark-basna-dark-graphite.css"
+  }
+}

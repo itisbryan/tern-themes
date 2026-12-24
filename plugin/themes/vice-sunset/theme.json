@@ -1,0 +1,14 @@
+{
+  "id": "vice-sunset",
+  "name": "Vice Sunset",
+  "author": "ewertonfrnc",
+  "about": "Navy night, pink neon and orange-to-violet sunset gradients, with teal links. Light mode is a pastel sky, pink and peach daybreak.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/vice-sunset/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-vice-sunset.css",
+    "light": "light-vice-sunset.css"
+  }
+}

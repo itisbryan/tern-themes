@@ -1,0 +1,13 @@
+{
+  "id": "apple-ii-desktop",
+  "name": "Apple II DeskTop",
+  "author": "mike",
+  "about": "Monochrome 8-bit windows, outlined folder icons and narrow double-resolution lettering.",
+  "license": "See source repository",
+  "source": "https://github.com/mvarian/t3-classic-mac-themes/blob/main/themes/apple-ii-desktop.json",
+  "added": "2026-12-18",
+  "stars": 0,
+  "css": {
+    "light": "light-apple-ii-desktop.css"
+  }
+}

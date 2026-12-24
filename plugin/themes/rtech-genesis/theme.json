@@ -1,0 +1,13 @@
+{
+  "id": "rtech-genesis",
+  "name": "rTech · Genesis",
+  "author": "rodaddy",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/rodaddy/rTech-themes/blob/main/themes/rtech-genesis.json",
+  "added": "2026-12-18",
+  "stars": 0,
+  "css": {
+    "dark": "dark-rtech-genesis.css"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "flexoki",
+  "name": "Flexoki",
+  "author": "hunterbohm",
+  "about": "Steph Ango's Flexoki with its official palette: warm ink black in dark, paper in light. One background tone, neutral panels, Flexoki blue for actions and focus.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/flexoki/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-flexoki.css",
+    "light": "light-flexoki.css"
+  }
+}

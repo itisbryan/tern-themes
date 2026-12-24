@@ -1,0 +1,14 @@
+{
+  "id": "slate-classic",
+  "name": "Slate Classic",
+  "author": "kpatdev",
+  "about": "The original Slate colors for T3 Code: lighter blue-slate dark mode, soft off-white light mode, steel-blue accent, no outlines, frosted panels, and a Gemini-style light streak around the message box: muted multicolor while idle, a randomly picked palette while the agent works.",
+  "license": "See source repository",
+  "source": "https://github.com/kpatdev/t3code-themes/blob/main/themes/slate-classic.json",
+  "added": "2026-12-13",
+  "stars": 0,
+  "css": {
+    "dark": "dark-slate-classic.css",
+    "light": "light-slate-classic.css"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "julstugan",
+  "name": "Julstugan",
+  "author": "Hanna Adenholm",
+  "about": "Cozy animated pixel-art themes for T3 Code: Pixelstugan and Julstugan",
+  "license": "See source repository",
+  "source": "https://github.com/Adenholm/t3code-themes/blob/main/themes/julstugan.json",
+  "added": "2026-11-25",
+  "stars": 2,
+  "css": {
+    "dark": "dark-julstugan.css",
+    "light": "light-julstugan.css"
+  }
+}

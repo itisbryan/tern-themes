@@ -1,0 +1,14 @@
+{
+  "id": "dos-phosphor-palette",
+  "name": "DOS Phosphor (Palette)",
+  "author": "Corn-on-Macabre",
+  "about": "Green phosphor on near-black, with a warm paper light variant. Palette-only edition: no custom CSS, artwork, or animations.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/dos-phosphor-palette/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-dos-phosphor-palette.css",
+    "light": "light-dos-phosphor-palette.css"
+  }
+}

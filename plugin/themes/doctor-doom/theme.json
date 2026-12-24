@@ -1,0 +1,14 @@
+{
+  "id": "doctor-doom",
+  "name": "Doctor Doom",
+  "author": "Celestial-0",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/Celestial-0/t3-shades/blob/main/shades/doctor-doom/theme.json",
+  "added": "2026-12-06",
+  "stars": 7,
+  "css": {
+    "dark": "dark-doctor-doom.css",
+    "light": "light-doctor-doom.css"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "squiggle",
+  "name": "Squiggle",
+  "author": "joshsaintjacque",
+  "about": "Squiggle: an 80s Memphis-style T3 Code theme whose confetti shapes bob and tumble while your agent works",
+  "license": "MIT",
+  "source": "https://github.com/joshsaintjacque/t3code-theme-squiggle/blob/main/squiggle.json",
+  "added": "2026-11-21",
+  "stars": 0,
+  "css": {
+    "light": "light-squiggle.css"
+  }
+}

@@ -91,8 +91,8 @@ export function Maker() {
         <div className="share">
           <h3>Share it here</h3>
           <p>
-            Add a folder under <code>plugin/themes/</code> with <code>theme.json</code>, a dark and
-            a light CSS file, and a background image, then open a pull request. The catalog picks
+            Add a folder under <code>plugin/themes/</code> with <code>theme.json</code>, a dark or light
+            CSS file, then open a pull request. The catalog picks
             new themes up on the next build.
           </p>
           <p>

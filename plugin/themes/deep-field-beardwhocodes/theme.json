@@ -1,0 +1,14 @@
+{
+  "id": "deep-field-beardwhocodes",
+  "name": "Deep Field",
+  "author": "beardwhocodes",
+  "about": "Custom themes for T3 Code",
+  "license": "MIT",
+  "source": "https://github.com/beardwhocodes/t3-themes/blob/main/themes/deep-field/deep-field.json",
+  "added": "2026-11-16",
+  "stars": 0,
+  "css": {
+    "dark": "dark-deep-field-beardwhocodes.css",
+    "light": "light-deep-field-beardwhocodes.css"
+  }
+}

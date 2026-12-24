@@ -1,0 +1,14 @@
+{
+  "id": "slate-plain",
+  "name": "Slate Plain",
+  "author": "kpatdev",
+  "about": "Cool blue-slate theme for T3 Code: near-black slate in dark mode, icy off-white in light mode, steel-blue accent, no outlines, frosted panels. Plain version: the same colors with no streak, effects or glows.",
+  "license": "See source repository",
+  "source": "https://github.com/kpatdev/t3code-themes/blob/main/themes/slate-plain.json",
+  "added": "2026-12-13",
+  "stars": 0,
+  "css": {
+    "dark": "dark-slate-plain.css",
+    "light": "light-slate-plain.css"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "matrix-jainchetan81",
+  "name": "Matrix",
+  "author": "jainChetan81",
+  "about": "Matrix digital-rain theme for T3 Code",
+  "license": "See source repository",
+  "source": "https://github.com/jainChetan81/t3-matrix-theme/blob/main/matrix.json",
+  "added": "2026-11-15",
+  "stars": 0,
+  "css": {
+    "dark": "dark-matrix-jainchetan81.css"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "arrakis",
+  "name": "Arrakis",
+  "author": "bellussi1",
+  "about": "Tema dark e minimalista para o T3 Code, inspirado em Dune",
+  "license": "MIT",
+  "source": "https://github.com/bellussi1/t3-arrakis-theme/blob/main/arrakis.json",
+  "added": "2026-12-23",
+  "stars": 0,
+  "css": {
+    "dark": "dark-arrakis.css"
+  }
+}

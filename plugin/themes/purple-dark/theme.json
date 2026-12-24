@@ -1,0 +1,13 @@
+{
+  "id": "purple-dark",
+  "name": "Purple Dark",
+  "author": "vertopolkalf",
+  "about": "Forked from my vscode that was forked from my telegram theme. I love purple and I love dark! Purple dark! 67 (special for Dara)",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/purple-dark/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-purple-dark.css"
+  }
+}

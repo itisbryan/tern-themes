@@ -1,0 +1,13 @@
+{
+  "id": "dither-dunes",
+  "name": "Dither Dunes",
+  "author": "burntcookiedough",
+  "about": "",
+  "license": "See source repository",
+  "source": "https://github.com/burntcookiedough/t3code-themes/blob/main/themes/dither-dunes.json",
+  "added": "2026-11-16",
+  "stars": 1,
+  "css": {
+    "light": "light-dither-dunes.css"
+  }
+}

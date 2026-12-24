@@ -1,0 +1,13 @@
+{
+  "id": "lcars-zolem",
+  "name": "LCARS",
+  "author": "zolem",
+  "about": "",
+  "license": "See source repository",
+  "source": "https://github.com/zolem/t3-themes/blob/main/themes/lcars/theme.json",
+  "added": "2026-11-17",
+  "stars": 0,
+  "css": {
+    "dark": "dark-lcars-zolem.css"
+  }
+}

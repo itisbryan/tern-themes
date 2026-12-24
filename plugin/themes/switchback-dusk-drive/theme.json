@@ -1,0 +1,13 @@
+{
+  "id": "switchback-dusk-drive",
+  "name": "Switchback Dusk Drive",
+  "author": "azixxxxx",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/azixxxxx/azi-t3-themes/blob/main/themes/switchback-dusk-drive.json",
+  "added": "2026-12-10",
+  "stars": 0,
+  "css": {
+    "dark": "dark-switchback-dusk-drive.css"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "gta-vi",
+  "name": "GTA VI",
+  "author": "aayushdutt",
+  "about": "Vice City at dusk: ink-navy night, flamingo accents and palm silhouettes. Light variant is Leonida golden hour.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/gta-vi/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-gta-vi.css",
+    "light": "light-gta-vi.css"
+  }
+}

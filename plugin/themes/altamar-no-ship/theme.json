@@ -1,0 +1,14 @@
+{
+  "id": "altamar-no-ship",
+  "name": "Altamar No Ship",
+  "author": "altamar-dev",
+  "about": "Altamar theme for T3 Code and VS Code editors: deep navy, periwinkle and a pixel ship",
+  "license": "MIT",
+  "source": "https://github.com/altamar-dev/t3code-theme/blob/main/Altamar-No-Ship.json",
+  "added": "2026-12-23",
+  "stars": 1,
+  "css": {
+    "dark": "dark-altamar-no-ship.css",
+    "light": "light-altamar-no-ship.css"
+  }
+}

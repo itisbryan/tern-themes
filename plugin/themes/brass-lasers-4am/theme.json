@@ -1,0 +1,13 @@
+{
+  "id": "brass-lasers-4am",
+  "name": "Brass Lasers 4AM",
+  "author": "heyoub",
+  "about": "Void-purple lot lights, brass-gold accents, hot-pink lasers — funky EDM energy for T3 Code at 4AM. Still readable. Still slap.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/brass-lasers-4am/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-brass-lasers-4am.css"
+  }
+}

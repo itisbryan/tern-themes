@@ -35,12 +35,12 @@ for (const candidate of candidates) {
   }
 }
 
-type Job = { slug: string; mode: Mode; file: ThemeFile; image?: string };
+type Job = { slug: string; mode: Mode; file: ThemeFile };
 const jobs: Job[] = [];
 for (const entry of catalog.themes) {
   if (!entry.hosted || (only && !only.includes(entry.slug))) continue;
   const file = JSON.parse(await readFile(path.join(root, `public/themes/${entry.slug}.json`), "utf8")) as ThemeFile;
-  for (const mode of Object.keys(file.css) as Mode[]) jobs.push({ slug: entry.slug, mode, file, image: entry.image });
+  for (const mode of Object.keys(file.css) as Mode[]) jobs.push({ slug: entry.slug, mode, file });
 }
 
 const started = Date.now();
@@ -61,28 +61,19 @@ await Promise.all(
       const job = jobs[next++]!;
       try {
         await page.setContent(html);
-        const image = job.image
-          ? `data:image/${job.image.endsWith(".gif") ? "gif" : "jpeg"};base64,${(await readFile(path.join(root, "public/themes", job.image))).toString("base64")}`
-          : undefined;
         await page.evaluate(
-          (state: { mode: string; palette: Record<string, string>; css: string; image?: string; opacity?: number }) => {
+          (state: { mode: string; palette: Record<string, string>; css: string }) => {
             const doc = document;
             const root = doc.documentElement;
             root.style.colorScheme = state.mode;
             root.dataset.mode = state.mode;
             doc.getElementById("theme")!.textContent = state.css;
             for (const [key, value] of Object.entries(state.palette)) root.style.setProperty(`--${key}`, value);
-            const wallpaper = doc.querySelector<HTMLElement>(".wallpaper");
-            if (wallpaper && state.image) {
-              wallpaper.style.backgroundImage = `url("${state.image}")`;
-              wallpaper.style.setProperty("--bg-opacity", String((state.opacity ?? 40) / 100));
-            }
           },
-          { mode: job.mode, palette: job.file.palettes?.[job.mode] ?? {}, css: job.file.css[job.mode] ?? "", image, opacity: job.file.opacity },
+          { mode: job.mode, palette: job.file.palettes?.[job.mode] ?? {}, css: job.file.css[job.mode] ?? "" },
         );
         await page.evaluate(() => document.fonts.ready);
-        // GIF first frames decode asynchronously; a short beat lets the wallpaper paint.
-        await new Promise((done) => setTimeout(done, 220));
+        await new Promise((done) => setTimeout(done, 160));
         const png = await page.screenshot({ type: "png" });
         await sharp(png).resize(880).webp({ quality: 74 }).toFile(path.join(outDir, `${job.slug}.${job.mode}.webp`));
         taken++;

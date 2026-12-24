@@ -1,0 +1,14 @@
+{
+  "id": "paddy-neptune",
+  "name": "Paddy Neptune",
+  "author": "speerdo",
+  "about": "Ported from the P. Upright \\ Neptune VS Code theme by yile-ou: salmon on deep blue, accented in blue",
+  "license": "See source repository",
+  "source": "https://github.com/speerdo/t3-code-themes-speerdo/blob/main/themes/paddy-neptune.json",
+  "added": "2026-08-27",
+  "stars": 0,
+  "css": {
+    "dark": "dark-paddy-neptune.css",
+    "light": "light-paddy-neptune.css"
+  }
+}

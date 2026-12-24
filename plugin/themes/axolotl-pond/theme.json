@@ -1,0 +1,13 @@
+{
+  "id": "axolotl-pond",
+  "name": "Axolotl Pond",
+  "author": "key1v9",
+  "about": "Dark pond-teal theme with pink accents. Shrimp walk along the composer to an axolotl, who dips its head for each one and lets a few bubbles rise.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/axolotl-pond/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-axolotl-pond.css"
+  }
+}

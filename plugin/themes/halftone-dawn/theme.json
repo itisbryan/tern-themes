@@ -1,0 +1,13 @@
+{
+  "id": "halftone-dawn",
+  "name": "Halftone Dawn",
+  "author": "burntcookiedough",
+  "about": "",
+  "license": "See source repository",
+  "source": "https://github.com/burntcookiedough/t3code-themes/blob/main/themes/halftone-dawn.json",
+  "added": "2026-11-16",
+  "stars": 1,
+  "css": {
+    "light": "light-halftone-dawn.css"
+  }
+}

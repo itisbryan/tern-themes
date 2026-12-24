@@ -1,0 +1,14 @@
+{
+  "id": "liquid-glass",
+  "name": "Liquid Glass Blue",
+  "author": "EmmadUsmani",
+  "about": "",
+  "license": "See source repository",
+  "source": "https://github.com/EmmadUsmani/t3-themes/blob/main/themes/liquid-glass.json",
+  "added": "2026-11-23",
+  "stars": 1,
+  "css": {
+    "dark": "dark-liquid-glass.css",
+    "light": "light-liquid-glass.css"
+  }
+}

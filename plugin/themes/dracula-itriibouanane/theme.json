@@ -1,0 +1,13 @@
+{
+  "id": "dracula-itriibouanane",
+  "name": "Dracula",
+  "author": "ItriIbouanane",
+  "about": "T3 Code Dracula Theme — a custom Dracula-palette theme for T3 Code (the pingdotgg/t3code desktop app), using the official Dracula colors mapped across all of T3 Code's UI, sidebar, and terminal roles.",
+  "license": "MIT",
+  "source": "https://github.com/ItriIbouanane/dracula-theme-t3code/blob/main/Dracula.json",
+  "added": "2026-08-10",
+  "stars": 2,
+  "css": {
+    "dark": "dark-dracula-itriibouanane.css"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "apple-frost",
+  "name": "Apple Frost",
+  "author": "saltjsx",
+  "about": "Apple inspired theme",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/apple-frost/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-apple-frost.css",
+    "light": "light-apple-frost.css"
+  }
+}

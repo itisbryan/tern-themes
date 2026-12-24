@@ -1,0 +1,13 @@
+{
+  "id": "mac-os-8",
+  "name": "Mac OS 8",
+  "author": "mike",
+  "about": "Mac OS 8 Platinum with a white document area, ridged title bar, lavender selection and beveled controls.",
+  "license": "See source repository",
+  "source": "https://github.com/mvarian/t3-classic-mac-themes/blob/main/themes/mac-os-8.json",
+  "added": "2026-12-18",
+  "stars": 0,
+  "css": {
+    "light": "light-mac-os-8.css"
+  }
+}

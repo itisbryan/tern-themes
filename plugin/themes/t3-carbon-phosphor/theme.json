@@ -1,0 +1,14 @@
+{
+  "id": "t3-carbon-phosphor",
+  "name": "Carbon Phosphor",
+  "author": "mako-code",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/mako-code/t3code-themes/blob/main/themes/t3-carbon-phosphor.json",
+  "added": "2026-11-16",
+  "stars": 7,
+  "css": {
+    "dark": "dark-t3-carbon-phosphor.css",
+    "light": "light-t3-carbon-phosphor.css"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "canadas-alonso",
+  "name": "Cañadas + Alonso",
+  "author": "XelaJr",
+  "about": "Editorial institutional palette for Cañadas y Alonso de la Sierra (C+A): deep petrol & Atlantic blues on calm slate-mineral neutrals, crafted for all-day legal and technical work.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/canadas-alonso/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-canadas-alonso.css",
+    "light": "light-canadas-alonso.css"
+  }
+}

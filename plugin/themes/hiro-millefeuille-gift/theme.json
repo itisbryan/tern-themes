@@ -1,0 +1,14 @@
+{
+  "id": "hiro-millefeuille-gift",
+  "name": "Happy Millefeuille (Gift)",
+  "author": "ih8eay-toska",
+  "about": "Hiro Shinosawa Happy Millefeuille (Gift) inspired light + dark theme for T3 Code",
+  "license": "See source repository",
+  "source": "https://github.com/ih8eay-toska/hiro-millefeuille-gift-theme/blob/main/hiro-millefeuille-gift.json",
+  "added": "2026-12-21",
+  "stars": 0,
+  "css": {
+    "dark": "dark-hiro-millefeuille-gift.css",
+    "light": "light-hiro-millefeuille-gift.css"
+  }
+}

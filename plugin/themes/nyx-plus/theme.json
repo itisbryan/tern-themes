@@ -1,0 +1,13 @@
+{
+  "id": "nyx-plus",
+  "name": "Nyx Plus",
+  "author": "Deepusleepy",
+  "about": "Night-sky themes for T3 Code with a glowing LED-dot aurora. Includes Nyx and Nyx Plus.",
+  "license": "MIT",
+  "source": "https://github.com/Deepusleepy/t3-nyx-theme/blob/main/nyx-plus.json",
+  "added": "2026-11-14",
+  "stars": 116,
+  "css": {
+    "dark": "dark-nyx-plus.css"
+  }
+}

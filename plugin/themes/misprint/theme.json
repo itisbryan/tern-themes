@@ -1,0 +1,13 @@
+{
+  "id": "misprint",
+  "name": "Misprint",
+  "author": "joshsaintjacque",
+  "about": "Misprint: a two-ink stencil-print theme for T3 Code that slips out of register while your agent works",
+  "license": "MIT",
+  "source": "https://github.com/joshsaintjacque/t3code-theme-misprint/blob/main/misprint.json",
+  "added": "2026-11-20",
+  "stars": 0,
+  "css": {
+    "light": "light-misprint.css"
+  }
+}

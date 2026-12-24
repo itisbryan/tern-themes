@@ -1,0 +1,14 @@
+{
+  "id": "watch-dogs-2",
+  "name": "Watch Dogs 2",
+  "author": "skfallin",
+  "about": "DedSec hacker UI from Watch Dogs 2: black panels, electric blue, magenta and terminal green, pixel font, scanlines and a dithered background.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/watch-dogs-2/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-watch-dogs-2.css",
+    "light": "light-watch-dogs-2.css"
+  }
+}

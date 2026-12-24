@@ -1,0 +1,14 @@
+{
+  "id": "aurora-kpatdev",
+  "name": "Aurora",
+  "author": "kpatdev",
+  "about": "Polar-night T3 Code theme: near-black sky with soft green and violet aurora bands in the chat background and a mint accent, plus a pale dawn light mode. No outlines, frosted panels, and a light streak around the message box: aurora colors while idle, a randomly picked aurora palette while the agent works.",
+  "license": "See source repository",
+  "source": "https://github.com/kpatdev/t3code-themes/blob/main/themes/aurora.json",
+  "added": "2026-12-13",
+  "stars": 0,
+  "css": {
+    "dark": "dark-aurora-kpatdev.css",
+    "light": "light-aurora-kpatdev.css"
+  }
+}

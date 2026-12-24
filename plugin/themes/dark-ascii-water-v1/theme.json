@@ -1,0 +1,13 @@
+{
+  "id": "dark-ascii-water-v1",
+  "name": "Dark ASCII Water",
+  "author": "lyn1dev",
+  "about": "Animated ASCII themes for T3 Code",
+  "license": "See source repository",
+  "source": "https://github.com/lyn1dev/t3code-ascii-themes/blob/main/themes/dark-ascii-water-v1.json",
+  "added": "2026-12-15",
+  "stars": 0,
+  "css": {
+    "dark": "dark-dark-ascii-water-v1.css"
+  }
+}

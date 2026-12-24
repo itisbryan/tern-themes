@@ -1,0 +1,13 @@
+{
+  "id": "apple-iie-amber",
+  "name": "Apple //e (Amber)",
+  "author": "mike",
+  "about": "Amber phosphor on a near-black screen with inverse video, Orchard 80 pixel lettering and an Applesoft-style prompt.",
+  "license": "See source repository",
+  "source": "https://github.com/mvarian/t3-classic-mac-themes/blob/main/themes/apple-iie-amber.json",
+  "added": "2026-12-18",
+  "stars": 0,
+  "css": {
+    "dark": "dark-apple-iie-amber.css"
+  }
+}

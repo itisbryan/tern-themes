@@ -1,0 +1,14 @@
+{
+  "id": "eclipse",
+  "name": "Eclipse",
+  "author": "LucasSouza76",
+  "about": "Black and red, drawn in dithered dots: a total eclipse frames the composer on a new chat, then sets into a glowing horizon while you work. Dot style inspired by Skyglass.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/eclipse/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-eclipse.css",
+    "light": "light-eclipse.css"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "dave-the-viber",
+  "name": "Dave the Viber Lite",
+  "author": "rgrvlsk",
+  "about": "A night sushi bar in pixel art: threads hang as order slips on a rail, finished ones get spiked. Same look in light and dark. Inspired by Dave the Diver; not affiliated with MINTROCKET or NEXON.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/dave-the-viber/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-dave-the-viber.css",
+    "light": "light-dave-the-viber.css"
+  }
+}

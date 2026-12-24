@@ -1,0 +1,13 @@
+{
+  "id": "halftone",
+  "name": "Halftone",
+  "author": "vkpdeveloper",
+  "about": "Near-black with a faint blue halftone dot field, single thin borders and quiet controls. Built for long days of work.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/halftone/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-halftone.css"
+  }
+}

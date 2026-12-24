@@ -1,0 +1,14 @@
+{
+  "id": "aero-aurora",
+  "name": "Aero Aurora",
+  "author": "vishanand",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/vishanand/t3-themes/blob/main/themes/aero-aurora.json",
+  "added": "2026-12-08",
+  "stars": 0,
+  "css": {
+    "dark": "dark-aero-aurora.css",
+    "light": "light-aero-aurora.css"
+  }
+}

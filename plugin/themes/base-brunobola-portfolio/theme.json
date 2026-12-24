@@ -1,0 +1,14 @@
+{
+  "id": "base-brunobola-portfolio",
+  "name": "T3 Clawd",
+  "author": "brunobola-portfolio",
+  "about": "Unofficial theme for T3 Code. Quiet navy and slate surfaces, IBM Plex type, and colour only where it means something: thread state, usage limits, context.",
+  "license": "MIT",
+  "source": "https://github.com/brunobola-portfolio/bolalabs-theme/blob/main/src/base.json",
+  "added": "2026-11-17",
+  "stars": 0,
+  "css": {
+    "dark": "dark-base-brunobola-portfolio.css",
+    "light": "light-base-brunobola-portfolio.css"
+  }
+}

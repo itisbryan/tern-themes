@@ -1,0 +1,14 @@
+{
+  "id": "ocean-drive",
+  "name": "Ocean Drive",
+  "author": "n0minal",
+  "about": "🌴 Pixel-art Miami beach theme for T3 Code: neon nights, pastel days, and a UFO, dolphins and a whale in the middle of the screen.",
+  "license": "MIT",
+  "source": "https://github.com/n0minal/ocean-drive-t3-theme/blob/main/ocean-drive.json",
+  "added": "2026-11-29",
+  "stars": 0,
+  "css": {
+    "dark": "dark-ocean-drive.css",
+    "light": "light-ocean-drive.css"
+  }
+}

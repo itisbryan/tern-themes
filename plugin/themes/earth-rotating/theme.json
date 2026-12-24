@@ -1,0 +1,13 @@
+{
+  "id": "earth-rotating",
+  "name": "Rotating Earth",
+  "author": "azixxxxx",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/azixxxxx/azi-t3-themes/blob/main/themes/earth-rotating.json",
+  "added": "2026-12-10",
+  "stars": 0,
+  "css": {
+    "dark": "dark-earth-rotating.css"
+  }
+}

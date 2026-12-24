@@ -1,0 +1,13 @@
+{
+  "id": "lisa-office-system",
+  "name": "Lisa Office System",
+  "author": "mike",
+  "about": "Inverted title tabs, vertical pinstripes, wide pixel lettering and stacked stationery.",
+  "license": "See source repository",
+  "source": "https://github.com/mvarian/t3-classic-mac-themes/blob/main/themes/lisa-office-system.json",
+  "added": "2026-12-18",
+  "stars": 0,
+  "css": {
+    "light": "light-lisa-office-system.css"
+  }
+}

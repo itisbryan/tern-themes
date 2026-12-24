@@ -1,0 +1,13 @@
+{
+  "id": "apple-iigs",
+  "name": "Apple IIGS (Color)",
+  "author": "mike",
+  "about": "Color GS/OS Finder with a periwinkle desktop, yellow folders, four-line title bars and Shaston 640 lettering by Kreative Software.",
+  "license": "See source repository",
+  "source": "https://github.com/mvarian/t3-classic-mac-themes/blob/main/themes/apple-iigs.json",
+  "added": "2026-12-18",
+  "stars": 0,
+  "css": {
+    "light": "light-apple-iigs.css"
+  }
+}

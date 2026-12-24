@@ -1,0 +1,13 @@
+{
+  "id": "linear-pure-light",
+  "name": "Linear Pure Light",
+  "author": "glarivie",
+  "about": "Linear's Pure Light variant: an all-white interface with the signature indigo accent.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/linear-pure-light/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "light": "light-linear-pure-light.css"
+  }
+}

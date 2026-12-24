@@ -1,0 +1,13 @@
+{
+  "id": "orbital-ascii",
+  "name": "Orbital ASCII",
+  "author": "fzunigam",
+  "about": "Minimalist monochrome dark theme with a dot-matrix orbital horizon background that dims automatically during active conversations for crisp readability.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/orbital-ascii/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-orbital-ascii.css"
+  }
+}

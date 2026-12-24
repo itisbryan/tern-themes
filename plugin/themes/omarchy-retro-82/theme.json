@@ -1,0 +1,13 @@
+{
+  "id": "omarchy-retro-82",
+  "name": "Omarchy — Retro 82",
+  "author": "Dwite",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/Dwite/awesome-t3-code-themes/blob/main/themes/omarchy-retro-82/theme.json",
+  "added": "2026-11-14",
+  "stars": 3,
+  "css": {
+    "dark": "dark-omarchy-retro-82.css"
+  }
+}

@@ -10,10 +10,8 @@ const STEP = 36;
 /** Tiles load by themselves up to here, so the page below them stays within reach. */
 const STRETCH = STEP * 4;
 const STYLES: { id: Style; label: string }[] = [
-  { id: "animated", label: "Animated" },
-  { id: "art", label: "With wallpaper" },
-  { id: "plain", label: "Colours only" },
   { id: "both", label: "Dark and light" },
+  { id: "single", label: "Single look" },
 ];
 const SORTS: { id: Sort; label: string }[] = [
   { id: "popular", label: "Featured" },
@@ -78,10 +76,7 @@ export function Wall() {
   };
   const toggle = (style: Style) => {
     const on = query.styles.includes(style);
-    let styles = on ? query.styles.filter((s) => s !== style) : [...query.styles, style];
-    // A theme cannot be colours only and carry artwork or motion.
-    if (!on && style === "plain") styles = styles.filter((s) => s !== "animated" && s !== "art");
-    if (!on && (style === "animated" || style === "art")) styles = styles.filter((s) => s !== "plain");
+    const styles = on ? query.styles.filter((s) => s !== style) : [...query.styles, style];
     change({ styles });
   };
 

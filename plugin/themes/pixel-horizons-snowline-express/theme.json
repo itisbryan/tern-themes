@@ -1,0 +1,14 @@
+{
+  "id": "pixel-horizons-snowline-express",
+  "name": "Snowline Express",
+  "author": "Majkey25",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/Majkey25/t3-pixel-themes/blob/main/themes/pixel-horizons-snowline-express.json",
+  "added": "2026-12-14",
+  "stars": 0,
+  "css": {
+    "dark": "dark-pixel-horizons-snowline-express.css",
+    "light": "light-pixel-horizons-snowline-express.css"
+  }
+}

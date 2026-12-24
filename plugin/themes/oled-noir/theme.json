@@ -1,0 +1,14 @@
+{
+  "id": "oled-noir",
+  "name": "OLED Noir",
+  "author": "PATEL96",
+  "about": "Oled Noir",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/oled-noir/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-oled-noir.css",
+    "light": "light-oled-noir.css"
+  }
+}

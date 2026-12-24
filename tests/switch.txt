@@ -1,5 +1,9 @@
 palette "Switch theme"
 key Enter
-wait 200
+wait 400
+type "Koi Pond"
+wait 400
 key Enter
-wait 1500
+wait 300
+key Enter
+wait 3000

@@ -1,0 +1,14 @@
+{
+  "id": "codex-desktop",
+  "name": "Codex Desktop",
+  "author": "xiaoming728",
+  "about": "Inspired by the Codex desktop app on macOS. Light and dark palettes with blue message bubbles, system fonts and rounded corners.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/codex-desktop/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-codex-desktop.css",
+    "light": "light-codex-desktop.css"
+  }
+}

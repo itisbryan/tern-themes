@@ -1,0 +1,14 @@
+{
+  "id": "pixel-horizons-amber-orchard",
+  "name": "Amber Orchard",
+  "author": "Majkey25",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/Majkey25/t3-pixel-themes/blob/main/themes/pixel-horizons-amber-orchard.json",
+  "added": "2026-12-14",
+  "stars": 0,
+  "css": {
+    "dark": "dark-pixel-horizons-amber-orchard.css",
+    "light": "light-pixel-horizons-amber-orchard.css"
+  }
+}

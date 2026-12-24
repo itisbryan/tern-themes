@@ -1,0 +1,14 @@
+{
+  "id": "nous-alt",
+  "name": "Nous Alt",
+  "author": "soya-miruku",
+  "about": "Importable light/dark themes for T3 Code, built and validated with T3's own palette engine. Includes Nous Alt and Nous from Hermes Agent.",
+  "license": "MIT",
+  "source": "https://github.com/soya-miruku/t3code-themes/blob/main/themes/nous-alt.json",
+  "added": "2026-10-03",
+  "stars": 0,
+  "css": {
+    "dark": "dark-nous-alt.css",
+    "light": "light-nous-alt.css"
+  }
+}

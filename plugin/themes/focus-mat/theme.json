@@ -1,0 +1,13 @@
+{
+  "id": "focus-mat",
+  "name": "Focus Mat",
+  "author": "AryanRG",
+  "about": "Focus Mat - a dark cutting mat theme for T3 Code with a slow lava lamp background",
+  "license": "MIT",
+  "source": "https://github.com/AryanRG/focus-mat/blob/main/focus-mat.json",
+  "added": "2026-11-15",
+  "stars": 0,
+  "css": {
+    "dark": "dark-focus-mat.css"
+  }
+}

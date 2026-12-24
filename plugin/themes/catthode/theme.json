@@ -1,0 +1,13 @@
+{
+  "id": "catthode",
+  "name": "Catthode",
+  "author": "catthode",
+  "about": "Warm OLED theme for T3 Code",
+  "license": "MIT",
+  "source": "https://github.com/catthode/t3-code/blob/main/catthode.json",
+  "added": "2026-12-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-catthode.css"
+  }
+}

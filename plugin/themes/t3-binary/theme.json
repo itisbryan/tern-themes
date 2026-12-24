@@ -1,0 +1,14 @@
+{
+  "id": "t3-binary",
+  "name": "Binary",
+  "author": "mako-code",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/mako-code/t3code-themes/blob/main/themes/t3-binary.json",
+  "added": "2026-11-16",
+  "stars": 7,
+  "css": {
+    "dark": "dark-t3-binary.css",
+    "light": "light-t3-binary.css"
+  }
+}

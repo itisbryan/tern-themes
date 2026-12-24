@@ -1,0 +1,13 @@
+{
+  "id": "material-amber",
+  "name": "Material Amber",
+  "author": "Princeyadav05",
+  "about": "Calm near-black with soft Material amber accents, a faint corner glow and a hairline accent edge on your messages.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/material-amber/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-material-amber.css"
+  }
+}

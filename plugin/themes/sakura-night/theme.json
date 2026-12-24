@@ -6,16 +6,9 @@
   "license": "MIT",
   "added": "2026-12-24",
   "order": 4,
-  "background": "background.jpg",
-  "opacity": 46,
-  "interval": 15,
-  "shuffle": true,
-  "crossfade": true,
-  "fade_ms": 1400,
   "css": {
     "dark": "dark-sakura-night.css",
     "light": "light-sakura-night.css"
   },
-  "appearance": "both",
-  "image": "background.jpg"
+  "appearance": "both"
 }

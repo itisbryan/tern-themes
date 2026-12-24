@@ -1,0 +1,14 @@
+{
+  "id": "zed",
+  "name": "Zed",
+  "author": "Just-Bax",
+  "about": "",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/zed/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-zed.css",
+    "light": "light-zed.css"
+  }
+}

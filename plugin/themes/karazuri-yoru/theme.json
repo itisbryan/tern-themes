@@ -1,0 +1,14 @@
+{
+  "id": "karazuri-yoru",
+  "name": "karazuri Yoru",
+  "author": "karazuri",
+  "about": "karazuri color theme for T3 Code",
+  "license": "MIT",
+  "source": "https://github.com/karazuri/t3code/blob/main/themes/karazuri-yoru.json",
+  "added": "2026-11-24",
+  "stars": 0,
+  "css": {
+    "dark": "dark-karazuri-yoru.css",
+    "light": "light-karazuri-yoru.css"
+  }
+}

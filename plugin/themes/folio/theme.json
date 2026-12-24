@@ -1,0 +1,13 @@
+{
+  "id": "folio",
+  "name": "Folio",
+  "author": "joshsaintjacque",
+  "about": "Folio: a quiet e-paper T3 Code theme with stepped motion and a page-refresh when your agent finishes",
+  "license": "MIT",
+  "source": "https://github.com/joshsaintjacque/t3code-theme-folio/blob/main/folio.json",
+  "added": "2026-11-21",
+  "stars": 0,
+  "css": {
+    "light": "light-folio.css"
+  }
+}

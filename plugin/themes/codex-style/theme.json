@@ -1,0 +1,14 @@
+{
+  "id": "codex-style",
+  "name": "Codex",
+  "author": "WillSuo-Github",
+  "about": "Codex App palette + blush-pink user bubble + sticky multi-line sidebar Custom CSS theme for T3 Code",
+  "license": "See source repository",
+  "source": "https://github.com/WillSuo-Github/t3-code-codex-theme/blob/main/codex-style.json",
+  "added": "2026-12-08",
+  "stars": 0,
+  "css": {
+    "dark": "dark-codex-style.css",
+    "light": "light-codex-style.css"
+  }
+}

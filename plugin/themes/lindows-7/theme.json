@@ -1,0 +1,13 @@
+{
+  "id": "lindows-7",
+  "name": "Lindows 7",
+  "author": "abbas-rz",
+  "about": "Dark glossy Windows 7 Aero-inspired glass: lit title bars, blue selection glow, translucent panes, and a glowing desktop backdrop.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/lindows-7/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-lindows-7.css"
+  }
+}

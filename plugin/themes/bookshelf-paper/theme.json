@@ -1,0 +1,13 @@
+{
+  "id": "bookshelf-paper",
+  "name": "Bookshelf Paper",
+  "author": "vatana7",
+  "about": "Low-glare, book-style light themes (Paper and Calm) for T3 Code",
+  "license": "MIT",
+  "source": "https://github.com/vatana7/t3code-bookshelf-themes/blob/main/themes/Bookshelf-Paper.json",
+  "added": "2026-11-10",
+  "stars": 0,
+  "css": {
+    "light": "light-bookshelf-paper.css"
+  }
+}

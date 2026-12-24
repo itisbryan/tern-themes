@@ -1,0 +1,13 @@
+{
+  "id": "mono-player",
+  "name": "T3 Music",
+  "author": "RAKiQWQ",
+  "about": "T3 Code Music Theme: T3 Music, a music player and visualizer for T3 Code with agent-native playlists, a ten-band equalizer, and the /music skill.",
+  "license": "MIT",
+  "source": "https://github.com/RAKiQWQ/T3-Code-Music-Theme/blob/main/mono-player.json",
+  "added": "2026-11-17",
+  "stars": 0,
+  "css": {
+    "dark": "dark-mono-player.css"
+  }
+}

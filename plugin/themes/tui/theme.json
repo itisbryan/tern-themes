@@ -1,0 +1,14 @@
+{
+  "id": "tui",
+  "name": "TUI",
+  "author": "5aumit",
+  "about": "Terminal-first TUI layout for T3 Code with pure black dark mode, GitHub Light mode, prompt-strip messages, hairline composer, and animated CRT splash.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/tui/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-tui.css",
+    "light": "light-tui.css"
+  }
+}

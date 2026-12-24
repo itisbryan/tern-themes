@@ -1,0 +1,14 @@
+{
+  "id": "skirk",
+  "name": "Skirk",
+  "author": "Celestial-0",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/Celestial-0/t3-shades/blob/main/shades/skirk/theme.json",
+  "added": "2026-12-06",
+  "stars": 7,
+  "css": {
+    "dark": "dark-skirk.css",
+    "light": "light-skirk.css"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "sundown",
+  "name": "Sundown",
+  "author": "sheawilson0",
+  "about": "A sky from my portfolio behind the chat and sidebar: sunrise in light mode, dusk in dark. Glass panels with squircle corners, blue message bubbles and a little sun for a send button.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/sundown/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-sundown.css",
+    "light": "light-sundown.css"
+  }
+}

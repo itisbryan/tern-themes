@@ -1,0 +1,14 @@
+{
+  "id": "neon-sakura",
+  "name": "Neon Sakura",
+  "author": "montagnad",
+  "about": "Cyberpunk vibes with neon cyan, vivid magenta, deep plum dark mode, and soft lavender light mode. Inspired by the glow of a futuristic city. 🌸",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/neon-sakura/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-neon-sakura.css",
+    "light": "light-neon-sakura.css"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "leo-dungeon-claude",
+  "name": "Léo Dungeon · Claude",
+  "author": "Sekoya88",
+  "about": "",
+  "license": "See source repository",
+  "source": "https://github.com/Sekoya88/t3-themes/blob/main/themes/leo-dungeon-claude/theme.json",
+  "added": "2026-12-14",
+  "stars": 0,
+  "css": {
+    "dark": "dark-leo-dungeon-claude.css",
+    "light": "light-leo-dungeon-claude.css"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "remix-for-t3-code",
+  "name": "Remix for T3 Code",
+  "author": "whereareiam",
+  "about": "A compact T3 Code theme inspired by the agent apps we use.",
+  "license": "MIT",
+  "source": "https://github.com/whereareiam/t3code-theme-remix/blob/dev/src/theme.json",
+  "added": "2026-12-18",
+  "stars": 3,
+  "css": {
+    "dark": "dark-remix-for-t3-code.css",
+    "light": "light-remix-for-t3-code.css"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "t3-obsidian-cobalt",
+  "name": "Obsidian Cobalt",
+  "author": "mako-code",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/mako-code/t3code-themes/blob/main/themes/t3-obsidian-cobalt.json",
+  "added": "2026-11-16",
+  "stars": 7,
+  "css": {
+    "dark": "dark-t3-obsidian-cobalt.css",
+    "light": "light-t3-obsidian-cobalt.css"
+  }
+}

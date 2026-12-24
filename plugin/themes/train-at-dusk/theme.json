@@ -1,0 +1,13 @@
+{
+  "id": "train-at-dusk",
+  "name": "Train at Dusk",
+  "author": "azixxxxx",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/azixxxxx/azi-t3-themes/blob/main/themes/train-at-dusk.json",
+  "added": "2026-12-10",
+  "stars": 0,
+  "css": {
+    "dark": "dark-train-at-dusk.css"
+  }
+}

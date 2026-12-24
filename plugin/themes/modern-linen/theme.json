@@ -1,0 +1,14 @@
+{
+  "id": "modern-linen",
+  "name": "Modern Linen",
+  "author": "ZibinDong",
+  "about": "Modern Dawn & Modern Linen — frosted liquid-glass dark/light themes for T3 Code with Avenir Next & Maple Mono NF CN",
+  "license": "MIT",
+  "source": "https://github.com/ZibinDong/t3code-modern-themes/blob/main/themes/modern-linen.json",
+  "added": "2026-12-16",
+  "stars": 0,
+  "css": {
+    "dark": "dark-modern-linen.css",
+    "light": "light-modern-linen.css"
+  }
+}

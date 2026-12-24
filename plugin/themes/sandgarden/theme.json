@@ -1,0 +1,13 @@
+{
+  "id": "sandgarden",
+  "name": "Sandgarden",
+  "author": "joshsaintjacque",
+  "about": "Sandgarden: a calm dry-rock-garden T3 Code theme where a rake draws furrows while your agent works",
+  "license": "MIT",
+  "source": "https://github.com/joshsaintjacque/t3code-theme-sandgarden/blob/main/sandgarden.json",
+  "added": "2026-11-21",
+  "stars": 0,
+  "css": {
+    "light": "light-sandgarden.css"
+  }
+}

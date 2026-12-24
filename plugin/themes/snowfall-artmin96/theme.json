@@ -1,0 +1,14 @@
+{
+  "id": "snowfall-artmin96",
+  "name": "Snowfall",
+  "author": "imranbarbhuiya, ArtMin96",
+  "about": "Snowfall theme for T3 Code: snowy valley, holiday lights, aurora while agents work. Modified from imranbarbhuiya's original.",
+  "license": "See source repository",
+  "source": "https://github.com/ArtMin96/t3code-snowfall-theme/blob/main/snowfall.json",
+  "added": "2026-12-15",
+  "stars": 0,
+  "css": {
+    "dark": "dark-snowfall-artmin96.css",
+    "light": "light-snowfall-artmin96.css"
+  }
+}

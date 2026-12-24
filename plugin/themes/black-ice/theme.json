@@ -1,0 +1,13 @@
+{
+  "id": "black-ice",
+  "name": "Black Ice",
+  "author": "kusu-labs",
+  "about": "Themes for T3 Code that restyle the whole app",
+  "license": "MIT",
+  "source": "https://github.com/kusu-labs/t3-themes/blob/main/black-ice/theme.json",
+  "added": "2026-12-09",
+  "stars": 0,
+  "css": {
+    "dark": "dark-black-ice.css"
+  }
+}

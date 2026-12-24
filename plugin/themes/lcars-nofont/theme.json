@@ -1,0 +1,14 @@
+{
+  "id": "lcars-nofont",
+  "name": "LCARS (system font)",
+  "author": "peter-lewis",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/peter-lewis/t3-lcars-theme/blob/main/themes/compact/lcars-nofont.json",
+  "added": "2026-11-17",
+  "stars": 1,
+  "css": {
+    "dark": "dark-lcars-nofont.css",
+    "light": "light-lcars-nofont.css"
+  }
+}

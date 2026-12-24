@@ -1,0 +1,14 @@
+{
+  "id": "unusable",
+  "name": "Unusable",
+  "author": "sabraman",
+  "about": "Accessibility-first T3 Code theme. Nothing could distract you from coding",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/unusable/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-unusable.css",
+    "light": "light-unusable.css"
+  }
+}

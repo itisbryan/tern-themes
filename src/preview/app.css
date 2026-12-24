@@ -132,6 +132,4 @@ svg { display: block; }
 .status .ok { color: var(--ok); }
 .status .right { margin-left: auto; }
 
-/* Tern's native background sits behind the panes; opacity is set inline by the preview. */
-.wallpaper { position: absolute; inset: 0 0 0 216px; z-index: 0; background-position: center; background-size: cover; background-repeat: no-repeat; opacity: var(--bg-opacity, 0); pointer-events: none; }
 .tv-layer { position: relative; height: 100%; }

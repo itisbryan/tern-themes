@@ -1,0 +1,14 @@
+{
+  "id": "github-security",
+  "name": "GitHub Security",
+  "author": "gerardthehuman",
+  "about": "",
+  "license": "See source repository",
+  "source": "https://github.com/gerardthehuman/t3-code-themes/blob/main/themes/github-security.json",
+  "added": "2026-10-26",
+  "stars": 0,
+  "css": {
+    "dark": "dark-github-security.css",
+    "light": "light-github-security.css"
+  }
+}

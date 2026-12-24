@@ -1,0 +1,13 @@
+{
+  "id": "honu-lagoon",
+  "name": "Honu Lagoon",
+  "author": "burntcookiedough",
+  "about": "",
+  "license": "See source repository",
+  "source": "https://github.com/burntcookiedough/t3code-themes/blob/main/themes/honu-lagoon.json",
+  "added": "2026-11-16",
+  "stars": 1,
+  "css": {
+    "light": "light-honu-lagoon.css"
+  }
+}

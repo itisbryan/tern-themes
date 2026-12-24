@@ -1,0 +1,13 @@
+{
+  "id": "sunset-fishing",
+  "name": "Sunset Fishing",
+  "author": "ngthaotrang",
+  "about": "T3 Code themes by Tee N: Pangolin Grove, Trout and Rainbow Trout, each with embedded artwork and a showcase.",
+  "license": "See source repository",
+  "source": "https://github.com/ngthaotrang/t3-theme/blob/main/sunset-fishing/sunset-fishing.json",
+  "added": "2026-11-30",
+  "stars": 0,
+  "css": {
+    "dark": "dark-sunset-fishing.css"
+  }
+}

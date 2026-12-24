@@ -1,0 +1,14 @@
+{
+  "id": "paddy-crimson",
+  "name": "Paddy Crimson",
+  "author": "speerdo",
+  "about": "Ported from the P. Upright \\ Crimson VS Code theme by yile-ou: deep grey on a paler grey, accented in red",
+  "license": "See source repository",
+  "source": "https://github.com/speerdo/t3-code-themes-speerdo/blob/main/themes/paddy-crimson.json",
+  "added": "2026-08-27",
+  "stars": 0,
+  "css": {
+    "dark": "dark-paddy-crimson.css",
+    "light": "light-paddy-crimson.css"
+  }
+}

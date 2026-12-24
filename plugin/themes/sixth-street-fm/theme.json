@@ -1,0 +1,14 @@
+{
+  "id": "sixth-street-fm",
+  "name": "Sixth Street FM",
+  "author": "Q-xuan",
+  "about": "Sixth Street FM · 六分街电台 — A Zenless Zone Zero–inspired dark and light theme for T3 Code.",
+  "license": "See source repository",
+  "source": "https://github.com/Q-xuan/t3code-zzz-theme/blob/master/themes/sixth-street-fm.json",
+  "added": "2026-12-14",
+  "stars": 0,
+  "css": {
+    "dark": "dark-sixth-street-fm.css",
+    "light": "light-sixth-street-fm.css"
+  }
+}

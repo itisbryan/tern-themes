@@ -1,0 +1,13 @@
+{
+  "id": "fresco",
+  "name": "Fresco",
+  "author": "PratikRai0101",
+  "about": "Fresco: a dithered Renaissance theme for T3 Code",
+  "license": "MIT",
+  "source": "https://github.com/PratikRai0101/fresco-t3-theme/blob/main/fresco.json",
+  "added": "2026-11-21",
+  "stars": 1,
+  "css": {
+    "dark": "dark-fresco.css"
+  }
+}

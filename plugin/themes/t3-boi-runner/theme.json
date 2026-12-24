@@ -1,0 +1,14 @@
+{
+  "id": "t3-boi-runner",
+  "name": "T3 Boi Runner",
+  "author": "peakoshi",
+  "about": "T3 Boi dances on the composer, jumps over cacti while you wait for a reply, then goes back to dancing. The score carries over between prompts. Includes dark, light and reduced motion modes.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/t3-boi-runner/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-t3-boi-runner.css",
+    "light": "light-t3-boi-runner.css"
+  }
+}

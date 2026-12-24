@@ -1,0 +1,14 @@
+{
+  "id": "catppuccin",
+  "name": "Catppuccin",
+  "author": "celeroncoder",
+  "about": "Catppuccin (Mocha/Latte) theme for T3 Code",
+  "license": "See source repository",
+  "source": "https://github.com/celeroncoder/t3code-catppuccin-theme/blob/main/catppuccin.json",
+  "added": "2026-08-10",
+  "stars": 0,
+  "css": {
+    "dark": "dark-catppuccin.css",
+    "light": "light-catppuccin.css"
+  }
+}

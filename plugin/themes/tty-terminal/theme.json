@@ -1,0 +1,14 @@
+{
+  "id": "tty-terminal",
+  "name": "TTY Terminal",
+  "author": "bugrauluyurt",
+  "about": "Makes T3 Code look like a terminal: JetBrains Mono, square corners, a bash-style [user]$ prompt, solid status badges and One Dark colors. Light and dark.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/tty-terminal/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-tty-terminal.css",
+    "light": "light-tty-terminal.css"
+  }
+}

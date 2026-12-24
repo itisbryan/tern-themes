@@ -1,0 +1,14 @@
+{
+  "id": "sakura",
+  "name": "Sakura",
+  "author": "SunkenInTime",
+  "about": "Cherry blossom light with a raspberry accent; plum-night dark variant.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/sakura/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-sakura.css",
+    "light": "light-sakura.css"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "candlelight",
+  "name": "Candlelight",
+  "author": "Corn-on-Macabre",
+  "about": "Warm amber text on near-black brown, like reading by candlelight. Low blue light for late sessions.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/candlelight/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-candlelight.css"
+  }
+}

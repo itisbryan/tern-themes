@@ -1,0 +1,13 @@
+{
+  "id": "rcr-t3-capi",
+  "name": "RCR T3 Capi Theme",
+  "author": "RaulCDev",
+  "about": "Tema para T3 Code con capibaras en pixel art, tres escenas sincronizadas y transiciones entre hojas.",
+  "license": "See source repository",
+  "source": "https://github.com/RaulCDev/T3-Capi-Theme-RCR/blob/main/rcr-t3-capi.json",
+  "added": "2026-12-22",
+  "stars": 0,
+  "css": {
+    "dark": "dark-rcr-t3-capi.css"
+  }
+}

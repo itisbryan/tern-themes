@@ -1,0 +1,14 @@
+{
+  "id": "acid-01",
+  "name": "ACID-01 · Carbon Instrument",
+  "author": "tsirbiladze",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/tsirbiladze/t3code-theme-acid-01/blob/main/acid-01.json",
+  "added": "2026-11-19",
+  "stars": 2,
+  "css": {
+    "dark": "dark-acid-01.css",
+    "light": "light-acid-01.css"
+  }
+}

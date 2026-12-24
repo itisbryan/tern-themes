@@ -1,0 +1,14 @@
+{
+  "id": "tool-flow",
+  "name": "Tool Flow",
+  "author": "haozhanghz",
+  "about": "Whack-a-mole for T3 Code: a theme whose CSS is the whole game. A mole pops up for every tool call and gets whacked when it ends.",
+  "license": "See source repository",
+  "source": "https://github.com/haozhanghz/tool-flow-t3code/blob/main/tool-flow.json",
+  "added": "2026-11-15",
+  "stars": 0,
+  "css": {
+    "dark": "dark-tool-flow.css",
+    "light": "light-tool-flow.css"
+  }
+}

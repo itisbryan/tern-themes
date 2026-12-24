@@ -1,0 +1,13 @@
+{
+  "id": "matrix-rain",
+  "name": "Matrix Rain",
+  "author": "Abo-Eyad",
+  "about": "Matrix Rain animated theme and Context Breakdown panel mods for T3 Code",
+  "license": "See source repository",
+  "source": "https://github.com/Abo-Eyad/t3-matrix-theme/blob/main/matrix-rain.theme.json",
+  "added": "2026-11-17",
+  "stars": 0,
+  "css": {
+    "dark": "dark-matrix-rain.css"
+  }
+}

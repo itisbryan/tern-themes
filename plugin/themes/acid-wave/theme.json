@@ -1,0 +1,13 @@
+{
+  "id": "acid-wave",
+  "name": "Acid Wave",
+  "author": "matthewblack",
+  "about": "Acid Wave — a T3 Code theme. Colorful black, fluorescent lime, liquid chrome.",
+  "license": "MIT",
+  "source": "https://github.com/matthewblack/acid-wave-t3-theme/blob/main/acid-wave.json",
+  "added": "2026-11-09",
+  "stars": 3,
+  "css": {
+    "dark": "dark-acid-wave.css"
+  }
+}

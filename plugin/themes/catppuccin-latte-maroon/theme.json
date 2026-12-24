@@ -1,0 +1,13 @@
+{
+  "id": "catppuccin-latte-maroon",
+  "name": "Catppuccin Latte (Maroon)",
+  "author": "ncn1issad",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/ncn1issad/t3-code/blob/main/themes/latte/catppuccin-latte-maroon.json",
+  "added": "2026-11-27",
+  "stars": 0,
+  "css": {
+    "light": "light-catppuccin-latte-maroon.css"
+  }
+}

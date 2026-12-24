@@ -1,0 +1,14 @@
+{
+  "id": "gruvbox-medium",
+  "name": "Gruvbox Medium",
+  "author": "christofferbergj",
+  "about": "The exact Gruvbox Medium palette from morhetz/gruvbox: cream on #282828 in dark, brown on #fbf1c7 in light, with Gruvbox blue for actions and focus.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/gruvbox-medium/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-gruvbox-medium.css",
+    "light": "light-gruvbox-medium.css"
+  }
+}

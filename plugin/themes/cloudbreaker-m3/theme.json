@@ -1,0 +1,13 @@
+{
+  "id": "cloudbreaker-m3",
+  "name": "Cloudbreaker M3",
+  "author": "fzunigam",
+  "about": "British Racing Green and golden-hour mountain pass theme inspired by Cloudbreaker, with glass panels, gauges, and native provider usage colors.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/cloudbreaker-m3/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-cloudbreaker-m3.css"
+  }
+}

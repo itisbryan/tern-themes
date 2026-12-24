@@ -1,0 +1,13 @@
+{
+  "id": "brass-lasers-midnight",
+  "name": "Brass Lasers Midnight",
+  "author": "heyoub",
+  "about": "Brass Lasers at midnight: navy ink, moonlit text, sodium-orange streetlight keywords.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/brass-lasers-midnight/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-brass-lasers-midnight.css"
+  }
+}

@@ -36,10 +36,6 @@ export type CatalogTheme = {
   animated: boolean;
   calm: boolean;
   art: boolean;
-  /** File name of the background image, when the theme ships one. */
-  image?: string;
-  /** Background opacity, percentage 0–100. */
-  opacity: number;
   modes: Partial<Record<Mode, Wear>>;
   /** CSS variables of each look, for the palette band. */
   palettes: Partial<Record<Mode, Palette>>;
@@ -62,8 +58,6 @@ export type ThemeFile = {
   about: string;
   license: string;
   appearance: Mode | "both";
-  background?: string;
-  opacity?: number;
   css: Partial<Record<Mode, string>>;
   palettes: Partial<Record<Mode, Palette>>;
 };

@@ -1,0 +1,13 @@
+{
+  "id": "poimandres",
+  "name": "Poimandres",
+  "author": "gsimone",
+  "about": "poimandres theme for t3code",
+  "license": "See source repository",
+  "source": "https://github.com/gsimone/poimandres-t3code/blob/main/poimandres.json",
+  "added": "2026-08-07",
+  "stars": 1,
+  "css": {
+    "dark": "dark-poimandres.css"
+  }
+}

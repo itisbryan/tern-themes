@@ -1,0 +1,13 @@
+{
+  "id": "rtech-magma",
+  "name": "rTech · Magma",
+  "author": "rodaddy",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/rodaddy/rTech-themes/blob/main/themes/rtech-magma.json",
+  "added": "2026-12-18",
+  "stars": 0,
+  "css": {
+    "dark": "dark-rtech-magma.css"
+  }
+}

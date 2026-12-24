@@ -1,0 +1,14 @@
+{
+  "id": "electro",
+  "name": "Electro",
+  "author": "vinistoisr",
+  "about": "Electro: a T3 Code theme for electrical engineers. Engineering drawings draw themselves behind your chat.",
+  "license": "MIT",
+  "source": "https://github.com/vinistoisr/electro-t3-theme/blob/main/electro.json",
+  "added": "2026-11-28",
+  "stars": 0,
+  "css": {
+    "dark": "dark-electro.css",
+    "light": "light-electro.css"
+  }
+}

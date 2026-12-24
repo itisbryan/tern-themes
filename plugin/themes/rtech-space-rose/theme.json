@@ -1,0 +1,13 @@
+{
+  "id": "rtech-space-rose",
+  "name": "rTech · Space · Rose",
+  "author": "rodaddy",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/rodaddy/rTech-themes/blob/main/themes/rtech-space-rose.json",
+  "added": "2026-12-18",
+  "stars": 0,
+  "css": {
+    "dark": "dark-rtech-space-rose.css"
+  }
+}

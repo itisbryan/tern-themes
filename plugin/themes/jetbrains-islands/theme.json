@@ -1,0 +1,14 @@
+{
+  "id": "jetbrains-islands",
+  "name": "JetBrains Islands",
+  "author": "delmicio",
+  "about": "JetBrains Islands Dark & Light theme for T3 Code",
+  "license": "Apache-2.0",
+  "source": "https://github.com/delmicio/t3code-jetbrains-islands-theme/blob/main/jetbrains-islands.json",
+  "added": "2026-11-02",
+  "stars": 0,
+  "css": {
+    "dark": "dark-jetbrains-islands.css",
+    "light": "light-jetbrains-islands.css"
+  }
+}

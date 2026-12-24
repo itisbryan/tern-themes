@@ -1,0 +1,14 @@
+{
+  "id": "clawd-compact",
+  "name": "Clawd Compact",
+  "author": "ClickPM",
+  "about": "Lightweight derivative of T3 Clawd (rohit3a/t3-clawd, MIT): dark & parchment light palettes, wide canvas, larger provider rail, 7-tier effort slider, quota cards, and DeepSeek, Freehand & OMP icons.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/clawd-compact/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-clawd-compact.css",
+    "light": "light-clawd-compact.css"
+  }
+}

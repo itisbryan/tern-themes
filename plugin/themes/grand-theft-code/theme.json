@@ -1,0 +1,13 @@
+{
+  "id": "grand-theft-code",
+  "name": "Grand Theft Code",
+  "author": "jefe-spain",
+  "about": "Animated sunset theme for T3 Code: swaying palms, drifting clouds and a floating VI badge. Your agent installs it.",
+  "license": "MIT",
+  "source": "https://github.com/jefe-spain/grand-theft-code/blob/main/src/theme.json",
+  "added": "2026-11-19",
+  "stars": 2,
+  "css": {
+    "light": "light-grand-theft-code.css"
+  }
+}

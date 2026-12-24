@@ -1,0 +1,13 @@
+{
+  "id": "rtech-ufo-abduction",
+  "name": "rTech · UFO · Abduction",
+  "author": "rodaddy",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/rodaddy/rTech-themes/blob/main/themes/rtech-ufo-abduction.json",
+  "added": "2026-12-18",
+  "stars": 0,
+  "css": {
+    "dark": "dark-rtech-ufo-abduction.css"
+  }
+}

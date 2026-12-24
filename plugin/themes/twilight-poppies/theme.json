@@ -1,0 +1,14 @@
+{
+  "id": "twilight-poppies",
+  "name": "Twilight Poppies",
+  "author": "Saikomantisu",
+  "about": "Dark navy T3 Code theme with poppy accents and JetBrains Mono Nerd Font",
+  "license": "See source repository",
+  "source": "https://github.com/Saikomantisu/twilight-poppies-t3/blob/main/theme/twilight-poppies.json",
+  "added": "2026-11-16",
+  "stars": 0,
+  "css": {
+    "dark": "dark-twilight-poppies.css",
+    "light": "light-twilight-poppies.css"
+  }
+}

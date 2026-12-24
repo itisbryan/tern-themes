@@ -1,0 +1,14 @@
+{
+  "id": "t3-crankshaft",
+  "name": "Crankshaft",
+  "author": "mako-code",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/mako-code/t3code-themes/blob/main/themes/t3-crankshaft.json",
+  "added": "2026-11-16",
+  "stars": 7,
+  "css": {
+    "dark": "dark-t3-crankshaft.css",
+    "light": "light-t3-crankshaft.css"
+  }
+}

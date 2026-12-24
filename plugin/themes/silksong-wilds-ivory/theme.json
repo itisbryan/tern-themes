@@ -1,0 +1,13 @@
+{
+  "id": "silksong-wilds-ivory",
+  "name": "Silksong · The Wilds · Ivory menus",
+  "author": "Reston",
+  "about": "Dark theme inspired by Silksong, with ivory menus over The Wilds.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/silksong-wilds-ivory/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-silksong-wilds-ivory.css"
+  }
+}

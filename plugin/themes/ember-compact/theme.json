@@ -1,0 +1,14 @@
+{
+  "id": "ember-compact",
+  "name": "Ember Compact",
+  "author": "kashyapmanu",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/kashyapmanu/t3code-themes/blob/main/ember/ember-compact.json",
+  "added": "2026-12-13",
+  "stars": 0,
+  "css": {
+    "dark": "dark-ember-compact.css",
+    "light": "light-ember-compact.css"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "purple-storm",
+  "name": "Purple Storm",
+  "author": "NotOfficer",
+  "about": "Dark Purple theme with pink accents",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/purple-storm/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-purple-storm.css"
+  }
+}

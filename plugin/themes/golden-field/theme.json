@@ -1,0 +1,13 @@
+{
+  "id": "golden-field",
+  "name": "Golden Field",
+  "author": "Muzammil-Bit",
+  "about": "Golden Field: a dusk-tinted pixel-art theme for T3 Code",
+  "license": "See source repository",
+  "source": "https://github.com/Muzammil-Bit/t3code-golden-field-theme/blob/main/golden-field.json",
+  "added": "2026-11-16",
+  "stars": 0,
+  "css": {
+    "dark": "dark-golden-field.css"
+  }
+}

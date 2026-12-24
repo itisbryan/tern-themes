@@ -1,0 +1,14 @@
+{
+  "id": "claude-1",
+  "name": "custom - simple",
+  "author": "radiantjade",
+  "about": "Custom T3 Code color theme",
+  "license": "See source repository",
+  "source": "https://github.com/radiantjade/t3-theme-leoj/blob/main/config.json",
+  "added": "2026-12-21",
+  "stars": 2,
+  "css": {
+    "dark": "dark-claude-1.css",
+    "light": "light-claude-1.css"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "quiet-graphite-ember",
+  "name": "Quiet Graphite Ember",
+  "author": "xiaohu31",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/xiaohu31/t3-code-themes/blob/main/themes/quiet-graphite-ember.json",
+  "added": "2026-11-15",
+  "stars": 0,
+  "css": {
+    "dark": "dark-quiet-graphite-ember.css",
+    "light": "light-quiet-graphite-ember.css"
+  }
+}

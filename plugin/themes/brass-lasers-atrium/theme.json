@@ -1,0 +1,13 @@
+{
+  "id": "brass-lasers-atrium",
+  "name": "Brass Lasers Atrium 5AM",
+  "author": "heyoub",
+  "about": "The greenhouse after hours: forest-charcoal, lagoon holograms, moss, orchid displays and lantern light. Soft but legible.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/brass-lasers-atrium/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-brass-lasers-atrium.css"
+  }
+}

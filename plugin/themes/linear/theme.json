@@ -1,0 +1,14 @@
+{
+  "id": "linear",
+  "name": "Linear",
+  "author": "hafiezul",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/hafiezul/t3-cosplay/blob/main/themes/linear.json",
+  "added": "2026-11-23",
+  "stars": 0,
+  "css": {
+    "dark": "dark-linear.css",
+    "light": "light-linear.css"
+  }
+}

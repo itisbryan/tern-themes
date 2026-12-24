@@ -1,0 +1,13 @@
+{
+  "id": "fsociety",
+  "name": "fsociety",
+  "author": "peerasak-u",
+  "about": "Terminal-style themes for T3 Code: monospace, square corners, pixel-dot sidebar strip",
+  "license": "MIT",
+  "source": "https://github.com/peerasak-u/t3code-themes/blob/main/themes/fsociety/fsociety.json",
+  "added": "2026-12-10",
+  "stars": 0,
+  "css": {
+    "dark": "dark-fsociety.css"
+  }
+}

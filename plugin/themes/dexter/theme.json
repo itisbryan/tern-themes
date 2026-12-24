@@ -1,0 +1,14 @@
+{
+  "id": "dexter",
+  "name": "Dexter",
+  "author": "akshitkrnagpal",
+  "about": "Dexter: a near-black T3 Code theme with blood-red accents and spatter",
+  "license": "MIT",
+  "source": "https://github.com/akshitkrnagpal/t3code-dexter-theme/blob/main/dexter.json",
+  "added": "2026-12-23",
+  "stars": 0,
+  "css": {
+    "dark": "dark-dexter.css",
+    "light": "light-dexter.css"
+  }
+}

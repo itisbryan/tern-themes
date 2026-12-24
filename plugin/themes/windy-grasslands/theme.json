@@ -1,0 +1,14 @@
+{
+  "id": "windy-grasslands",
+  "name": "Windy Grasslands",
+  "author": "niroula-kushal",
+  "about": "",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/windy-grasslands/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-windy-grasslands.css",
+    "light": "light-windy-grasslands.css"
+  }
+}

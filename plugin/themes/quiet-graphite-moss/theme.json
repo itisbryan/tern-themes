@@ -1,0 +1,14 @@
+{
+  "id": "quiet-graphite-moss",
+  "name": "Quiet Graphite Moss",
+  "author": "xiaohu31",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/xiaohu31/t3-code-themes/blob/main/themes/quiet-graphite-moss.json",
+  "added": "2026-11-15",
+  "stars": 0,
+  "css": {
+    "dark": "dark-quiet-graphite-moss.css",
+    "light": "light-quiet-graphite-moss.css"
+  }
+}

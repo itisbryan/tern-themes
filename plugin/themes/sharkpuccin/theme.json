@@ -1,0 +1,14 @@
+{
+  "id": "sharkpuccin",
+  "name": "Sharkpuccin",
+  "author": "sawalreverr",
+  "about": "Catppuccin Mocha and Latte with an animated ASCII shark background.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/sharkpuccin/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-sharkpuccin.css",
+    "light": "light-sharkpuccin.css"
+  }
+}

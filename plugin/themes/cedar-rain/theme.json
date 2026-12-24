@@ -1,0 +1,13 @@
+{
+  "id": "cedar-rain",
+  "name": "Cedar & Rain",
+  "author": "tiliakoos",
+  "about": "Misty sage-green light theme with deep evergreen accents, cyan borders, and warm amber focus highlights.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/cedar-rain/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "light": "light-cedar-rain.css"
+  }
+}

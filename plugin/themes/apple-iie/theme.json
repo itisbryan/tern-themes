@@ -1,0 +1,13 @@
+{
+  "id": "apple-iie",
+  "name": "Apple //e",
+  "author": "mike",
+  "about": "Green phosphor and inverse video inspired by the Apple IIe in 80-column mode. Includes an original pixel font and an Applesoft-style prompt.",
+  "license": "See source repository",
+  "source": "https://github.com/mvarian/t3-classic-mac-themes/blob/main/themes/apple-iie.json",
+  "added": "2026-12-18",
+  "stars": 0,
+  "css": {
+    "dark": "dark-apple-iie.css"
+  }
+}

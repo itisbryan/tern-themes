@@ -1,0 +1,13 @@
+{
+  "id": "paper-garden-kraft",
+  "name": "Paper Garden, Kraft",
+  "author": "burntcookiedough",
+  "about": "",
+  "license": "See source repository",
+  "source": "https://github.com/burntcookiedough/t3code-themes/blob/main/themes/paper-garden-kraft.json",
+  "added": "2026-11-16",
+  "stars": 1,
+  "css": {
+    "dark": "dark-paper-garden-kraft.css"
+  }
+}

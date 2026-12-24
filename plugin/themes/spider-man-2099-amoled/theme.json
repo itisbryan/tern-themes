@@ -1,0 +1,14 @@
+{
+  "id": "spider-man-2099-amoled",
+  "name": "Spider-Man 2099 Amoled",
+  "author": "Celestial-0",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/Celestial-0/t3-shades/blob/main/shades/spider-man-2099-amoled/theme.json",
+  "added": "2026-12-06",
+  "stars": 7,
+  "css": {
+    "dark": "dark-spider-man-2099-amoled.css",
+    "light": "light-spider-man-2099-amoled.css"
+  }
+}

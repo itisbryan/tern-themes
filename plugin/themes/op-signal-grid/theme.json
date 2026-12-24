@@ -1,0 +1,14 @@
+{
+  "id": "op-signal-grid",
+  "name": "ObservePoint Signal Grid",
+  "author": "jackmparker",
+  "about": "",
+  "license": "See source repository",
+  "source": "https://github.com/jackmparker/t3-observepoint-themes/blob/main/themes/op-signal-grid.json",
+  "added": "2026-11-18",
+  "stars": 0,
+  "css": {
+    "dark": "dark-op-signal-grid.css",
+    "light": "light-op-signal-grid.css"
+  }
+}

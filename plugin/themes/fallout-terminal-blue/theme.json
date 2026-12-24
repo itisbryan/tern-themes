@@ -1,0 +1,14 @@
+{
+  "id": "fallout-terminal-blue",
+  "name": "Fallout Terminal Blue",
+  "author": "Majkey25",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/Majkey25/t3-pixel-themes/blob/main/themes/fallout-terminal-blue.json",
+  "added": "2026-12-14",
+  "stars": 0,
+  "css": {
+    "dark": "dark-fallout-terminal-blue.css",
+    "light": "light-fallout-terminal-blue.css"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "op-observatory",
+  "name": "ObservePoint Observatory",
+  "author": "jackmparker",
+  "about": "",
+  "license": "See source repository",
+  "source": "https://github.com/jackmparker/t3-observepoint-themes/blob/main/themes/op-observatory.json",
+  "added": "2026-11-18",
+  "stars": 0,
+  "css": {
+    "dark": "dark-op-observatory.css",
+    "light": "light-op-observatory.css"
+  }
+}

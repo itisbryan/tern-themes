@@ -1,0 +1,14 @@
+{
+  "id": "t3-obsidian-sunset",
+  "name": "Obsidian Sunset",
+  "author": "mako-code",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/mako-code/t3code-themes/blob/main/themes/t3-obsidian-sunset.json",
+  "added": "2026-11-16",
+  "stars": 7,
+  "css": {
+    "dark": "dark-t3-obsidian-sunset.css",
+    "light": "light-t3-obsidian-sunset.css"
+  }
+}

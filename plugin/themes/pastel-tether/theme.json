@@ -1,0 +1,13 @@
+{
+  "id": "pastel-tether",
+  "name": "Pastel Tether",
+  "author": "siddnikh",
+  "about": "Pixel-art cyberpunk theme for T3 Code: lavender with yellow, pink and mint pops, and an animated pixel city background",
+  "license": "MIT",
+  "source": "https://github.com/siddnikh/t3code-pastel-tether/blob/main/pastel-tether.json",
+  "added": "2026-12-23",
+  "stars": 0,
+  "css": {
+    "dark": "dark-pastel-tether.css"
+  }
+}

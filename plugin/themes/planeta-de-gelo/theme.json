@@ -1,0 +1,13 @@
+{
+  "id": "planeta-de-gelo",
+  "name": "Planeta de gelo",
+  "author": "mnribeiro",
+  "about": "Gargantua, an Interstellar inspired dark theme for T3 Code",
+  "license": "See source repository",
+  "source": "https://github.com/mnribeiro/t3code-gargantua/blob/main/planeta-de-gelo.json",
+  "added": "2026-12-21",
+  "stars": 0,
+  "css": {
+    "light": "light-planeta-de-gelo.css"
+  }
+}

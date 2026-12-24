@@ -1,0 +1,14 @@
+{
+  "id": "aurora-plain",
+  "name": "Aurora Plain",
+  "author": "kpatdev",
+  "about": "Polar-night T3 Code theme: near-black sky with soft green and violet aurora bands in the chat background and a mint accent, plus a pale dawn light mode. No outlines, frosted panels. Plain version: the same colors with no streak, effects or glows.",
+  "license": "See source repository",
+  "source": "https://github.com/kpatdev/t3code-themes/blob/main/themes/aurora-plain.json",
+  "added": "2026-12-13",
+  "stars": 0,
+  "css": {
+    "dark": "dark-aurora-plain.css",
+    "light": "light-aurora-plain.css"
+  }
+}

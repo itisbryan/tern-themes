@@ -1,0 +1,13 @@
+{
+  "id": "t3plus-portable",
+  "name": "t3+ Portable",
+  "author": "Spidey13",
+  "about": "Portable t3+ theme for T3 Code",
+  "license": "See source repository",
+  "source": "https://github.com/Spidey13/t3plus-portable/blob/main/t3plus-portable.json",
+  "added": "2026-11-21",
+  "stars": 0,
+  "css": {
+    "dark": "dark-t3plus-portable.css"
+  }
+}

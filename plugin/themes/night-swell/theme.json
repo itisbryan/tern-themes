@@ -1,0 +1,14 @@
+{
+  "id": "night-swell",
+  "name": "Night Swell",
+  "author": "dieegomc18",
+  "about": "Deep slate night: a faint drifting fog, a soft sand halo behind the composer, and a glint that circles it while the agent works.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/night-swell/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-night-swell.css",
+    "light": "light-night-swell.css"
+  }
+}

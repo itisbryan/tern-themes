@@ -1,0 +1,14 @@
+{
+  "id": "t3-rosewood",
+  "name": "Rosewood",
+  "author": "mako-code",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/mako-code/t3code-themes/blob/main/themes/t3-rosewood.json",
+  "added": "2026-11-16",
+  "stars": 7,
+  "css": {
+    "dark": "dark-t3-rosewood.css",
+    "light": "light-t3-rosewood.css"
+  }
+}

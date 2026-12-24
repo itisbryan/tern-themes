@@ -1,0 +1,14 @@
+{
+  "id": "mono-plain",
+  "name": "Mono Plain",
+  "author": "kpatdev",
+  "about": "Grayscale-only T3 Code theme, dark and light: no outlines, frosted panels. Plain version: no streak, effects or glows.",
+  "license": "See source repository",
+  "source": "https://github.com/kpatdev/t3code-themes/blob/main/themes/mono-plain.json",
+  "added": "2026-12-13",
+  "stars": 0,
+  "css": {
+    "dark": "dark-mono-plain.css",
+    "light": "light-mono-plain.css"
+  }
+}

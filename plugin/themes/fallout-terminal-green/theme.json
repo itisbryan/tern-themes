@@ -1,0 +1,14 @@
+{
+  "id": "fallout-terminal-green",
+  "name": "Fallout Terminal Green",
+  "author": "Majkey25",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/Majkey25/t3-pixel-themes/blob/main/themes/fallout-terminal-green.json",
+  "added": "2026-12-14",
+  "stars": 0,
+  "css": {
+    "dark": "dark-fallout-terminal-green.css",
+    "light": "light-fallout-terminal-green.css"
+  }
+}

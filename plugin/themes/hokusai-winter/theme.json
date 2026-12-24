@@ -1,0 +1,14 @@
+{
+  "id": "hokusai-winter",
+  "name": "Hokusai Winter",
+  "author": "alexandrbasis",
+  "about": "",
+  "license": "See source repository",
+  "source": "https://github.com/alexandrbasis/t3-hokusai/blob/main/themes/hokusai-winter.json",
+  "added": "2026-12-16",
+  "stars": 1,
+  "css": {
+    "dark": "dark-hokusai-winter.css",
+    "light": "light-hokusai-winter.css"
+  }
+}

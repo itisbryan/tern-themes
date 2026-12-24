@@ -1,0 +1,14 @@
+{
+  "id": "t3-clawd",
+  "name": "T3 Clawd",
+  "author": "rohit3a",
+  "about": "A Claude-inspired theme for T3 Code. One file, no fork.",
+  "license": "MIT",
+  "source": "https://github.com/rohit3a/t3-clawd/blob/main/t3-clawd.json",
+  "added": "2026-11-14",
+  "stars": 188,
+  "css": {
+    "dark": "dark-t3-clawd.css",
+    "light": "light-t3-clawd.css"
+  }
+}

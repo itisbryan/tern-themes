@@ -1,0 +1,14 @@
+{
+  "id": "obsidian-prism",
+  "name": "Obsidian Prism",
+  "author": "1033573017-byte",
+  "about": "Port of Obsidian Prism by RMvdesi (github.com/RMvdesi/obsidian-prism, GPL-3.0). Deep Obsidian dark & Crystal light. Full WebGL2+mascot suite: github.com/1033573017-byte/t3-obsidian-prism",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/obsidian-prism/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-obsidian-prism.css",
+    "light": "light-obsidian-prism.css"
+  }
+}

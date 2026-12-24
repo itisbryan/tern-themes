@@ -1,0 +1,14 @@
+{
+  "id": "w-spring",
+  "name": "W · Spring",
+  "author": "wanony",
+  "about": "",
+  "license": "See source repository",
+  "source": "https://github.com/wanony/w-t3-theme/blob/main/themes/w-spring.json",
+  "added": "2026-12-20",
+  "stars": 0,
+  "css": {
+    "dark": "dark-w-spring.css",
+    "light": "light-w-spring.css"
+  }
+}

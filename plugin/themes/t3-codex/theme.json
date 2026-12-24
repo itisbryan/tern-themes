@@ -1,0 +1,14 @@
+{
+  "id": "t3-codex",
+  "name": "T3 Codex",
+  "author": "HarjjotSinghh",
+  "about": "The Codex app look for T3 Code. One theme file, dark and light.",
+  "license": "MIT",
+  "source": "https://github.com/HarjjotSinghh/t3-codex/blob/main/themes/t3-codex.json",
+  "added": "2026-11-15",
+  "stars": 0,
+  "css": {
+    "dark": "dark-t3-codex.css",
+    "light": "light-t3-codex.css"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "panda-syntax",
+  "name": "Panda Syntax",
+  "author": "MatiasCiccone",
+  "about": "Port of Panda Syntax by Siamak Mokhtari (© 2016, MIT), with a darker canvas after Panda Calibrated by Mahir Hami Abrar (© 2026, MIT). Mint, pink and peach on charcoal.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/panda-syntax/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-panda-syntax.css"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "arcs-05",
+  "name": "Dither Live",
+  "author": "itisbryan",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/fursonek/t3code-themes",
+  "added": "2026-11-14",
+  "css": {
+    "dark": "dark-arcs-05.css"
+  }
+}

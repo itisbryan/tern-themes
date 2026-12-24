@@ -1,0 +1,13 @@
+{
+  "id": "omarchy-tac-1",
+  "name": "Omarchy — TAC 1",
+  "author": "Dwite",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/Dwite/awesome-t3-code-themes/blob/main/themes/omarchy-tac-1/theme.json",
+  "added": "2026-11-14",
+  "stars": 3,
+  "css": {
+    "dark": "dark-omarchy-tac-1.css"
+  }
+}

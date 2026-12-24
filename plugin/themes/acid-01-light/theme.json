@@ -1,0 +1,13 @@
+{
+  "id": "acid-01-light",
+  "name": "ACID-01 · Daylight Instrument",
+  "author": "tsirbiladze",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/tsirbiladze/t3code-theme-acid-01/blob/main/acid-01-light.json",
+  "added": "2026-11-19",
+  "stars": 2,
+  "css": {
+    "light": "light-acid-01-light.css"
+  }
+}

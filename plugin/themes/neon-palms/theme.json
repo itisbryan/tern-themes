@@ -1,0 +1,13 @@
+{
+  "id": "neon-palms",
+  "name": "GTA VI - Vice City",
+  "author": "zildjiannesta",
+  "about": "GTA 6 (GTA VI) Vice City vibes: purple-to-amber Miami sunset behind palm silhouettes, plum composer, and a pink-lilac game-style settings menu.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/neon-palms/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-neon-palms.css"
+  }
+}

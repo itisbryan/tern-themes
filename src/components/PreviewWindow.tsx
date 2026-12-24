@@ -1,7 +1,7 @@
 import interUrl from "@fontsource-variable/inter/files/inter-latin-wght-normal.woff2?url";
 import { useEffect, useRef, useState } from "react";
 import type { CatalogTheme, Mode, Palette } from "../engine/types.ts";
-import { fileUrl, shotUrl } from "../lib/config.ts";
+import { shotUrl } from "../lib/config.ts";
 import { loadedNow, loadTheme, modeFor, paletteOf } from "../lib/themes.ts";
 import appCss from "../preview/app.css?raw";
 import { applyPreview, PREVIEW_HEIGHT, PREVIEW_WIDTH, previewDocument } from "../preview/document.ts";
@@ -13,11 +13,8 @@ const source = previewDocument(
 );
 
 /** Resolves when the theme can be drawn complete: a window that fills in piece by piece flickers. */
-const drawable = (doc: Document, image: string | undefined) => {
-  const picture = new Image();
-  if (image) picture.src = image;
-  return Promise.allSettled([doc.fonts.load('400 14px "Inter Variable"'), image && picture.decode()]);
-};
+const drawable = (doc: Document) =>
+  doc.fonts.load('400 14px "Inter Variable"').then(() => undefined);
 
 type Props = {
   mode: Mode;
@@ -61,21 +58,18 @@ export function PreviewWindow({ theme, palette, mode, gliding = false, poster = 
     if (!ready || !doc) return;
     doc.documentElement.toggleAttribute("data-gliding", gliding);
     let current = true;
-    const image = theme?.image ? absolute(fileUrl(theme.image)) : undefined;
     const put = (colors: Palette, css: string) =>
       applyPreview(doc, {
         slug,
         mode: shown,
         palette: colors,
         css,
-        image,
-        opacity: theme?.opacity,
       });
     if (!theme) {
       put(palette, "");
       return;
     }
-    const show = () => drawable(doc, image).then(() => current && setDressed(slug));
+    const show = () => drawable(doc).then(() => current && setDressed(slug));
     const now = loadedNow(slug);
     if (now && !gliding) {
       put(now.file.palettes[shown] ?? paletteOf(theme, mode), now.file.css[shown] ?? "");

@@ -1,0 +1,13 @@
+{
+  "id": "cherry-noir",
+  "name": "Cherry Noir",
+  "author": "emmsixx",
+  "about": "",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/cherry-noir/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-cherry-noir.css"
+  }
+}

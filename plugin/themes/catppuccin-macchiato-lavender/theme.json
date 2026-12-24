@@ -1,0 +1,14 @@
+{
+  "id": "catppuccin-macchiato-lavender",
+  "name": "Catppuccin Macchiato (Lavender)",
+  "author": "ncn1issad",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/ncn1issad/t3-code/blob/main/themes/macchiato/catppuccin-macchiato-lavender.json",
+  "added": "2026-11-27",
+  "stars": 0,
+  "css": {
+    "dark": "dark-catppuccin-macchiato-lavender.css",
+    "light": "light-catppuccin-macchiato-lavender.css"
+  }
+}

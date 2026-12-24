@@ -1,0 +1,14 @@
+{
+  "id": "catppuccin-frappe-pink",
+  "name": "Catppuccin Frappé (Pink)",
+  "author": "ncn1issad",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/ncn1issad/t3-code/blob/main/themes/frappe/catppuccin-frappe-pink.json",
+  "added": "2026-11-27",
+  "stars": 0,
+  "css": {
+    "dark": "dark-catppuccin-frappe-pink.css",
+    "light": "light-catppuccin-frappe-pink.css"
+  }
+}

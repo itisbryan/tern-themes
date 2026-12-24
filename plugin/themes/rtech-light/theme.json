@@ -1,0 +1,13 @@
+{
+  "id": "rtech-light",
+  "name": "rTech · Light",
+  "author": "rodaddy",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/rodaddy/rTech-themes/blob/main/themes/rtech-light.json",
+  "added": "2026-12-18",
+  "stars": 0,
+  "css": {
+    "light": "light-rtech-light.css"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "w-summer",
+  "name": "W · Summer",
+  "author": "wanony",
+  "about": "",
+  "license": "See source repository",
+  "source": "https://github.com/wanony/w-t3-theme/blob/main/themes/w-summer.json",
+  "added": "2026-12-20",
+  "stars": 0,
+  "css": {
+    "dark": "dark-w-summer.css",
+    "light": "light-w-summer.css"
+  }
+}

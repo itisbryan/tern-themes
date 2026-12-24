@@ -1,0 +1,14 @@
+{
+  "id": "t3-mistral-heylyfe",
+  "name": "Mistral T3",
+  "author": "heylyfe",
+  "about": "Mistral / vibe themed t3 code theme",
+  "license": "MIT",
+  "source": "https://github.com/heylyfe/mistral-t3/blob/main/t3-mistral.json",
+  "added": "2026-11-19",
+  "stars": 0,
+  "css": {
+    "dark": "dark-t3-mistral-heylyfe.css",
+    "light": "light-t3-mistral-heylyfe.css"
+  }
+}

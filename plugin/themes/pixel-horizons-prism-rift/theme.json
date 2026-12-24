@@ -1,0 +1,14 @@
+{
+  "id": "pixel-horizons-prism-rift",
+  "name": "Prism Rift",
+  "author": "Majkey25",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/Majkey25/t3-pixel-themes/blob/main/themes/pixel-horizons-prism-rift.json",
+  "added": "2026-12-14",
+  "stars": 0,
+  "css": {
+    "dark": "dark-pixel-horizons-prism-rift.css",
+    "light": "light-pixel-horizons-prism-rift.css"
+  }
+}

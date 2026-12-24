@@ -1,0 +1,14 @@
+{
+  "id": "mac-studio-sea-green",
+  "name": "Mac Studio Sea Green",
+  "author": "EmmadUsmani",
+  "about": "",
+  "license": "See source repository",
+  "source": "https://github.com/EmmadUsmani/t3-themes/blob/main/themes/mac-studio-sea-green.json",
+  "added": "2026-11-23",
+  "stars": 1,
+  "css": {
+    "dark": "dark-mac-studio-sea-green.css",
+    "light": "light-mac-studio-sea-green.css"
+  }
+}

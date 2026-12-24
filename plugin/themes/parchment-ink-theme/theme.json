@@ -1,0 +1,14 @@
+{
+  "id": "parchment-ink-theme",
+  "name": "Parchment & Ink",
+  "author": "illescasDaniel",
+  "about": "Parchment & Ink: a Flexoki-inspired light/dark theme for T3 Code",
+  "license": "MIT",
+  "source": "https://github.com/illescasDaniel/parchment-ink-t3-code-theme/blob/main/parchment-ink.theme.json",
+  "added": "2026-11-23",
+  "stars": 0,
+  "css": {
+    "dark": "dark-parchment-ink-theme.css",
+    "light": "light-parchment-ink-theme.css"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "winui",
+  "name": "WinUI",
+  "author": "amrbashir",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/amrbashir/t3code-winui-theme/blob/master/winui.json",
+  "added": "2026-11-24",
+  "stars": 0,
+  "css": {
+    "dark": "dark-winui.css",
+    "light": "light-winui.css"
+  }
+}

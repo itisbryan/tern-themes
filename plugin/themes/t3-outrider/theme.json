@@ -1,0 +1,14 @@
+{
+  "id": "t3-outrider",
+  "name": "Outrider",
+  "author": "mako-code",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/mako-code/t3code-themes/blob/main/themes/t3-outrider.json",
+  "added": "2026-11-16",
+  "stars": 7,
+  "css": {
+    "dark": "dark-t3-outrider.css",
+    "light": "light-t3-outrider.css"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "matrix",
+  "name": "Matrix",
+  "author": "belfz",
+  "about": "Matrix digital-rain theme for T3 Code",
+  "license": "See source repository",
+  "source": "https://github.com/belfz/t3code-matrix-theme/blob/main/matrix.json",
+  "added": "2026-12-11",
+  "stars": 0,
+  "css": {
+    "dark": "dark-matrix.css"
+  }
+}

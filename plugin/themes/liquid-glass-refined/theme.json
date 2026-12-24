@@ -1,0 +1,14 @@
+{
+  "id": "liquid-glass-refined",
+  "name": "Liquid Glass Refined",
+  "author": "aroraraunaq",
+  "about": "Liquid Glass, but slightly refined.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/liquid-glass-refined/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-liquid-glass-refined.css",
+    "light": "light-liquid-glass-refined.css"
+  }
+}

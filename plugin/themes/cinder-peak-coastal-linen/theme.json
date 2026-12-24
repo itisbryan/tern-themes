@@ -1,0 +1,14 @@
+{
+  "id": "cinder-peak-coastal-linen",
+  "name": "Cinder Peak & Coastal Linen",
+  "author": "michtesar",
+  "about": "Warm dark cocoa & ember coral (Cinder Peak) paired with soft warm linen & coastal teal in light mode (Coastal Linen), ported from Rex.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/cinder-peak-coastal-linen/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-cinder-peak-coastal-linen.css",
+    "light": "light-cinder-peak-coastal-linen.css"
+  }
+}

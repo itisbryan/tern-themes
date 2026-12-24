@@ -1,0 +1,13 @@
+{
+  "id": "ember-glow",
+  "name": "Ember Glow",
+  "author": "burntcookiedough",
+  "about": "",
+  "license": "See source repository",
+  "source": "https://github.com/burntcookiedough/t3code-themes/blob/main/themes/ember-glow.json",
+  "added": "2026-11-16",
+  "stars": 1,
+  "css": {
+    "dark": "dark-ember-glow.css"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "kanagawa-justcris654",
+  "name": "Kanagawa",
+  "author": "JustCris654",
+  "about": "Kanagawa Wave theme for T3 Code with Mount Fuji, gentle waves and drifting sakura petals.",
+  "license": "See source repository",
+  "source": "https://github.com/JustCris654/t3code-kanagawa/blob/main/kanagawa.json",
+  "added": "2026-12-21",
+  "stars": 0,
+  "css": {
+    "dark": "dark-kanagawa-justcris654.css",
+    "light": "light-kanagawa-justcris654.css"
+  }
+}

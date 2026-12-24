@@ -1,0 +1,13 @@
+{
+  "id": "starry-ridge",
+  "name": "Starry Ridge",
+  "author": "DeepExtrema",
+  "about": "Starry Ridge: a night-sky theme for T3 Code",
+  "license": "See source repository",
+  "source": "https://github.com/DeepExtrema/t3code-starry-ridge/blob/main/theme.json",
+  "added": "2026-11-14",
+  "stars": 0,
+  "css": {
+    "dark": "dark-starry-ridge.css"
+  }
+}

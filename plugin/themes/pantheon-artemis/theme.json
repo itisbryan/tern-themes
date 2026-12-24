@@ -1,0 +1,14 @@
+{
+  "id": "pantheon-artemis",
+  "name": "Pantheon Artemis",
+  "author": "bigot41",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/bigot41/t3-olympus/blob/main/themes/pantheon-artemis.json",
+  "added": "2026-10-21",
+  "stars": 0,
+  "css": {
+    "dark": "dark-pantheon-artemis.css",
+    "light": "light-pantheon-artemis.css"
+  }
+}

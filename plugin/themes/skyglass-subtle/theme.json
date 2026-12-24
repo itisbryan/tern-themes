@@ -1,0 +1,13 @@
+{
+  "id": "skyglass-subtle",
+  "name": "Skyglass Subtle",
+  "author": "d3oxy",
+  "about": "A quieter Skyglass, remixed from valenxi0's original. The dithered comet, horizon and aurora are dimmed to sit behind your work, and the blue glass is now smoked black and grey.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/skyglass-subtle/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-skyglass-subtle.css"
+  }
+}

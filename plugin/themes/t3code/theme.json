@@ -1,0 +1,13 @@
+{
+  "id": "t3code",
+  "name": "Omarchy",
+  "author": "lucasbsartor",
+  "about": "Blood, a near-black theme with one red. For T3 Code, Zed, Ghostty and Omarchy.",
+  "license": "MIT",
+  "source": "https://github.com/lucasbsartor/themes/blob/main/blood/omarchy/t3code.json",
+  "added": "2026-12-23",
+  "stars": 0,
+  "css": {
+    "dark": "dark-t3code.css"
+  }
+}

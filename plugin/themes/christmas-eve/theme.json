@@ -1,0 +1,14 @@
+{
+  "id": "christmas-eve",
+  "name": "Christmas Eve (Minimal)",
+  "author": "TheYisusMano",
+  "about": "Minimal Christmas CSS overlay keeping T3 Code stock colors, with subtle red/green lights, snow, and a spinning 3D dot-matrix tree (dark & light).",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/christmas-eve/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-christmas-eve.css",
+    "light": "light-christmas-eve.css"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "hitbox",
+  "name": "Hitbox",
+  "author": "HitBox38",
+  "about": "Hitbox: a T3 Code theme with a drifting cyan grid, animated collision-box outlines, arcade controls, and dark and light palettes.",
+  "license": "MIT",
+  "source": "https://github.com/HitBox38/t3-hitbox-theme/blob/main/hitbox.json",
+  "added": "2026-11-16",
+  "stars": 0,
+  "css": {
+    "dark": "dark-hitbox.css",
+    "light": "light-hitbox.css"
+  }
+}

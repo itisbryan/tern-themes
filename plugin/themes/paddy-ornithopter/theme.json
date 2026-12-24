@@ -1,0 +1,14 @@
+{
+  "id": "paddy-ornithopter",
+  "name": "Paddy Ornithopter",
+  "author": "speerdo",
+  "about": "Ported from the P. Upright \\ Ornithopter VS Code theme by yile-ou: sand on deep muted amber, accented in amber",
+  "license": "See source repository",
+  "source": "https://github.com/speerdo/t3-code-themes-speerdo/blob/main/themes/paddy-ornithopter.json",
+  "added": "2026-08-27",
+  "stars": 0,
+  "css": {
+    "dark": "dark-paddy-ornithopter.css",
+    "light": "light-paddy-ornithopter.css"
+  }
+}

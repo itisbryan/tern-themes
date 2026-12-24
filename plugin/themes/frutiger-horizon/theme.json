@@ -1,0 +1,14 @@
+{
+  "id": "frutiger-horizon",
+  "name": "Frutiger Horizon",
+  "author": "vishanand",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/vishanand/t3-themes/blob/main/themes/frutiger-horizon.json",
+  "added": "2026-12-08",
+  "stars": 0,
+  "css": {
+    "dark": "dark-frutiger-horizon.css",
+    "light": "light-frutiger-horizon.css"
+  }
+}

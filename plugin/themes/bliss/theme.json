@@ -1,0 +1,14 @@
+{
+  "id": "bliss",
+  "name": "Bliss",
+  "author": "al0x99",
+  "about": "Rolling green hills under a blue sky, with glossy early-2000s desktop chrome: blue title bars, a taskbar sidebar and a green send button. Includes a night variant.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/bliss/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-bliss.css",
+    "light": "light-bliss.css"
+  }
+}

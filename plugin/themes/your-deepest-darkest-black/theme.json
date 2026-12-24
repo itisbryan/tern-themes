@@ -1,0 +1,13 @@
+{
+  "id": "your-deepest-darkest-black",
+  "name": "Your Deepest Darkest Black",
+  "author": "vkpdeveloper",
+  "about": "default theme in my t3code fork https://github.com/vkpdeveloper/t3code",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/your-deepest-darkest-black/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-your-deepest-darkest-black.css"
+  }
+}

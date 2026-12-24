@@ -1,0 +1,14 @@
+{
+  "id": "claude-desktop-sitefinitysteve",
+  "name": "Claude Desktop",
+  "author": "sitefinitysteve",
+  "about": "Claude desktop dark theme for T3 Code. Import claude-desktop.json for the full theme with custom CSS.",
+  "license": "MIT",
+  "source": "https://github.com/sitefinitysteve/Claude-Desktop-T3-Theme/blob/main/claude-desktop.json",
+  "added": "2026-11-23",
+  "stars": 0,
+  "css": {
+    "dark": "dark-claude-desktop-sitefinitysteve.css",
+    "light": "light-claude-desktop-sitefinitysteve.css"
+  }
+}

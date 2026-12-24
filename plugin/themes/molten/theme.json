@@ -1,0 +1,13 @@
+{
+  "id": "molten",
+  "name": "Molten",
+  "author": "joshsaintjacque",
+  "about": "Molten: a wax-lamp T3 Code theme whose glowing blobs heat up and rise while your agent works",
+  "license": "MIT",
+  "source": "https://github.com/joshsaintjacque/t3code-theme-molten/blob/main/molten.json",
+  "added": "2026-11-21",
+  "stars": 0,
+  "css": {
+    "dark": "dark-molten.css"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "pixel-horizons-dragon-pass",
+  "name": "Dragon Pass",
+  "author": "Majkey25",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/Majkey25/t3-pixel-themes/blob/main/themes/pixel-horizons-dragon-pass.json",
+  "added": "2026-12-14",
+  "stars": 0,
+  "css": {
+    "dark": "dark-pixel-horizons-dragon-pass.css",
+    "light": "light-pixel-horizons-dragon-pass.css"
+  }
+}

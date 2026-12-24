@@ -1,0 +1,13 @@
+{
+  "id": "ring-shadow-closeup",
+  "name": "Saturn Ring Shadow",
+  "author": "azixxxxx",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/azixxxxx/azi-t3-themes/blob/main/themes/ring-shadow-closeup.json",
+  "added": "2026-12-10",
+  "stars": 0,
+  "css": {
+    "dark": "dark-ring-shadow-closeup.css"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "paper-garden",
+  "name": "Paper Garden",
+  "author": "burntcookiedough",
+  "about": "",
+  "license": "See source repository",
+  "source": "https://github.com/burntcookiedough/t3code-themes/blob/main/themes/paper-garden.json",
+  "added": "2026-11-16",
+  "stars": 1,
+  "css": {
+    "light": "light-paper-garden.css"
+  }
+}

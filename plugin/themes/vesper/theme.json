@@ -1,0 +1,13 @@
+{
+  "id": "vesper",
+  "name": "Vesper",
+  "author": "PunGrumpy",
+  "about": "Peppermint and orange flavored dark theme for T3 Code.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/vesper/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-vesper.css"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "van-gogh-starry-night",
+  "name": "Van Gogh · The Starry Night",
+  "author": "Majkey25",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/Majkey25/t3-pixel-themes/blob/main/themes/van-gogh-starry-night.json",
+  "added": "2026-12-14",
+  "stars": 0,
+  "css": {
+    "dark": "dark-van-gogh-starry-night.css",
+    "light": "light-van-gogh-starry-night.css"
+  }
+}

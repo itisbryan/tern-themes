@@ -1,0 +1,13 @@
+{
+  "id": "nectar",
+  "name": "Nectar",
+  "author": "glarivie",
+  "about": "A soft One Dark-inspired theme with gently warmed grays and a golden accent. WCAG AA/AAA contrast, easy on the eyes.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/nectar/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-nectar.css"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "phosphor",
+  "name": "Phosphor",
+  "author": "joshsaintjacque",
+  "about": "Phosphor: an oscilloscope T3 Code theme that traces Lissajous figures while your agent works",
+  "license": "MIT",
+  "source": "https://github.com/joshsaintjacque/t3code-theme-phosphor/blob/main/phosphor.json",
+  "added": "2026-11-21",
+  "stars": 0,
+  "css": {
+    "dark": "dark-phosphor.css"
+  }
+}

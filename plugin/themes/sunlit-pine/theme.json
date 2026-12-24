@@ -1,0 +1,13 @@
+{
+  "id": "sunlit-pine",
+  "name": "Sunlit Pine",
+  "author": "tiliakoos",
+  "about": "Fresh pine-green light theme with crisp forest borders, sky-cyan focus accents, and warm woodland contrast.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/sunlit-pine/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "light": "light-sunlit-pine.css"
+  }
+}

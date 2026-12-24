@@ -1,0 +1,13 @@
+{
+  "id": "fjord-prism",
+  "name": "Fjord Prism",
+  "author": "tiliakoos",
+  "about": "Glacier-teal light theme with hot-magenta borders, sunlit yellow accents, and a faceted low-poly crystal background with drifting glow.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/fjord-prism/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "light": "light-fjord-prism.css"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "tilt",
+  "name": "Tilt",
+  "author": "joshsaintjacque",
+  "about": "Tilt: a pinball-playfield T3 Code theme with insert lights and a score reel that run while your agent works",
+  "license": "MIT",
+  "source": "https://github.com/joshsaintjacque/t3code-theme-tilt/blob/main/tilt.json",
+  "added": "2026-11-21",
+  "stars": 0,
+  "css": {
+    "dark": "dark-tilt.css"
+  }
+}

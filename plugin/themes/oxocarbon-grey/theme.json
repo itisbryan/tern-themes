@@ -1,0 +1,13 @@
+{
+  "id": "oxocarbon-grey",
+  "name": "Oxocarbon Grey",
+  "author": "viraj-s15",
+  "about": "",
+  "license": "See source repository",
+  "source": "https://github.com/viraj-s15/t3code-themes/blob/main/oxocarbon-grey.json",
+  "added": "2026-09-30",
+  "stars": 0,
+  "css": {
+    "dark": "dark-oxocarbon-grey.css"
+  }
+}

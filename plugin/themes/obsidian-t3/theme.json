@@ -1,0 +1,13 @@
+{
+  "id": "obsidian-t3",
+  "name": "Obsidian T3",
+  "author": "itsarvinddev",
+  "about": "",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/obsidian-t3/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-obsidian-t3.css"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "paddy-floresta",
+  "name": "Paddy Floresta",
+  "author": "speerdo",
+  "about": "Ported from the P. Upright \\ Floresta VS Code theme by yile-ou: salmon on deep cyan, accented in green",
+  "license": "See source repository",
+  "source": "https://github.com/speerdo/t3-code-themes-speerdo/blob/main/themes/paddy-floresta.json",
+  "added": "2026-08-27",
+  "stars": 0,
+  "css": {
+    "dark": "dark-paddy-floresta.css",
+    "light": "light-paddy-floresta.css"
+  }
+}

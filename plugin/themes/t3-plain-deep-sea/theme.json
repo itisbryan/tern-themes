@@ -1,0 +1,14 @@
+{
+  "id": "t3-plain-deep-sea",
+  "name": "Plain Deep Sea",
+  "author": "mako-code",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/mako-code/t3code-themes/blob/main/themes/t3-plain-deep-sea.json",
+  "added": "2026-11-16",
+  "stars": 7,
+  "css": {
+    "dark": "dark-t3-plain-deep-sea.css",
+    "light": "light-t3-plain-deep-sea.css"
+  }
+}

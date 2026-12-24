@@ -1,0 +1,14 @@
+{
+  "id": "catppuccin-mocha-pink",
+  "name": "Catppuccin Mocha (Pink)",
+  "author": "ncn1issad",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/ncn1issad/t3-code/blob/main/themes/mocha/catppuccin-mocha-pink.json",
+  "added": "2026-11-27",
+  "stars": 0,
+  "css": {
+    "dark": "dark-catppuccin-mocha-pink.css",
+    "light": "light-catppuccin-mocha-pink.css"
+  }
+}

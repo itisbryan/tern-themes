@@ -1,0 +1,14 @@
+{
+  "id": "t3-delta-study",
+  "name": "Delta Study",
+  "author": "mako-code",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/mako-code/t3code-themes/blob/main/themes/t3-delta-study.json",
+  "added": "2026-11-16",
+  "stars": 7,
+  "css": {
+    "dark": "dark-t3-delta-study.css",
+    "light": "light-t3-delta-study.css"
+  }
+}

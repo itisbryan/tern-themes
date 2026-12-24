@@ -1,0 +1,13 @@
+{
+  "id": "living-code-frost",
+  "name": "Living Code Frost",
+  "author": "living-code-theme",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/living-code-theme/t3code/blob/main/themes/living-code-frost.json",
+  "added": "2026-11-25",
+  "stars": 0,
+  "css": {
+    "dark": "dark-living-code-frost.css"
+  }
+}

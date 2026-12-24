@@ -1,0 +1,14 @@
+{
+  "id": "middle-earth",
+  "name": "Middle-earth",
+  "author": "niroula-kushal",
+  "about": "",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/middle-earth/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-middle-earth.css",
+    "light": "light-middle-earth.css"
+  }
+}

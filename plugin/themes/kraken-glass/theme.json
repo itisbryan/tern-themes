@@ -1,0 +1,14 @@
+{
+  "id": "kraken-glass",
+  "name": "Kraken Glass",
+  "author": "rynfar",
+  "about": "Custom Kraken Glass & Kraken Kinetic themes for T3 Code",
+  "license": "See source repository",
+  "source": "https://github.com/rynfar/t3-kraken-themes/blob/main/themes/kraken-glass.json",
+  "added": "2026-11-19",
+  "stars": 0,
+  "css": {
+    "dark": "dark-kraken-glass.css",
+    "light": "light-kraken-glass.css"
+  }
+}

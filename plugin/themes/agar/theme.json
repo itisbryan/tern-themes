@@ -1,0 +1,13 @@
+{
+  "id": "agar",
+  "name": "Agar",
+  "author": "joshsaintjacque",
+  "about": "Agar: a lab-notebook T3 Code theme where culture plates grow colonies while your agent works",
+  "license": "MIT",
+  "source": "https://github.com/joshsaintjacque/t3code-theme-agar/blob/main/agar.json",
+  "added": "2026-11-21",
+  "stars": 0,
+  "css": {
+    "light": "light-agar.css"
+  }
+}

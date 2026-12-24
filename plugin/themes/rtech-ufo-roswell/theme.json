@@ -1,0 +1,13 @@
+{
+  "id": "rtech-ufo-roswell",
+  "name": "rTech · UFO · Roswell Noon",
+  "author": "rodaddy",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/rodaddy/rTech-themes/blob/main/themes/rtech-ufo-roswell.json",
+  "added": "2026-12-18",
+  "stars": 0,
+  "css": {
+    "light": "light-rtech-ufo-roswell.css"
+  }
+}

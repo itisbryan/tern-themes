@@ -1,0 +1,14 @@
+{
+  "id": "idea-islands",
+  "name": "IDEA Islands",
+  "author": "marcowuethrich",
+  "about": "IDEA Islands: a JetBrains-inspired dark and light theme for T3 Code",
+  "license": "MIT",
+  "source": "https://github.com/marcowuethrich/t3code-idea-islands-theme/blob/main/idea-islands.json",
+  "added": "2026-10-30",
+  "stars": 0,
+  "css": {
+    "dark": "dark-idea-islands.css",
+    "light": "light-idea-islands.css"
+  }
+}

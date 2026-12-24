@@ -1,0 +1,14 @@
+{
+  "id": "pixel-horizons-bookshop-rain",
+  "name": "Bookshop Rain",
+  "author": "Majkey25",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/Majkey25/t3-pixel-themes/blob/main/themes/pixel-horizons-bookshop-rain.json",
+  "added": "2026-12-14",
+  "stars": 0,
+  "css": {
+    "dark": "dark-pixel-horizons-bookshop-rain.css",
+    "light": "light-pixel-horizons-bookshop-rain.css"
+  }
+}

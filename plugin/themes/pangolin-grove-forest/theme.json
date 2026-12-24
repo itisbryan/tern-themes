@@ -1,0 +1,14 @@
+{
+  "id": "pangolin-grove-forest",
+  "name": "Pangolin Grove Forest",
+  "author": "pratyay2374",
+  "about": "Pangolin Grove remix in mossy green, light + dark. Leaves fall, ants march to a pangolin that curls its tail when you hover the composer. Remix of Pangolin Grove by ngthaotrang.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/pangolin-grove-forest/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-pangolin-grove-forest.css",
+    "light": "light-pangolin-grove-forest.css"
+  }
+}

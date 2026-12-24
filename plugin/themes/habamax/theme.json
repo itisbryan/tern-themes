@@ -1,0 +1,14 @@
+{
+  "id": "habamax",
+  "name": "Habamax",
+  "author": "mark-vella",
+  "about": "Habamax (dark) and Xamabah (light) theme for T3 Code, based on the Vim colorschemes by Maxim Kim",
+  "license": "MIT",
+  "source": "https://github.com/mark-vella/t3code-habamax/blob/main/habamax.json",
+  "added": "2026-11-14",
+  "stars": 0,
+  "css": {
+    "dark": "dark-habamax.css",
+    "light": "light-habamax.css"
+  }
+}

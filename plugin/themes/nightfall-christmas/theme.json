@@ -1,0 +1,14 @@
+{
+  "id": "nightfall-christmas",
+  "name": "Nightfall",
+  "author": "wrestle-R",
+  "about": "",
+  "license": "See source repository",
+  "source": "https://github.com/wrestle-R/T3code-Themes/blob/main/next/public/downloads/nightfall-christmas.json",
+  "added": "2026-11-26",
+  "stars": 4,
+  "css": {
+    "dark": "dark-nightfall-christmas.css",
+    "light": "light-nightfall-christmas.css"
+  }
+}

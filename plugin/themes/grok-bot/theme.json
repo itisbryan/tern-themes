@@ -1,0 +1,14 @@
+{
+  "id": "grok-bot",
+  "name": "Grok Bot",
+  "author": "p4cs-974",
+  "about": "Grok Bot-style theme for T3 Code, installable by your agent",
+  "license": "MIT",
+  "source": "https://github.com/p4cs-974/t3-grok-bot/blob/main/theme.json",
+  "added": "2026-11-14",
+  "stars": 0,
+  "css": {
+    "dark": "dark-grok-bot.css",
+    "light": "light-grok-bot.css"
+  }
+}

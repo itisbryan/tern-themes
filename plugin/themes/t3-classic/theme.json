@@ -1,0 +1,14 @@
+{
+  "id": "t3-classic",
+  "name": "Classic",
+  "author": "mako-code",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/mako-code/t3code-themes/blob/main/themes/t3-classic.json",
+  "added": "2026-11-16",
+  "stars": 7,
+  "css": {
+    "dark": "dark-t3-classic.css",
+    "light": "light-t3-classic.css"
+  }
+}

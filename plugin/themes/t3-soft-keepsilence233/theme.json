@@ -1,0 +1,14 @@
+{
+  "id": "t3-soft-keepsilence233",
+  "name": "T3 Soft",
+  "author": "keepsilence233",
+  "about": "",
+  "license": "See source repository",
+  "source": "https://github.com/keepsilence233/t3-themes-personal/blob/main/themes/t3-soft.json",
+  "added": "2026-12-04",
+  "stars": 0,
+  "css": {
+    "dark": "dark-t3-soft-keepsilence233.css",
+    "light": "light-t3-soft-keepsilence233.css"
+  }
+}

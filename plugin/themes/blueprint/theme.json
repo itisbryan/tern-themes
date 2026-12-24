@@ -1,0 +1,13 @@
+{
+  "id": "blueprint",
+  "name": "Blueprint",
+  "author": "joshsaintjacque",
+  "about": "Blueprint: a cyanotype theme for T3 Code that draws while your agent works.",
+  "license": "MIT",
+  "source": "https://github.com/joshsaintjacque/t3code-theme-blueprint/blob/main/blueprint.json",
+  "added": "2026-11-18",
+  "stars": 0,
+  "css": {
+    "dark": "dark-blueprint.css"
+  }
+}

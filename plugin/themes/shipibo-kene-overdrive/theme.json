@@ -1,0 +1,13 @@
+{
+  "id": "shipibo-kene-overdrive",
+  "name": "Shipibo Kené Overdrive",
+  "author": "rgolbs",
+  "about": "Sacred Shipibo Kené geometric tapestry on deep cosmic violet with electric cyan, magenta, and gold accents.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/shipibo-kene-overdrive/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-shipibo-kene-overdrive.css"
+  }
+}

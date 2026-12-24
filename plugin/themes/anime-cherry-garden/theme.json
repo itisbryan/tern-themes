@@ -1,0 +1,13 @@
+{
+  "id": "anime-cherry-garden",
+  "name": "Serene Sakura Garden",
+  "author": "parth5012",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/parth5012/t3-plugins/blob/main/themes/community/anime-cherry-garden.json",
+  "added": "2026-11-21",
+  "stars": 0,
+  "css": {
+    "dark": "dark-anime-cherry-garden.css"
+  }
+}

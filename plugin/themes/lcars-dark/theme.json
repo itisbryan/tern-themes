@@ -1,0 +1,14 @@
+{
+  "id": "lcars-dark",
+  "name": "LCARS (dark only)",
+  "author": "peter-lewis",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/peter-lewis/t3-lcars-theme/blob/main/themes/compact/lcars-dark.json",
+  "added": "2026-11-17",
+  "stars": 1,
+  "css": {
+    "dark": "dark-lcars-dark.css",
+    "light": "light-lcars-dark.css"
+  }
+}

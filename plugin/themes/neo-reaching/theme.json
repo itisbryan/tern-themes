@@ -1,0 +1,13 @@
+{
+  "id": "neo-reaching",
+  "name": "Neo Reaching",
+  "author": "DeepExtrema",
+  "about": "Neo Reaching: a T3 Code theme with Reaching's hands, Nyx's aurora in dots and Nyx Plus's panels",
+  "license": "See source repository",
+  "source": "https://github.com/DeepExtrema/t3code-neo-reaching/blob/main/theme.json",
+  "added": "2026-11-24",
+  "stars": 0,
+  "css": {
+    "dark": "dark-neo-reaching.css"
+  }
+}

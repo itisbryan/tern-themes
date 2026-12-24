@@ -1,0 +1,13 @@
+{
+  "id": "contour",
+  "name": "Contour",
+  "author": "joshsaintjacque",
+  "about": "Contour: a topographic survey-map T3 Code theme whose contours shift while your agent works",
+  "license": "MIT",
+  "source": "https://github.com/joshsaintjacque/t3code-theme-contour/blob/main/contour.json",
+  "added": "2026-11-21",
+  "stars": 0,
+  "css": {
+    "light": "light-contour.css"
+  }
+}

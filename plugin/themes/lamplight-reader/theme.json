@@ -1,0 +1,14 @@
+{
+  "id": "lamplight-reader",
+  "name": "Lamplight Reader",
+  "author": "kashyapmanu",
+  "about": "A warm, low-glare reading theme for T3 Code, with light and dark modes",
+  "license": "MIT",
+  "source": "https://github.com/kashyapmanu/lamplight-reader/blob/main/lamplight-reader.json",
+  "added": "2026-12-06",
+  "stars": 0,
+  "css": {
+    "dark": "dark-lamplight-reader.css",
+    "light": "light-lamplight-reader.css"
+  }
+}

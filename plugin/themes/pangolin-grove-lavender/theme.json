@@ -1,0 +1,14 @@
+{
+  "id": "pangolin-grove-lavender",
+  "name": "Pangolin Grove Lavender",
+  "author": "pratyay2374",
+  "about": "Pangolin Grove remix in soft lavender, light + dark. Leaves fall, ants march to a pangolin that curls its tail when you hover the composer. Remix of Pangolin Grove by ngthaotrang.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/pangolin-grove-lavender/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-pangolin-grove-lavender.css",
+    "light": "light-pangolin-grove-lavender.css"
+  }
+}

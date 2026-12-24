@@ -1,0 +1,14 @@
+{
+  "id": "claude-desktop-markshan00",
+  "name": "Claude Desktop",
+  "author": "markshan00",
+  "about": "Claude Desktop-inspired light and dark themes for T3 Code. Native JSON, warm neutrals, clay accents.",
+  "license": "MIT",
+  "source": "https://github.com/markshan00/t3code-claude-theme/blob/main/claude-desktop.json",
+  "added": "2026-10-24",
+  "stars": 0,
+  "css": {
+    "dark": "dark-claude-desktop-markshan00.css",
+    "light": "light-claude-desktop-markshan00.css"
+  }
+}

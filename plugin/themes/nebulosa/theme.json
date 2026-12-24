@@ -1,0 +1,13 @@
+{
+  "id": "nebulosa",
+  "name": "Nebulosa",
+  "author": "marcosotomac",
+  "about": "",
+  "license": "See source repository",
+  "source": "https://github.com/marcosotomac/t3code-themes/blob/main/themes/nebulosa.json",
+  "added": "2026-11-16",
+  "stars": 0,
+  "css": {
+    "dark": "dark-nebulosa.css"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "op-night-shift",
+  "name": "ObservePoint Night Shift",
+  "author": "jackmparker",
+  "about": "",
+  "license": "See source repository",
+  "source": "https://github.com/jackmparker/t3-observepoint-themes/blob/main/themes/op-night-shift.json",
+  "added": "2026-11-18",
+  "stars": 0,
+  "css": {
+    "dark": "dark-op-night-shift.css",
+    "light": "light-op-night-shift.css"
+  }
+}

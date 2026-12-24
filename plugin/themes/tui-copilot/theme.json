@@ -1,0 +1,14 @@
+{
+  "id": "tui-copilot",
+  "name": "TUI Copilot CLI",
+  "author": "5aumit",
+  "about": "Terminal-first TUI layout inspired by GitHub Copilot CLI with Primer Dark/Light surfaces, violet and cyan accents, and a matching CRT splash.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/tui-copilot/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-tui-copilot.css",
+    "light": "light-tui-copilot.css"
+  }
+}

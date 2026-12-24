@@ -98,7 +98,7 @@ export function similar(theme: CatalogTheme, mode: Mode, count: number): Catalog
 }
 
 export type Sort = "popular" | "new" | "color" | "name";
-export type Style = "animated" | "art" | "plain" | "both";
+export type Style = "both" | "single";
 export type Query = { text: string; styles: Style[]; sort: Sort; links: boolean };
 
 const collator = new Intl.Collator("en", { numeric: true, sensitivity: "base" });
@@ -115,10 +115,8 @@ export function search(query: Query, mode: Mode): CatalogTheme[] {
   const words = color ? [] : query.text.toLowerCase().split(/\s+/).filter(Boolean);
   const list = catalog.themes.filter((t) => {
     if (!t.modes[mode] || (!query.links && !t.hosted)) return false;
-    if (query.styles.includes("animated") && !t.animated) return false;
-    if (query.styles.includes("art") && !t.art) return false;
-    if (query.styles.includes("plain") && (t.art || t.css > 0)) return false;
     if (query.styles.includes("both") && !(t.modes.dark && t.modes.light)) return false;
+    if (query.styles.includes("single") && t.modes.dark && t.modes.light) return false;
     if (words.length === 0) return true;
     const haystack = `${t.name} ${t.author} ${t.about} ${t.slug}`.toLowerCase();
     return words.every((word) => haystack.includes(word));

@@ -1,0 +1,14 @@
+{
+  "id": "night-rain-calm",
+  "name": "Night Rain Calm",
+  "author": "doublezz10",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/doublezz10/t3_themes/blob/main/night-rain-calm/theme.json",
+  "added": "2026-11-15",
+  "stars": 0,
+  "css": {
+    "dark": "dark-night-rain-calm.css",
+    "light": "light-night-rain-calm.css"
+  }
+}

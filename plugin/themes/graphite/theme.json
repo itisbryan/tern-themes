@@ -1,0 +1,14 @@
+{
+  "id": "graphite",
+  "name": "Graphite",
+  "author": "Deepusleepy",
+  "about": "Makes T3 Code look like Cursor.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/graphite/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-graphite.css",
+    "light": "light-graphite.css"
+  }
+}

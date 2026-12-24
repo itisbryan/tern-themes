@@ -1,0 +1,13 @@
+{
+  "id": "mac-os-9",
+  "name": "Mac OS 9",
+  "author": "mike",
+  "about": "Platinum bevels, an indigo desktop, lavender selections and ridged scroll thumbs.",
+  "license": "See source repository",
+  "source": "https://github.com/mvarian/t3-classic-mac-themes/blob/main/themes/mac-os-9.json",
+  "added": "2026-12-18",
+  "stars": 0,
+  "css": {
+    "light": "light-mac-os-9.css"
+  }
+}

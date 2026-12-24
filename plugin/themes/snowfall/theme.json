@@ -1,0 +1,13 @@
+{
+  "id": "snowfall",
+  "name": "Snowfall · 雪夜",
+  "author": "JIE-AO",
+  "about": "A quiet winter theme for T3 Code — snowfall, thin snow ridges and fading frost.",
+  "license": "See source repository",
+  "source": "https://github.com/JIE-AO/t3-snowfall-theme/blob/main/snowfall.json",
+  "added": "2026-12-05",
+  "stars": 1,
+  "css": {
+    "dark": "dark-snowfall.css"
+  }
+}

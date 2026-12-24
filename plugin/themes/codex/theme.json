@@ -1,0 +1,14 @@
+{
+  "id": "codex",
+  "name": "Codex",
+  "author": "Luna5ama",
+  "about": "My T3 Code config: theme, keybindings, UI and model preferences",
+  "license": "See source repository",
+  "source": "https://github.com/Luna5ama/t3-cfg/blob/main/userdata/themes/codex.json",
+  "added": "2026-12-07",
+  "stars": 0,
+  "css": {
+    "dark": "dark-codex.css",
+    "light": "light-codex.css"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "washi",
+  "name": "Washi",
+  "author": "joshsaintjacque",
+  "about": "Washi: a calm paper-and-sumi T3 Code theme where ink blooms while your agent works and a seal stamps when it's done",
+  "license": "MIT",
+  "source": "https://github.com/joshsaintjacque/t3code-theme-washi/blob/main/washi.json",
+  "added": "2026-11-21",
+  "stars": 0,
+  "css": {
+    "light": "light-washi.css"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "neon",
+  "name": "Neon",
+  "author": "itsthecsguy",
+  "about": "A true neon-gas orange theme for T3 Code with a softly pulsing incandescent composer glow",
+  "license": "MIT",
+  "source": "https://github.com/itsthecsguy/t3code-neon-theme/blob/main/neon.json",
+  "added": "2026-11-22",
+  "stars": 0,
+  "css": {
+    "dark": "dark-neon.css",
+    "light": "light-neon.css"
+  }
+}

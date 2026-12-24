@@ -1,0 +1,14 @@
+{
+  "id": "green-life",
+  "name": "Green Life",
+  "author": "michaelogunjimi",
+  "about": "A living botanical palette of moss, fern, and sunlit sage with a deep forest dark mode.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/green-life/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-green-life.css",
+    "light": "light-green-life.css"
+  }
+}

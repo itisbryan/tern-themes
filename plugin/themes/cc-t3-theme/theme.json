@@ -1,0 +1,14 @@
+{
+  "id": "cc-t3-theme",
+  "name": "CC",
+  "author": "dnlvskey",
+  "about": "CC: a T3 Code theme that follows the look of the Claude Code desktop app",
+  "license": "MIT",
+  "source": "https://github.com/dnlvskey/t3code-cc-theme/blob/main/cc.t3-theme.json",
+  "added": "2026-11-16",
+  "stars": 0,
+  "css": {
+    "dark": "dark-cc-t3-theme.css",
+    "light": "light-cc-t3-theme.css"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "star-wars",
+  "name": "Star Wars",
+  "author": "niroula-kushal",
+  "about": "",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/star-wars/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-star-wars.css",
+    "light": "light-star-wars.css"
+  }
+}

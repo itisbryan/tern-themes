@@ -1,0 +1,14 @@
+{
+  "id": "paddy-frost",
+  "name": "Paddy Frost",
+  "author": "speerdo",
+  "about": "Ported from the P. Upright \\ Frost VS Code theme by yile-ou: teal on pale grey, lit from the same range",
+  "license": "See source repository",
+  "source": "https://github.com/speerdo/t3-code-themes-speerdo/blob/main/themes/paddy-frost.json",
+  "added": "2026-08-27",
+  "stars": 0,
+  "css": {
+    "dark": "dark-paddy-frost.css",
+    "light": "light-paddy-frost.css"
+  }
+}

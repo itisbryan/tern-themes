@@ -1,0 +1,14 @@
+{
+  "id": "vitesse",
+  "name": "Vitesse",
+  "author": "MangMax",
+  "about": "A clean, minimal T3Code adaptation of Anthony Fu's Vitesse theme, with matching light and dark variants.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/vitesse/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-vitesse.css",
+    "light": "light-vitesse.css"
+  }
+}

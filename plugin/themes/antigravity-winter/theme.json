@@ -1,0 +1,14 @@
+{
+  "id": "antigravity-winter",
+  "name": "Antigravity Winter",
+  "author": "peakoshi",
+  "about": "Paired Onyx dark and alabaster light winter theme for T3 Code, inspired by the AGY (Antigravity) winter theme",
+  "license": "MIT",
+  "source": "https://github.com/peakoshi/t3-antigravity-winter/blob/main/themes/antigravity-winter.json",
+  "added": "2026-12-07",
+  "stars": 0,
+  "css": {
+    "dark": "dark-antigravity-winter.css",
+    "light": "light-antigravity-winter.css"
+  }
+}

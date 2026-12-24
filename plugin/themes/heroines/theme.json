@@ -1,0 +1,13 @@
+{
+  "id": "heroines",
+  "name": "Heroines",
+  "author": "honeshabri",
+  "about": "Heroines: a light theme for T3 Code with provider-aware character sprites",
+  "license": "MIT",
+  "source": "https://github.com/honeshabri/t3code-theme-heroines/blob/main/heroines.json",
+  "added": "2026-11-22",
+  "stars": 0,
+  "css": {
+    "light": "light-heroines.css"
+  }
+}

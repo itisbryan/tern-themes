@@ -1,0 +1,14 @@
+{
+  "id": "orng-dither",
+  "name": "Orng Dither",
+  "author": "celeroncoder",
+  "about": "Orng theme for T3 Code with a dithered gradient chat background",
+  "license": "See source repository",
+  "source": "https://github.com/celeroncoder/t3code-orng-dither/blob/main/orng-dither.json",
+  "added": "2026-11-14",
+  "stars": 0,
+  "css": {
+    "dark": "dark-orng-dither.css",
+    "light": "light-orng-dither.css"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "van-gogh-sunflowers",
+  "name": "Van Gogh · Sunflowers",
+  "author": "Majkey25",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/Majkey25/t3-pixel-themes/blob/main/themes/van-gogh-sunflowers.json",
+  "added": "2026-12-14",
+  "stars": 0,
+  "css": {
+    "dark": "dark-van-gogh-sunflowers.css",
+    "light": "light-van-gogh-sunflowers.css"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "nyx-borealis",
+  "name": "Nyx Borealis",
+  "author": "gbaolt",
+  "about": "Nyx Borealis theme for T3 Code: blue night aurora, solid sidebar, compact model picker",
+  "license": "See source repository",
+  "source": "https://github.com/gbaolt/t3-nyx-borealis/blob/main/nyx-borealis.json",
+  "added": "2026-11-23",
+  "stars": 0,
+  "css": {
+    "dark": "dark-nyx-borealis.css"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "vertical-frost",
+  "name": "Vertical Frost",
+  "author": "LuiiHer",
+  "about": "Curated themes for T3Code inspired by Arc Browser liquid glass gradient aesthetics",
+  "license": "MIT",
+  "source": "https://github.com/LuiiHer/t3code-themes/blob/main/themes/vertical-frost.json",
+  "added": "2026-11-07",
+  "stars": 1,
+  "css": {
+    "dark": "dark-vertical-frost.css",
+    "light": "light-vertical-frost.css"
+  }
+}

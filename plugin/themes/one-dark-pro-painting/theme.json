@@ -1,0 +1,13 @@
+{
+  "id": "one-dark-pro-painting",
+  "name": "One Dark Pro + Painting",
+  "author": "luke23571113",
+  "about": "Monk by the Sea: a liquid-glass T3 Code theme with effort-reactive animations",
+  "license": "See source repository",
+  "source": "https://github.com/luke23571113/t3-theme/blob/main/src/theme.json",
+  "added": "2026-11-28",
+  "stars": 0,
+  "css": {
+    "dark": "dark-one-dark-pro-painting.css"
+  }
+}

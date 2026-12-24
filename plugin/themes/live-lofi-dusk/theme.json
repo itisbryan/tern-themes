@@ -1,0 +1,13 @@
+{
+  "id": "live-lofi-dusk",
+  "name": "Live Lofi Twilight Dusk",
+  "author": "parth5012",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/parth5012/t3-plugins/blob/main/themes/community/live-lofi-dusk.json",
+  "added": "2026-11-21",
+  "stars": 0,
+  "css": {
+    "dark": "dark-live-lofi-dusk.css"
+  }
+}

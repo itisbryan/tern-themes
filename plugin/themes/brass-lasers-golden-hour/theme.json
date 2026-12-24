@@ -1,0 +1,13 @@
+{
+  "id": "brass-lasers-golden-hour",
+  "name": "Brass Lasers Golden Hour",
+  "author": "heyoub",
+  "about": "Brass Lasers in subtropical daylight: papaya-cream paper, lagoon ink, hibiscus keywords, palm-green strings.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/brass-lasers-golden-hour/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "light": "light-brass-lasers-golden-hour.css"
+  }
+}

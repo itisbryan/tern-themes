@@ -1,0 +1,14 @@
+{
+  "id": "pantheon-poseidon",
+  "name": "Pantheon Poseidon",
+  "author": "bigot41",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/bigot41/t3-olympus/blob/main/themes/pantheon-poseidon.json",
+  "added": "2026-10-21",
+  "stars": 0,
+  "css": {
+    "dark": "dark-pantheon-poseidon.css",
+    "light": "light-pantheon-poseidon.css"
+  }
+}

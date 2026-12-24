@@ -1,0 +1,14 @@
+{
+  "id": "full-nier-automata",
+  "name": "NieR: Automata - Full CSS",
+  "author": "NorthPhoenix",
+  "about": "I took Dara's NieR color scheme and went further with it, adding full CSS overwrite, some decorations, and animations.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/full-nier-automata/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-full-nier-automata.css",
+    "light": "light-full-nier-automata.css"
+  }
+}

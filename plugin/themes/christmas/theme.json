@@ -1,0 +1,13 @@
+{
+  "id": "christmas",
+  "name": "Christmas",
+  "author": "thejdubb02",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/thejdubb02/t3-themes/blob/main/themes/christmas.json",
+  "added": "2026-12-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-christmas.css"
+  }
+}

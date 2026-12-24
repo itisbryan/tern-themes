@@ -1,0 +1,14 @@
+{
+  "id": "nightly",
+  "name": "Nightly",
+  "author": "germondai",
+  "about": "A living night sky with subtle topographic contours, violet clouds, animated stars, meteors, constellations and soft glass surfaces.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/nightly/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-nightly.css",
+    "light": "light-nightly.css"
+  }
+}

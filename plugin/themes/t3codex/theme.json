@@ -1,0 +1,14 @@
+{
+  "id": "t3codex",
+  "name": "T3 Codex",
+  "author": "nk-o",
+  "about": "A light, quiet T3 Code theme inspired by Codex and Grok",
+  "license": "MIT",
+  "source": "https://github.com/nk-o/t3codex/blob/main/t3codex.json",
+  "added": "2026-12-06",
+  "stars": 0,
+  "css": {
+    "dark": "dark-t3codex.css",
+    "light": "light-t3codex.css"
+  }
+}

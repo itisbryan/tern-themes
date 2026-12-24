@@ -1,0 +1,14 @@
+{
+  "id": "pocket-trainer",
+  "name": "Pocket Trainer: Ash Edition",
+  "author": "arvind-puthucode",
+  "about": "",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/pocket-trainer/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-pocket-trainer.css",
+    "light": "light-pocket-trainer.css"
+  }
+}

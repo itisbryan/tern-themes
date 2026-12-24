@@ -1,0 +1,13 @@
+{
+  "id": "claude-code",
+  "name": "Claude Code",
+  "author": "Melvynx",
+  "about": "Melvyn's T3 Code: custom interface, theme and /sous-chat skill, with a one-prompt installer",
+  "license": "MIT",
+  "source": "https://github.com/Melvynx/t3code-custom/blob/melvyn/melvyn/themes/claude-code.json",
+  "added": "2026-12-16",
+  "stars": 2,
+  "css": {
+    "dark": "dark-claude-code.css"
+  }
+}

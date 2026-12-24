@@ -1,0 +1,14 @@
+{
+  "id": "ember-reader-2",
+  "name": "Ember Reader 2",
+  "author": "kashyapmanu",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/kashyapmanu/t3code-themes/blob/main/ember/ember-reader-2.json",
+  "added": "2026-12-13",
+  "stars": 0,
+  "css": {
+    "dark": "dark-ember-reader-2.css",
+    "light": "light-ember-reader-2.css"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "vector-80",
+  "name": "Vector 80",
+  "author": "DeV-433",
+  "about": "A retro terminal with mint highlights, amber cursor accents, and a faint drafting grid. Switch between dark graphite and warm paper with the same crisp ruler marks and monospaced chat.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/vector-80/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-vector-80.css",
+    "light": "light-vector-80.css"
+  }
+}

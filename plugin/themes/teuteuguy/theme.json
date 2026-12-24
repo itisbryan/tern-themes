@@ -1,0 +1,14 @@
+{
+  "id": "teuteuguy",
+  "name": "teuteuguy",
+  "author": "teuteuguy",
+  "about": "A theme for T3 Code",
+  "license": "MIT",
+  "source": "https://github.com/teuteuguy/teuteuguy-t3-theme/blob/main/teuteuguy.json",
+  "added": "2026-11-18",
+  "stars": 0,
+  "css": {
+    "dark": "dark-teuteuguy.css",
+    "light": "light-teuteuguy.css"
+  }
+}

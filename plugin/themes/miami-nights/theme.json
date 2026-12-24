@@ -1,0 +1,13 @@
+{
+  "id": "miami-nights",
+  "name": "Miami Nights",
+  "author": "SunkenInTime",
+  "about": "Synthwave after dark: deep violet, hot pink, and a neon-cyan send button.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/miami-nights/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-miami-nights.css"
+  }
+}

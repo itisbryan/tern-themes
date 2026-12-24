@@ -1,0 +1,13 @@
+{
+  "id": "brass-lasers-soundcheck",
+  "name": "Brass Lasers Soundcheck",
+  "author": "heyoub",
+  "about": "Brass Lasers Soundcheck: a matte charcoal set. Muted pink, cyan, warm amber and green with the gloss sanded off.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/brass-lasers-soundcheck/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-brass-lasers-soundcheck.css"
+  }
+}

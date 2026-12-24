@@ -1,0 +1,14 @@
+{
+  "id": "ocean-abyss",
+  "name": "Ocean Abyss",
+  "author": "ocean-foundation",
+  "about": "Ocean Programming Language themes and plugins for Helix, Zed, Rex, T3 Code, bat, and more.",
+  "license": "Unlicense",
+  "source": "https://github.com/ocean-foundation/ocean-plugin/blob/main/t3code/ocean-abyss.json",
+  "added": "2026-11-24",
+  "stars": 2,
+  "css": {
+    "dark": "dark-ocean-abyss.css",
+    "light": "light-ocean-abyss.css"
+  }
+}

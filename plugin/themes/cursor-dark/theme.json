@@ -1,0 +1,14 @@
+{
+  "id": "cursor-dark",
+  "name": "Cursor",
+  "author": "Blueemi",
+  "about": "Cursor-style theme for T3 Code (dark + light)",
+  "license": "See source repository",
+  "source": "https://github.com/Blueemi/t3-cursor-theme/blob/main/cursor-dark.json",
+  "added": "2026-11-23",
+  "stars": 0,
+  "css": {
+    "dark": "dark-cursor-dark.css",
+    "light": "light-cursor-dark.css"
+  }
+}

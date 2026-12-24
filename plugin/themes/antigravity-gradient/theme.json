@@ -1,0 +1,14 @@
+{
+  "id": "antigravity-gradient",
+  "name": "Antigravity Gradient",
+  "author": "wuzi",
+  "about": "Antigravity-inspired gradient and galaxy themes for T3 Code",
+  "license": "See source repository",
+  "source": "https://github.com/wuzi/not-antigravity-t3code-theme/blob/main/themes/antigravity-gradient.json",
+  "added": "2026-11-25",
+  "stars": 0,
+  "css": {
+    "dark": "dark-antigravity-gradient.css",
+    "light": "light-antigravity-gradient.css"
+  }
+}

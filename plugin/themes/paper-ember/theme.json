@@ -1,0 +1,14 @@
+{
+  "id": "paper-ember",
+  "name": "Paper Ember",
+  "author": "SunkenInTime",
+  "about": "Warm paper light mode with a glowing charcoal-ember dark variant.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/paper-ember/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-paper-ember.css",
+    "light": "light-paper-ember.css"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "omarchy-last-horizon",
+  "name": "Omarchy — Last Horizon",
+  "author": "Dwite",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/Dwite/awesome-t3-code-themes/blob/main/themes/omarchy-last-horizon/theme.json",
+  "added": "2026-11-14",
+  "stars": 3,
+  "css": {
+    "dark": "dark-omarchy-last-horizon.css"
+  }
+}

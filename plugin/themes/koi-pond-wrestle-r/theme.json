@@ -1,0 +1,14 @@
+{
+  "id": "koi-pond-wrestle-r",
+  "name": "Koi pond",
+  "author": "wrestle-R",
+  "about": "",
+  "license": "See source repository",
+  "source": "https://github.com/wrestle-R/T3code-Themes/blob/main/next/public/downloads/koi-pond.json",
+  "added": "2026-11-26",
+  "stars": 4,
+  "css": {
+    "dark": "dark-koi-pond-wrestle-r.css",
+    "light": "light-koi-pond-wrestle-r.css"
+  }
+}

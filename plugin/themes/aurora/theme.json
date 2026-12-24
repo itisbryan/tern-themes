@@ -1,0 +1,13 @@
+{
+  "id": "aurora",
+  "name": "Aurora",
+  "author": "joshsaintjacque",
+  "about": "Aurora: a calm polar-night T3 Code theme with curtains of light that swell while your agent works",
+  "license": "MIT",
+  "source": "https://github.com/joshsaintjacque/t3code-theme-aurora/blob/main/aurora.json",
+  "added": "2026-11-21",
+  "stars": 0,
+  "css": {
+    "dark": "dark-aurora.css"
+  }
+}

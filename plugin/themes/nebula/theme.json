@@ -1,0 +1,13 @@
+{
+  "id": "nebula",
+  "name": "Nebula",
+  "author": "Libes6",
+  "about": "A drifting-nebula dark theme for T3 Code. One file, no fork.",
+  "license": "MIT",
+  "source": "https://github.com/Libes6/t3-nebula/blob/main/t3-nebula.json",
+  "added": "2026-11-15",
+  "stars": 2,
+  "css": {
+    "dark": "dark-nebula.css"
+  }
+}

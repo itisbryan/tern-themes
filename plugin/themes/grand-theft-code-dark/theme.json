@@ -1,0 +1,14 @@
+{
+  "id": "grand-theft-code-dark",
+  "name": "Grand Theft Code Dark",
+  "author": "rajathjn",
+  "about": "Grand Theft Code (clean) T3 Code theme with a dark mode",
+  "license": "MIT",
+  "source": "https://github.com/rajathjn/grand-theft-code-dark/blob/main/themes/grand-theft-code-dark.json",
+  "added": "2026-12-06",
+  "stars": 0,
+  "css": {
+    "dark": "dark-grand-theft-code-dark.css",
+    "light": "light-grand-theft-code-dark.css"
+  }
+}

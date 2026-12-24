@@ -1,0 +1,13 @@
+{
+  "id": "nextstep",
+  "name": "NeXTSTEP 3.3",
+  "author": "mike",
+  "about": "NeXTSTEP 3.3 Workspace Manager with black title bars, beveled gray menus, dimpled scrollers and a slate-purple desktop.",
+  "license": "See source repository",
+  "source": "https://github.com/mvarian/t3-classic-mac-themes/blob/main/themes/nextstep.json",
+  "added": "2026-12-18",
+  "stars": 0,
+  "css": {
+    "light": "light-nextstep.css"
+  }
+}

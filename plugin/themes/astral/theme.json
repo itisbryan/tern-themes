@@ -1,0 +1,13 @@
+{
+  "id": "astral",
+  "name": "Astral",
+  "author": "uzairansaruzi",
+  "about": "",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/astral/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-astral.css"
+  }
+}

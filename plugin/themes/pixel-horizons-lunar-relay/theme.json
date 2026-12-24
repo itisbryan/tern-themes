@@ -1,0 +1,14 @@
+{
+  "id": "pixel-horizons-lunar-relay",
+  "name": "Lunar Relay",
+  "author": "Majkey25",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/Majkey25/t3-pixel-themes/blob/main/themes/pixel-horizons-lunar-relay.json",
+  "added": "2026-12-14",
+  "stars": 0,
+  "css": {
+    "dark": "dark-pixel-horizons-lunar-relay.css",
+    "light": "light-pixel-horizons-lunar-relay.css"
+  }
+}

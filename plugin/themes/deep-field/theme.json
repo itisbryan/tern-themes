@@ -1,0 +1,13 @@
+{
+  "id": "deep-field",
+  "name": "Deep Field",
+  "author": "StivenKN",
+  "about": "Deep Field: an animated pixel-art space theme for T3 Code",
+  "license": "MIT",
+  "source": "https://github.com/StivenKN/t3code-deep-field/blob/main/deep-field.json",
+  "added": "2026-11-14",
+  "stars": 0,
+  "css": {
+    "dark": "dark-deep-field.css"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "pogon-matched",
+  "name": "Pogon Matched",
+  "author": "keepsilence233",
+  "about": "",
+  "license": "See source repository",
+  "source": "https://github.com/keepsilence233/t3-themes-personal/blob/main/themes/pogon.json",
+  "added": "2026-12-04",
+  "stars": 0,
+  "css": {
+    "dark": "dark-pogon-matched.css",
+    "light": "light-pogon-matched.css"
+  }
+}

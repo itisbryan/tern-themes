@@ -1,0 +1,14 @@
+{
+  "id": "pantheon-aphrodite",
+  "name": "Pantheon Aphrodite",
+  "author": "bigot41",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/bigot41/t3-olympus/blob/main/themes/pantheon-aphrodite.json",
+  "added": "2026-10-21",
+  "stars": 0,
+  "css": {
+    "dark": "dark-pantheon-aphrodite.css",
+    "light": "light-pantheon-aphrodite.css"
+  }
+}

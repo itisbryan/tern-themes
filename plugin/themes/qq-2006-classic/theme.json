@@ -1,0 +1,14 @@
+{
+  "id": "qq-2006-classic",
+  "name": "QQ 2006 水晶蓝怀旧",
+  "author": "zouhangwithsweet",
+  "about": "A crystal-blue, QQ-inspired community theme for T3 Code.",
+  "license": "MIT",
+  "source": "https://github.com/zouhangwithsweet/t3-qq-2006-classic/blob/main/qq-2006-classic.json",
+  "added": "2026-11-30",
+  "stars": 1,
+  "css": {
+    "dark": "dark-qq-2006-classic.css",
+    "light": "light-qq-2006-classic.css"
+  }
+}

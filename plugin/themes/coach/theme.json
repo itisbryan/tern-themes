@@ -1,0 +1,14 @@
+{
+  "id": "coach",
+  "name": "Coach",
+  "author": "kashyapmanu",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/kashyapmanu/t3code-themes/blob/main/coach/coach.json",
+  "added": "2026-12-13",
+  "stars": 0,
+  "css": {
+    "dark": "dark-coach.css",
+    "light": "light-coach.css"
+  }
+}

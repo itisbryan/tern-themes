@@ -1,0 +1,14 @@
+{
+  "id": "solarized",
+  "name": "Solarized",
+  "author": "chadhs",
+  "about": "Schoonover's Solarized, light and dark in one import. Cream paper and yellow highlights by day, deep cyan by night, blue accent, red and orange for status. Original 16-color palette, not a remix.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/solarized/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-solarized.css",
+    "light": "light-solarized.css"
+  }
+}

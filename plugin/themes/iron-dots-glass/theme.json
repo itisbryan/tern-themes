@@ -1,0 +1,13 @@
+{
+  "id": "iron-dots-glass",
+  "name": "Iron Dots · Glass",
+  "author": "noelrohi",
+  "about": "",
+  "license": "See source repository",
+  "source": "https://github.com/noelrohi/t3-themes/blob/main/archive/iron-dots-glass.json",
+  "added": "2026-11-15",
+  "stars": 0,
+  "css": {
+    "dark": "dark-iron-dots-glass.css"
+  }
+}

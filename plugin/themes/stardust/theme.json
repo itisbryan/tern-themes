@@ -1,0 +1,13 @@
+{
+  "id": "stardust",
+  "name": "Stardust",
+  "author": "Ne1ther",
+  "about": "Stardust, a dark T3 Code theme with ASCII motion, pixel confetti, and rainbow foil.",
+  "license": "See source repository",
+  "source": "https://github.com/Ne1ther/stardust-t3/blob/main/stardust.json",
+  "added": "2026-11-19",
+  "stars": 2,
+  "css": {
+    "dark": "dark-stardust.css"
+  }
+}

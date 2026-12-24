@@ -1,0 +1,13 @@
+{
+  "id": "windows-95",
+  "name": "Windows 95",
+  "author": "pwSathira",
+  "about": "A classic Windows 95 theme for T3 Code, with beveled controls and navy title bars.",
+  "license": "MIT",
+  "source": "https://github.com/pwSathira/t3code-windows-95-theme/blob/main/windows-95.json",
+  "added": "2026-11-16",
+  "stars": 0,
+  "css": {
+    "light": "light-windows-95.css"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "t3-caliper",
+  "name": "Caliper",
+  "author": "mako-code",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/mako-code/t3code-themes/blob/main/themes/t3-caliper.json",
+  "added": "2026-11-16",
+  "stars": 7,
+  "css": {
+    "dark": "dark-t3-caliper.css",
+    "light": "light-t3-caliper.css"
+  }
+}

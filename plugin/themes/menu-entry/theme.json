@@ -1,0 +1,13 @@
+{
+  "id": "menu-entry",
+  "name": "Sumi",
+  "author": "yotam1001",
+  "about": "Sumi: a living ink-wash theme for T3 Code. The wind rises while the agent works, and your messages are written out with a pen.",
+  "license": "MIT",
+  "source": "https://github.com/yotam1001/t3code-sumi/blob/main/sumi/menu-entry.json",
+  "added": "2026-12-08",
+  "stars": 0,
+  "css": {
+    "light": "light-menu-entry.css"
+  }
+}

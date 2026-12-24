@@ -1,0 +1,13 @@
+{
+  "id": "ff7-menu",
+  "name": "FF7 menu",
+  "author": "pragmathiq",
+  "about": "theme inspired by the FF7 game menu",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/ff7-menu/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-ff7-menu.css"
+  }
+}

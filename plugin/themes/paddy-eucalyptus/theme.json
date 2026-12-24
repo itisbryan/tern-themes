@@ -1,0 +1,14 @@
+{
+  "id": "paddy-eucalyptus",
+  "name": "Paddy Eucalyptus",
+  "author": "speerdo",
+  "about": "Ported from the P. Upright \\ Eucalyptus VS Code theme by yile-ou: amber on deep grey, lit from the same range",
+  "license": "See source repository",
+  "source": "https://github.com/speerdo/t3-code-themes-speerdo/blob/main/themes/paddy-eucalyptus.json",
+  "added": "2026-08-27",
+  "stars": 0,
+  "css": {
+    "dark": "dark-paddy-eucalyptus.css",
+    "light": "light-paddy-eucalyptus.css"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "dawn-patrol",
+  "name": "Dawn Patrol",
+  "author": "miketuckman",
+  "about": "A Jacksonville Beach sunrise with rolling surf and gliding gulls. A surfer and a patrol truck cross the composer. Light and dark modes. Adapted from Snowfall by @imranbarbhuiya.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/dawn-patrol/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-dawn-patrol.css",
+    "light": "light-dawn-patrol.css"
+  }
+}

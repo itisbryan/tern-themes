@@ -1,0 +1,14 @@
+{
+  "id": "claude-code-hafiezul",
+  "name": "Claude Code",
+  "author": "hafiezul",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/hafiezul/t3-cosplay/blob/main/themes/claude-code.json",
+  "added": "2026-11-23",
+  "stars": 0,
+  "css": {
+    "dark": "dark-claude-code-hafiezul.css",
+    "light": "light-claude-code-hafiezul.css"
+  }
+}

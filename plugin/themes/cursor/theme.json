@@ -1,0 +1,14 @@
+{
+  "id": "cursor",
+  "name": "Cursor",
+  "author": "hafiezul",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/hafiezul/t3-cosplay/blob/main/themes/cursor.json",
+  "added": "2026-11-23",
+  "stars": 0,
+  "css": {
+    "dark": "dark-cursor.css",
+    "light": "light-cursor.css"
+  }
+}

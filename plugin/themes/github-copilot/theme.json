@@ -1,0 +1,14 @@
+{
+  "id": "github-copilot",
+  "name": "GitHub Copilot",
+  "author": "gerardthehuman",
+  "about": "",
+  "license": "See source repository",
+  "source": "https://github.com/gerardthehuman/t3-code-themes/blob/main/themes/github-copilot.json",
+  "added": "2026-10-26",
+  "stars": 0,
+  "css": {
+    "dark": "dark-github-copilot.css",
+    "light": "light-github-copilot.css"
+  }
+}

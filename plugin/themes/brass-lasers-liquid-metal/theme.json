@@ -1,0 +1,13 @@
+{
+  "id": "brass-lasers-liquid-metal",
+  "name": "Brass Lasers Liquid Metal",
+  "author": "heyoub",
+  "about": "Brass Lasers Liquid Metal: graphite, chrome text, champagne strings and an iridescent yellow, cyan and purple spark spectrum.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/brass-lasers-liquid-metal/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-brass-lasers-liquid-metal.css"
+  }
+}

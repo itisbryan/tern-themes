@@ -1,0 +1,14 @@
+{
+  "id": "koi-pond-dracula",
+  "name": "Koi Pond · Dracula",
+  "author": "alexregii",
+  "about": "Pixel-art koi swim in and out of a moonlit pond. Blue and lavender reflections move around the lily pads. Based on Dwite’s Koi Pond, with the Dracula palette.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/koi-pond-dracula/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-koi-pond-dracula.css",
+    "light": "light-koi-pond-dracula.css"
+  }
+}

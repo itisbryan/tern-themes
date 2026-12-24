@@ -1,0 +1,13 @@
+{
+  "id": "material-teal",
+  "name": "Material Teal",
+  "author": "Princeyadav05",
+  "about": "Calm near-black with soft Material teal accents, a faint corner glow and a hairline accent edge on your messages.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/material-teal/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-material-teal.css"
+  }
+}

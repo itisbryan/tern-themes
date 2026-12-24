@@ -1,0 +1,13 @@
+{
+  "id": "aram-pig",
+  "name": "ARAM PIG",
+  "author": "xvxsamuel",
+  "about": "ARAM PIG as a dark theme for T3 Code",
+  "license": "See source repository",
+  "source": "https://github.com/xvxsamuel/arampig-theme/blob/main/theme/aram-pig.json",
+  "added": "2026-12-23",
+  "stars": 0,
+  "css": {
+    "dark": "dark-aram-pig.css"
+  }
+}

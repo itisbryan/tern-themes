@@ -1,0 +1,14 @@
+{
+  "id": "paddy-ultramarine",
+  "name": "Paddy Ultramarine",
+  "author": "speerdo",
+  "about": "Ported from the P. Upright \\ Ultramarine VS Code theme by yile-ou: pale grey on deep cyan, accented in blue",
+  "license": "See source repository",
+  "source": "https://github.com/speerdo/t3-code-themes-speerdo/blob/main/themes/paddy-ultramarine.json",
+  "added": "2026-08-27",
+  "stars": 0,
+  "css": {
+    "dark": "dark-paddy-ultramarine.css",
+    "light": "light-paddy-ultramarine.css"
+  }
+}

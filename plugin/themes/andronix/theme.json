@@ -1,0 +1,14 @@
+{
+  "id": "andronix",
+  "name": "Andronix",
+  "author": "imprakharshukla",
+  "about": "Andronix theme for T3 Code: dark and light, with a halftone dawn glow",
+  "license": "MIT",
+  "source": "https://github.com/imprakharshukla/andronix-t3-theme/blob/main/andronix.json",
+  "added": "2026-11-15",
+  "stars": 0,
+  "css": {
+    "dark": "dark-andronix.css",
+    "light": "light-andronix.css"
+  }
+}

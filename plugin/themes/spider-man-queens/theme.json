@@ -1,0 +1,14 @@
+{
+  "id": "spider-man-queens",
+  "name": "Spider-Man · Queens at Midnight",
+  "author": "DeV-433",
+  "about": "Spider-Man swings into T3 Code with a Queens skyline, comic-book halftones, scarlet accents, and midnight blues. Includes light and dark modes, with artwork that adapts to your workspace.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/spider-man-queens/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-spider-man-queens.css",
+    "light": "light-spider-man-queens.css"
+  }
+}

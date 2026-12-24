@@ -1,0 +1,14 @@
+{
+  "id": "t3-macos-liquid",
+  "name": "T3 macOS Liquid",
+  "author": "keepsilence233",
+  "about": "",
+  "license": "See source repository",
+  "source": "https://github.com/keepsilence233/t3-themes-personal/blob/main/themes/t3-macos-liquid.json",
+  "added": "2026-12-04",
+  "stars": 0,
+  "css": {
+    "dark": "dark-t3-macos-liquid.css",
+    "light": "light-t3-macos-liquid.css"
+  }
+}

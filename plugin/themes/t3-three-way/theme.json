@@ -1,0 +1,14 @@
+{
+  "id": "t3-three-way",
+  "name": "Three Way",
+  "author": "mako-code",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/mako-code/t3code-themes/blob/main/themes/t3-three-way.json",
+  "added": "2026-11-16",
+  "stars": 7,
+  "css": {
+    "dark": "dark-t3-three-way.css",
+    "light": "light-t3-three-way.css"
+  }
+}

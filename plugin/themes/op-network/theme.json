@@ -1,0 +1,14 @@
+{
+  "id": "op-network",
+  "name": "ObservePoint Network",
+  "author": "jackmparker",
+  "about": "",
+  "license": "See source repository",
+  "source": "https://github.com/jackmparker/t3-observepoint-themes/blob/main/themes/op-network.json",
+  "added": "2026-11-18",
+  "stars": 0,
+  "css": {
+    "dark": "dark-op-network.css",
+    "light": "light-op-network.css"
+  }
+}

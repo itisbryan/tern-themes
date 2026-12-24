@@ -1,0 +1,14 @@
+{
+  "id": "material-dynamic",
+  "name": "Material Dynamic",
+  "author": "eutialia",
+  "about": "Material-palette theme for T3 Code with a frosted-glass working wave animation (dark + light)",
+  "license": "MIT",
+  "source": "https://github.com/eutialia/t3code-material-dynamic/blob/main/material-dynamic.json",
+  "added": "2026-12-18",
+  "stars": 0,
+  "css": {
+    "dark": "dark-material-dynamic.css",
+    "light": "light-material-dynamic.css"
+  }
+}

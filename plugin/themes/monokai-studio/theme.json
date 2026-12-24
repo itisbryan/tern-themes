@@ -1,0 +1,14 @@
+{
+  "id": "monokai-studio",
+  "name": "Monokai Studio",
+  "author": "Michaelogunjimi",
+  "about": "",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/monokai-studio/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-monokai-studio.css",
+    "light": "light-monokai-studio.css"
+  }
+}

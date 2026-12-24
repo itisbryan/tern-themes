@@ -1,0 +1,13 @@
+{
+  "id": "hyper-noir-manga",
+  "name": "Hyper-Noir Manga",
+  "author": "Santhosh-004",
+  "about": "A Gekiga × Sin City × Akira graphic-novel dark theme for T3 Code with a 4x-supersampled double-panel manga spread, chamfered speech panels, and 0px print geometry.",
+  "license": "MIT",
+  "source": "https://github.com/Santhosh-004/t3-theme-hyper-noir-manga/blob/main/hyper-noir-manga.json",
+  "added": "2026-12-10",
+  "stars": 0,
+  "css": {
+    "dark": "dark-hyper-noir-manga.css"
+  }
+}

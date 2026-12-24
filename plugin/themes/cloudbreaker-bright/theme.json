@@ -1,0 +1,13 @@
+{
+  "id": "cloudbreaker-bright",
+  "name": "Cloudbreaker Bright",
+  "author": "Haaris-7",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/Haaris-7/Cloudbreaker/blob/main/themes/all/cloudbreaker-bright.json",
+  "added": "2026-12-23",
+  "stars": 27,
+  "css": {
+    "dark": "dark-cloudbreaker-bright.css"
+  }
+}

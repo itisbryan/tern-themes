@@ -1,0 +1,13 @@
+{
+  "id": "darkroom",
+  "name": "Darkroom",
+  "author": "joshsaintjacque",
+  "about": "Darkroom: a T3 Code theme under a red safelight where a print develops while your agent works",
+  "license": "MIT",
+  "source": "https://github.com/joshsaintjacque/t3code-theme-darkroom/blob/main/darkroom.json",
+  "added": "2026-11-21",
+  "stars": 0,
+  "css": {
+    "dark": "dark-darkroom.css"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "soft-bloom",
+  "name": "Soft Bloom",
+  "author": "burntcookiedough",
+  "about": "",
+  "license": "See source repository",
+  "source": "https://github.com/burntcookiedough/t3code-themes/blob/main/themes/soft-bloom.json",
+  "added": "2026-11-16",
+  "stars": 1,
+  "css": {
+    "dark": "dark-soft-bloom.css"
+  }
+}

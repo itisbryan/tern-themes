@@ -1,0 +1,13 @@
+{
+  "id": "grain-green",
+  "name": "Grain · Green",
+  "author": "GauravBainz",
+  "about": "Grain Green, a dark theme for T3 Code",
+  "license": "See source repository",
+  "source": "https://github.com/GauravBainz/t3-code-grain-green/blob/main/grain-green.json",
+  "added": "2026-12-22",
+  "stars": 3,
+  "css": {
+    "dark": "dark-grain-green.css"
+  }
+}

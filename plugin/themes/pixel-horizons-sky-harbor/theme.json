@@ -1,0 +1,14 @@
+{
+  "id": "pixel-horizons-sky-harbor",
+  "name": "Sky Harbor",
+  "author": "Majkey25",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/Majkey25/t3-pixel-themes/blob/main/themes/pixel-horizons-sky-harbor.json",
+  "added": "2026-12-14",
+  "stars": 0,
+  "css": {
+    "dark": "dark-pixel-horizons-sky-harbor.css",
+    "light": "light-pixel-horizons-sky-harbor.css"
+  }
+}

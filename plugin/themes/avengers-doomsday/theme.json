@@ -1,0 +1,13 @@
+{
+  "id": "avengers-doomsday",
+  "name": "Avengers: Doomsday",
+  "author": "adi-IL",
+  "about": "An obsidian, emerald, and imperial gold pixel-LED theme for T3 Code. Install Base or Plus with one command.",
+  "license": "MIT",
+  "source": "https://github.com/adi-IL/t3-avengers-doomsday-theme/blob/main/avengers-doomsday.json",
+  "added": "2026-11-20",
+  "stars": 0,
+  "css": {
+    "dark": "dark-avengers-doomsday.css"
+  }
+}

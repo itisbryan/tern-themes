@@ -1,0 +1,14 @@
+{
+  "id": "overprint",
+  "name": "Overprint",
+  "author": "vincentkoc",
+  "about": "A dark plum workspace with lilac controls. Switch to light mode for blue accents on white paper.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/overprint/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-overprint.css",
+    "light": "light-overprint.css"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "ken-kaneki-blood",
+  "name": "Ken Kaneki Blood",
+  "author": "Celestial-0",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/Celestial-0/t3-shades/blob/main/shades/ken-kaneki-blood/theme.json",
+  "added": "2026-12-06",
+  "stars": 7,
+  "css": {
+    "dark": "dark-ken-kaneki-blood.css"
+  }
+}

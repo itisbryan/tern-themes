@@ -1,0 +1,13 @@
+{
+  "id": "dusk-indigo",
+  "name": "Dusk Indigo",
+  "author": "tiliakoos",
+  "about": "Twilight indigo-slate light theme with electric cyan borders, lime accents, and a drifting aurora-and-starlight conversation backdrop.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/dusk-indigo/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "light": "light-dusk-indigo.css"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "sublime-monokai-refined-dual",
+  "name": "Sublime Monokai - Refined Contrast",
+  "author": "SaqibZafar",
+  "about": "Monokai theme for T3 Code (dark and light)",
+  "license": "See source repository",
+  "source": "https://github.com/SaqibZafar/t3-code-monokai-theme/blob/main/sublime-monokai-spectrum.json",
+  "added": "2026-12-15",
+  "stars": 1,
+  "css": {
+    "dark": "dark-sublime-monokai-refined-dual.css",
+    "light": "light-sublime-monokai-refined-dual.css"
+  }
+}

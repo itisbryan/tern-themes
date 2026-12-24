@@ -1,0 +1,14 @@
+{
+  "id": "warm-ember",
+  "name": "Warm Ember",
+  "author": "kpatdev",
+  "about": "Charcoal and amber theme for T3 Code, with a light variant (Ash). No outlines, frosted panels, a warm drifting glow, and a light streak around the message box: smoldering embers while idle, a randomly picked fire palette while the agent works.",
+  "license": "See source repository",
+  "source": "https://github.com/kpatdev/t3code-themes/blob/main/themes/warm-ember.json",
+  "added": "2026-12-13",
+  "stars": 0,
+  "css": {
+    "dark": "dark-warm-ember.css",
+    "light": "light-warm-ember.css"
+  }
+}

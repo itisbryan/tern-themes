@@ -1,0 +1,13 @@
+{
+  "id": "observatory",
+  "name": "Observatory",
+  "author": "joshsaintjacque",
+  "about": "Observatory: a calm night-sky T3 Code theme that tracks the stars while your agent works",
+  "license": "MIT",
+  "source": "https://github.com/joshsaintjacque/t3code-theme-observatory/blob/main/observatory.json",
+  "added": "2026-11-21",
+  "stars": 0,
+  "css": {
+    "dark": "dark-observatory.css"
+  }
+}

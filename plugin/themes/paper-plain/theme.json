@@ -1,0 +1,14 @@
+{
+  "id": "paper-plain",
+  "name": "Paper Plain",
+  "author": "kpatdev",
+  "about": "Light-first T3 Code theme: warm paper, ink-blue accent, made for daytime. Plain version: the same colors with no streak, effects or glows.",
+  "license": "See source repository",
+  "source": "https://github.com/kpatdev/t3code-themes/blob/main/themes/paper-plain.json",
+  "added": "2026-12-13",
+  "stars": 0,
+  "css": {
+    "dark": "dark-paper-plain.css",
+    "light": "light-paper-plain.css"
+  }
+}

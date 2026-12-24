@@ -1,0 +1,14 @@
+{
+  "id": "pearl",
+  "name": "Pearl",
+  "author": "timamz",
+  "about": "Silver and blue-gray themes for T3 Code with a frosted composer, sidebar appearance switch and context ring.",
+  "license": "See source repository",
+  "source": "https://github.com/timamz/pearl-for-t3/blob/main/pearl.json",
+  "added": "2026-12-18",
+  "stars": 0,
+  "css": {
+    "dark": "dark-pearl.css",
+    "light": "light-pearl.css"
+  }
+}

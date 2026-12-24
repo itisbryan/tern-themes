@@ -1,0 +1,13 @@
+{
+  "id": "studio",
+  "name": "Studio",
+  "author": "laceyp99",
+  "about": "Studio: a dark, music-studio theme for T3 Code",
+  "license": "MIT",
+  "source": "https://github.com/laceyp99/t3-code-studio-theme/blob/main/studio.json",
+  "added": "2026-11-14",
+  "stars": 0,
+  "css": {
+    "dark": "dark-studio.css"
+  }
+}

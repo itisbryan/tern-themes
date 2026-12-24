@@ -1,0 +1,13 @@
+{
+  "id": "material-purple",
+  "name": "Material Purple",
+  "author": "Princeyadav05",
+  "about": "Calm near-black with soft Material violet accents, a faint corner glow and a hairline accent edge on your messages.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/material-purple/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-material-purple.css"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "reaching",
+  "name": "Reaching",
+  "author": "DeepExtrema",
+  "about": "Reaching: the Backdrops scene by neverblinks and @samdape as a T3 Code theme",
+  "license": "See source repository",
+  "source": "https://github.com/DeepExtrema/t3code-reaching/blob/main/theme.json",
+  "added": "2026-11-24",
+  "stars": 0,
+  "css": {
+    "dark": "dark-reaching.css"
+  }
+}

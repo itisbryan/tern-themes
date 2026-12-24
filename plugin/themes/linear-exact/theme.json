@@ -1,0 +1,13 @@
+{
+  "id": "linear-exact",
+  "name": "Linear Exact",
+  "author": "ertembiyik",
+  "about": "Linear dark, with colors measured from the live Linear app: #09090a sidebar, #121213 content, neutral grey selection, #5e6ad2 indigo accent.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/linear-exact/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-linear-exact.css"
+  }
+}

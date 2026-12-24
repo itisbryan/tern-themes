@@ -1,0 +1,13 @@
+{
+  "id": "fable",
+  "name": "Fable",
+  "author": "vishwas09hmh",
+  "about": "Sunrise over a planet limb: warm space-black surfaces, muted violet accents from the limb, an amber glow under the composer, and cream text. The wallpaper is embedded and paints every screen.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/fable/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-fable.css"
+  }
+}

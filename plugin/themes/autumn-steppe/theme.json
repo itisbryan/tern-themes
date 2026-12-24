@@ -1,0 +1,14 @@
+{
+  "id": "autumn-steppe",
+  "name": "Autumn Steppe",
+  "author": "niroula-kushal",
+  "about": "",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/autumn-steppe/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-autumn-steppe.css",
+    "light": "light-autumn-steppe.css"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "brass-lasers-afterglow",
+  "name": "Brass Lasers Afterglow",
+  "author": "heyoub",
+  "about": "Brass Lasers at dusk: wine-plum sky, coral and rose clouds, mint strings, blue-hour functions.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/brass-lasers-afterglow/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-brass-lasers-afterglow.css"
+  }
+}

@@ -5,7 +5,6 @@ export const PREVIEW_WIDTH = 1280;
 export const PREVIEW_HEIGHT = 800;
 
 const BODY = `<div class="tv-layer">
-<div class="wallpaper"></div>
 <div class="shell">
   <aside class="side">
     <div class="side-head"><span class="dots"><i></i><i></i><i></i></span>Tern</div>
@@ -55,10 +54,10 @@ const BODY = `<div class="tv-layer">
       <section class="pane">
         <div class="pane-head"><b>omp</b><span>chat</span><span class="badge">working</span></div>
         <div class="chat">
-          <div class="msg user">Ship the theme catalog with live previews and wallpapers.</div>
+          <div class="msg user">Ship the theme catalog with live previews.</div>
           <div class="work"><i></i>Reading 4 files, editing 2</div>
           <div class="msg assistant">
-            <p>Built the <strong>Tern</strong> preview window and wired the theme strip. Each theme ships dark and light looks plus a native background.</p>
+            <p>Built the <strong>Tern</strong> preview window and wired the theme strip. Each theme ships dark and light CSS looks.</p>
             <div class="code"><span class="k">export function</span> <span class="f">wear</span>(theme: Theme) {
   <span class="k">return</span> theme.modes[<span class="s">"dark"</span>] ?? theme.modes[<span class="s">"light"</span>];
 }
@@ -88,8 +87,6 @@ export type PreviewState = {
   mode: Mode;
   palette: Record<string, string>;
   css: string;
-  image?: string | undefined;
-  opacity?: number;
 };
 
 /** Puts a theme on a preview document, the way Tern puts it on the app: its CSS, then the background. */
@@ -101,14 +98,4 @@ export function applyPreview(doc: Document, state: PreviewState) {
   const themeStyle = doc.getElementById("theme")!;
   if (themeStyle.textContent !== state.css) themeStyle.textContent = state.css;
   for (const [key, value] of Object.entries(state.palette)) html.style.setProperty(`--${key}`, value);
-  const wallpaper = doc.querySelector<HTMLElement>(".wallpaper");
-  if (wallpaper) {
-    if (state.image) {
-      wallpaper.style.backgroundImage = `url("${state.image}")`;
-      wallpaper.style.setProperty("--bg-opacity", String((state.opacity ?? 40) / 100));
-    } else {
-      wallpaper.style.backgroundImage = "";
-      wallpaper.style.setProperty("--bg-opacity", "0");
-    }
-  }
 }

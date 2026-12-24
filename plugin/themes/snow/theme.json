@@ -1,0 +1,13 @@
+{
+  "id": "snow",
+  "name": "Snow",
+  "author": "itsthecsguy",
+  "about": "Snow theme for T3 Code — falling snow, frosted composer, drifting snowbanks, and an animated snowplow",
+  "license": "MIT",
+  "source": "https://github.com/itsthecsguy/t3code-snow-theme/blob/main/snow.json",
+  "added": "2026-12-08",
+  "stars": 0,
+  "css": {
+    "dark": "dark-snow.css"
+  }
+}

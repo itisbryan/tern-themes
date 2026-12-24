@@ -1,0 +1,14 @@
+{
+  "id": "spotify",
+  "name": "Spotify",
+  "author": "hafiezul",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/hafiezul/t3-cosplay/blob/main/themes/spotify.json",
+  "added": "2026-11-23",
+  "stars": 0,
+  "css": {
+    "dark": "dark-spotify.css",
+    "light": "light-spotify.css"
+  }
+}

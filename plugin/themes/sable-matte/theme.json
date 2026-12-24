@@ -1,0 +1,13 @@
+{
+  "id": "sable-matte",
+  "name": "Sable Matte",
+  "author": "dimsedra",
+  "about": "Sable Matte is a flat dark theme with solid charcoal panels, warm brown accents, and sand-amber links. A calm, image-free companion to Sable built for distraction-free focus.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/sable-matte/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-sable-matte.css"
+  }
+}

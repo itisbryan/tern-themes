@@ -1,0 +1,14 @@
+{
+  "id": "catppuccin-macchiato-teal",
+  "name": "Catppuccin Macchiato (Teal)",
+  "author": "ncn1issad",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/ncn1issad/t3-code/blob/main/themes/macchiato/catppuccin-macchiato-teal.json",
+  "added": "2026-11-27",
+  "stars": 0,
+  "css": {
+    "dark": "dark-catppuccin-macchiato-teal.css",
+    "light": "light-catppuccin-macchiato-teal.css"
+  }
+}

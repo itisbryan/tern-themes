@@ -1,0 +1,14 @@
+{
+  "id": "t3-soft-blue",
+  "name": "T3 Soft Blue",
+  "author": "shivamhwp",
+  "about": "A soft dark palette with lifted blacks, a separate sidebar and a calm blue accent, plus a warm light variant.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/t3-soft-blue/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-t3-soft-blue.css",
+    "light": "light-t3-soft-blue.css"
+  }
+}

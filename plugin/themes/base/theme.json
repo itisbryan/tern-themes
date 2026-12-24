@@ -1,0 +1,13 @@
+{
+  "id": "base",
+  "name": "Dither",
+  "author": "Marve10s",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/Marve10s/t3code-dotted-gradient/blob/main/source/base.json",
+  "added": "2026-11-16",
+  "stars": 1,
+  "css": {
+    "dark": "dark-base.css"
+  }
+}

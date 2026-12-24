@@ -1,0 +1,14 @@
+{
+  "id": "t3-merge-base",
+  "name": "Merge Base",
+  "author": "mako-code",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/mako-code/t3code-themes/blob/main/themes/t3-merge-base.json",
+  "added": "2026-11-16",
+  "stars": 7,
+  "css": {
+    "dark": "dark-t3-merge-base.css",
+    "light": "light-t3-merge-base.css"
+  }
+}

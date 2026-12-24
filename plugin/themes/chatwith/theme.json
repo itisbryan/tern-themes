@@ -1,0 +1,14 @@
+{
+  "id": "chatwith",
+  "name": "Chatwith",
+  "author": "alyssadicarlo",
+  "about": "",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/chatwith/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-chatwith.css",
+    "light": "light-chatwith.css"
+  }
+}

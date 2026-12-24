@@ -1,0 +1,14 @@
+{
+  "id": "giorno",
+  "name": "Giorno",
+  "author": "noelrohi",
+  "about": "",
+  "license": "See source repository",
+  "source": "https://github.com/noelrohi/t3-themes/blob/main/themes/giorno.json",
+  "added": "2026-11-15",
+  "stars": 0,
+  "css": {
+    "dark": "dark-giorno.css",
+    "light": "light-giorno.css"
+  }
+}

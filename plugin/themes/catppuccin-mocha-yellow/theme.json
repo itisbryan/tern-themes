@@ -1,0 +1,14 @@
+{
+  "id": "catppuccin-mocha-yellow",
+  "name": "Catppuccin Mocha (Yellow)",
+  "author": "ncn1issad",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/ncn1issad/t3-code/blob/main/themes/mocha/catppuccin-mocha-yellow.json",
+  "added": "2026-11-27",
+  "stars": 0,
+  "css": {
+    "dark": "dark-catppuccin-mocha-yellow.css",
+    "light": "light-catppuccin-mocha-yellow.css"
+  }
+}

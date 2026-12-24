@@ -1,0 +1,14 @@
+{
+  "id": "t3-umber",
+  "name": "Umber",
+  "author": "mako-code",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/mako-code/t3code-themes/blob/main/themes/t3-umber.json",
+  "added": "2026-11-16",
+  "stars": 7,
+  "css": {
+    "dark": "dark-t3-umber.css",
+    "light": "light-t3-umber.css"
+  }
+}

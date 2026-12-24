@@ -1,0 +1,14 @@
+{
+  "id": "catppuccin-gerardthehuman",
+  "name": "Catppuccin",
+  "author": "gerardthehuman",
+  "about": "",
+  "license": "See source repository",
+  "source": "https://github.com/gerardthehuman/t3-code-themes/blob/main/themes/catppuccin.json",
+  "added": "2026-10-26",
+  "stars": 0,
+  "css": {
+    "dark": "dark-catppuccin-gerardthehuman.css",
+    "light": "light-catppuccin-gerardthehuman.css"
+  }
+}

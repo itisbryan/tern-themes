@@ -1,0 +1,13 @@
+{
+  "id": "rtech-obsidian",
+  "name": "rTech · Obsidian",
+  "author": "rodaddy",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/rodaddy/rTech-themes/blob/main/themes/rtech-obsidian.json",
+  "added": "2026-12-18",
+  "stars": 0,
+  "css": {
+    "dark": "dark-rtech-obsidian.css"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "omarchy-christmas",
+  "name": "Omarchy Ethereal Christmas",
+  "author": "gal101",
+  "about": "Omarchy Ethereal colors with snow, Santa, a glowing tree and animated lights. Customize individual effects in the CSS.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/omarchy-christmas/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-omarchy-christmas.css"
+  }
+}

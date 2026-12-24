@@ -1,0 +1,14 @@
+{
+  "id": "t3-default-antigravity",
+  "name": "T3 Default · Antigravity",
+  "author": "Blade096",
+  "about": "Show Google Antigravity (agy) quotas in T3 Code Usage → Limits with a zero-dependency local HTTP bridge and fluid Variable COLRv0 theme",
+  "license": "MIT",
+  "source": "https://github.com/Blade096/t3-antigravity-quota/blob/main/themes/t3-default-antigravity.json",
+  "added": "2026-12-01",
+  "stars": 2,
+  "css": {
+    "dark": "dark-t3-default-antigravity.css",
+    "light": "light-t3-default-antigravity.css"
+  }
+}

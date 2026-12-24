@@ -1,0 +1,13 @@
+{
+  "id": "cobalt-circuit",
+  "name": "Cobalt Circuit",
+  "author": "tiliakoos",
+  "about": "Deep cobalt-blue dark theme with warm copper borders, bright gold accents, and an animated PCB circuit-trace background.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/cobalt-circuit/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-cobalt-circuit.css"
+  }
+}

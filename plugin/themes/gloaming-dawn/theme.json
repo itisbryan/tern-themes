@@ -1,0 +1,14 @@
+{
+  "id": "gloaming-dawn",
+  "name": "Gloaming Dawn",
+  "author": "gloamingdev",
+  "about": "gloaming color theme for T3 Code",
+  "license": "MIT",
+  "source": "https://github.com/gloamingdev/t3code/blob/main/themes/gloaming-dawn.json",
+  "added": "2026-12-03",
+  "stars": 0,
+  "css": {
+    "dark": "dark-gloaming-dawn.css",
+    "light": "light-gloaming-dawn.css"
+  }
+}

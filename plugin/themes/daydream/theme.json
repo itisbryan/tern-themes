@@ -1,0 +1,14 @@
+{
+  "id": "daydream",
+  "name": "Daydream",
+  "author": "mako-code",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/mako-code/t3code-themes/blob/main/film/kinetic/daydream.json",
+  "added": "2026-11-16",
+  "stars": 7,
+  "css": {
+    "dark": "dark-daydream.css",
+    "light": "light-daydream.css"
+  }
+}

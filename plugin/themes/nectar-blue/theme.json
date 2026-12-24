@@ -1,0 +1,13 @@
+{
+  "id": "nectar-blue",
+  "name": "Nectar Blue",
+  "author": "glarivie",
+  "about": "The cool variant of Nectar: soft blue-gray surfaces and a calm slate-blue accent. WCAG AA/AAA contrast, easy on the eyes.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/nectar-blue/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-nectar-blue.css"
+  }
+}

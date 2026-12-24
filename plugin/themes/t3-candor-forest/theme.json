@@ -1,0 +1,14 @@
+{
+  "id": "t3-candor-forest",
+  "name": "Candor Forest",
+  "author": "mako-code",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/mako-code/t3code-themes/blob/main/themes/t3-candor-forest.json",
+  "added": "2026-11-16",
+  "stars": 7,
+  "css": {
+    "dark": "dark-t3-candor-forest.css",
+    "light": "light-t3-candor-forest.css"
+  }
+}

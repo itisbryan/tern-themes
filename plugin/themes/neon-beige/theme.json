@@ -1,0 +1,14 @@
+{
+  "id": "neon-beige",
+  "name": "Neon beige",
+  "author": "sabraman",
+  "about": "It’s a theme for when you’re \"sad beige\" on the outside but high-voltage chaotic on the inside",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/neon-beige/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-neon-beige.css",
+    "light": "light-neon-beige.css"
+  }
+}

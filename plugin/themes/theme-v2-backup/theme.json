@@ -1,0 +1,14 @@
+{
+  "id": "theme-v2-backup",
+  "name": "I Love Vibe Tickets",
+  "author": "GK-KDML",
+  "about": "I Love Vibe Tickets light and dark theme for T3 Code",
+  "license": "See source repository",
+  "source": "https://github.com/GK-KDML/ilovevibetickets-t3-theme/blob/main/theme-v2-backup.json",
+  "added": "2026-11-30",
+  "stars": 0,
+  "css": {
+    "dark": "dark-theme-v2-backup.css",
+    "light": "light-theme-v2-backup.css"
+  }
+}

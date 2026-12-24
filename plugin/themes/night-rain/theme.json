@@ -1,0 +1,14 @@
+{
+  "id": "night-rain",
+  "name": "Night Rain",
+  "author": "doublezz10",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/doublezz10/t3_themes/blob/main/night-rain/theme.json",
+  "added": "2026-11-15",
+  "stars": 0,
+  "css": {
+    "dark": "dark-night-rain.css",
+    "light": "light-night-rain.css"
+  }
+}

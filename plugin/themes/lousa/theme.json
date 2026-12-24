@@ -1,0 +1,13 @@
+{
+  "id": "lousa",
+  "name": "Lousa",
+  "author": "GabrielFarinela",
+  "about": "A university blackboard theme for T3 Code: black chalkboard with chalk equations and sketches beside your messages.",
+  "license": "MIT",
+  "source": "https://github.com/GabrielFarinela/t3-lousa-theme/blob/main/lousa.json",
+  "added": "2026-11-19",
+  "stars": 1,
+  "css": {
+    "dark": "dark-lousa.css"
+  }
+}

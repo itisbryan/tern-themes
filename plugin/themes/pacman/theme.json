@@ -1,0 +1,13 @@
+{
+  "id": "pacman",
+  "name": "Pac-Man Arcade",
+  "author": "mmahdishokri",
+  "about": "A living Pac-Man arcade theme for T3 Code — real simulated gameplay, zero JS, 233/233 pellets.",
+  "license": "MIT",
+  "source": "https://github.com/mmahdishokri/t3code-pacman/blob/main/pacman.json",
+  "added": "2026-12-15",
+  "stars": 3,
+  "css": {
+    "dark": "dark-pacman.css"
+  }
+}

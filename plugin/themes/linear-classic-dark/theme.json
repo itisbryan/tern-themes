@@ -1,0 +1,13 @@
+{
+  "id": "linear-classic-dark",
+  "name": "Linear Classic Dark",
+  "author": "glarivie",
+  "about": "Linear's Classic Dark variant: softer neutral gray-dark surfaces with the signature indigo accent.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/linear-classic-dark/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-linear-classic-dark.css"
+  }
+}

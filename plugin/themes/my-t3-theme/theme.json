@@ -1,0 +1,14 @@
+{
+  "id": "my-t3-theme",
+  "name": "My T3 Theme",
+  "author": "jcklpe",
+  "about": "Grove and Signal for T3 Code, with dark code and terminal surfaces.",
+  "license": "See source repository",
+  "source": "https://github.com/jcklpe/my-t3-theme/blob/main/my-t3-theme.json",
+  "added": "2026-12-15",
+  "stars": 0,
+  "css": {
+    "dark": "dark-my-t3-theme.css",
+    "light": "light-my-t3-theme.css"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "afterglow",
+  "name": "Afterglow",
+  "author": "danschewy",
+  "about": "Afterglow: a dark T3 Code theme with restrained multicolor neon accents",
+  "license": "MIT",
+  "source": "https://github.com/danschewy/afterglow-theme/blob/main/afterglow.theme.json",
+  "added": "2026-11-17",
+  "stars": 0,
+  "css": {
+    "dark": "dark-afterglow.css"
+  }
+}

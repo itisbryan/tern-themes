@@ -1,0 +1,14 @@
+{
+  "id": "basalt-shore",
+  "name": "Basalt Shore",
+  "author": "ultramenid",
+  "about": "Dark blue-grey basalt with a mint accent and a matching pale light variant. Monospace UI (Menlo, Lilex for code).",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/basalt-shore/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-basalt-shore.css",
+    "light": "light-basalt-shore.css"
+  }
+}

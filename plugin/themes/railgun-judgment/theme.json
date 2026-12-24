@@ -1,0 +1,14 @@
+{
+  "id": "railgun-judgment",
+  "name": "A Certain Scientific Railgun Style",
+  "author": "shuangyou99",
+  "about": "A Certain Scientific Railgun Style",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/railgun-judgment/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-railgun-judgment.css",
+    "light": "light-railgun-judgment.css"
+  }
+}

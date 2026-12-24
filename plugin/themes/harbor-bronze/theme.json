@@ -1,0 +1,14 @@
+{
+  "id": "harbor-bronze",
+  "name": "Harbor Bronze",
+  "author": "kototok903",
+  "about": "Based on this old tweet: https://x.com/maria_rcks/status/2035152905217388991",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/harbor-bronze/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-harbor-bronze.css",
+    "light": "light-harbor-bronze.css"
+  }
+}

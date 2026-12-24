@@ -1,0 +1,14 @@
+{
+  "id": "vertical",
+  "name": "Vertical",
+  "author": "LuiiHer",
+  "about": "Curated themes for T3Code inspired by Arc Browser liquid glass gradient aesthetics",
+  "license": "MIT",
+  "source": "https://github.com/LuiiHer/t3code-themes/blob/main/themes/vertical.json",
+  "added": "2026-11-07",
+  "stars": 1,
+  "css": {
+    "dark": "dark-vertical.css",
+    "light": "light-vertical.css"
+  }
+}

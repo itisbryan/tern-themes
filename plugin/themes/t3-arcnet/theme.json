@@ -1,0 +1,14 @@
+{
+  "id": "t3-arcnet",
+  "name": "T3 Code Arc",
+  "author": "baseddesigner",
+  "about": "T3 Code Arc: a T3 Code theme with pinned tiles and dot status animations",
+  "license": "MIT",
+  "source": "https://github.com/baseddesigner/t3code/blob/main/t3-arcnet.json",
+  "added": "2026-11-25",
+  "stars": 1,
+  "css": {
+    "dark": "dark-t3-arcnet.css",
+    "light": "light-t3-arcnet.css"
+  }
+}

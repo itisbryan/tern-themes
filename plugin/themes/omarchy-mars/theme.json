@@ -1,0 +1,13 @@
+{
+  "id": "omarchy-mars",
+  "name": "Omarchy — Mars",
+  "author": "Dwite",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/Dwite/awesome-t3-code-themes/blob/main/themes/omarchy-mars/theme.json",
+  "added": "2026-11-14",
+  "stars": 3,
+  "css": {
+    "dark": "dark-omarchy-mars.css"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "phosphor-rain",
+  "name": "Phosphor Rain",
+  "author": "tiliakoos",
+  "about": "Deep forest-charcoal dark theme with glowing emerald phosphor borders, cyan links, and falling monospace math-and-code glyph rain.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/phosphor-rain/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-phosphor-rain.css"
+  }
+}

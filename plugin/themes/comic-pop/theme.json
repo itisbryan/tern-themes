@@ -1,0 +1,14 @@
+{
+  "id": "comic-pop",
+  "name": "Comic Pop",
+  "author": "abayxxx",
+  "about": "Classic American comic book look: cream newsprint, Ben-Day dots, bold ink outlines, hard drop shadows, yellow caption boxes, speech-bubble messages and a POW! burst. Light + dark.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/comic-pop/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-comic-pop.css",
+    "light": "light-comic-pop.css"
+  }
+}

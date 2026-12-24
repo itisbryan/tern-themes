@@ -1,0 +1,13 @@
+{
+  "id": "electric",
+  "name": "Electric",
+  "author": "abhimanyu891998",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/abhimanyu891998/t3code-charcoal-themes/blob/main/themes/electric.json",
+  "added": "2026-12-23",
+  "stars": 0,
+  "css": {
+    "dark": "dark-electric.css"
+  }
+}

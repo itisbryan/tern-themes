@@ -1,0 +1,14 @@
+{
+  "id": "nier-automata",
+  "name": "NieR: Automata",
+  "author": "SunkenInTime",
+  "about": "YoRHa's parchment-and-ink interface: sepia light mode, charcoal dark variant, monochrome accents. Glory to mankind.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/nier-automata/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-nier-automata.css",
+    "light": "light-nier-automata.css"
+  }
+}

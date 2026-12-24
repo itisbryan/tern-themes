@@ -1,0 +1,14 @@
+{
+  "id": "forest-plain",
+  "name": "Forest Plain",
+  "author": "kpatdev",
+  "about": "Woodland T3 Code theme: deep green-black with a sage accent, plus a sunlit light mode (Meadow). No outlines, frosted panels. Plain version: the same colors with no streak, effects or glows.",
+  "license": "See source repository",
+  "source": "https://github.com/kpatdev/t3code-themes/blob/main/themes/forest-plain.json",
+  "added": "2026-12-13",
+  "stars": 0,
+  "css": {
+    "dark": "dark-forest-plain.css",
+    "light": "light-forest-plain.css"
+  }
+}

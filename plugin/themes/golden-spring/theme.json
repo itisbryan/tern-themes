@@ -1,0 +1,14 @@
+{
+  "id": "golden-spring",
+  "name": "Golden Spring",
+  "author": "abdullah1854",
+  "about": "An unofficial Chinese New Year theme for T3 Code. Light and dark in one JSON, with an optional Home dashboard and interactive usage heatmap.",
+  "license": "MIT",
+  "source": "https://github.com/abdullah1854/golden-spring/blob/main/golden-spring.json",
+  "added": "2026-12-12",
+  "stars": 2,
+  "css": {
+    "dark": "dark-golden-spring.css",
+    "light": "light-golden-spring.css"
+  }
+}

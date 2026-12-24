@@ -1,0 +1,13 @@
+{
+  "id": "dracula",
+  "name": "Dracula",
+  "author": "dracula",
+  "about": "🧛🏻‍♂️ Dark theme for T3 Code",
+  "license": "MIT",
+  "source": "https://github.com/dracula/t3code/blob/main/Dracula.json",
+  "added": "2026-08-13",
+  "stars": 2,
+  "css": {
+    "dark": "dark-dracula.css"
+  }
+}

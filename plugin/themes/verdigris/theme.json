@@ -1,0 +1,14 @@
+{
+  "id": "verdigris",
+  "name": "Verdigris",
+  "author": "mr-karan",
+  "about": "A calm colour theme in two flavours, Limestone and Slate: weathered stone and patinated copper, for T3 Code, VS Code, Neovim, Zed, Helix, Ghostty and more.",
+  "license": "MIT",
+  "source": "https://github.com/mr-karan/verdigris/blob/main/ports/t3code/verdigris.json",
+  "added": "2026-11-15",
+  "stars": 3,
+  "css": {
+    "dark": "dark-verdigris.css",
+    "light": "light-verdigris.css"
+  }
+}

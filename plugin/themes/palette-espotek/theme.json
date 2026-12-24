@@ -1,0 +1,13 @@
+{
+  "id": "palette-espotek",
+  "name": "Green Terminal",
+  "author": "EspoTek",
+  "about": "Green monospace T3 Code theme with a terminal-style status line for usage limits",
+  "license": "See source repository",
+  "source": "https://github.com/EspoTek/t3-green-terminal/blob/master/src/palette.json",
+  "added": "2026-12-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-palette-espotek.css"
+  }
+}

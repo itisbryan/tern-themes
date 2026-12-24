@@ -1,0 +1,13 @@
+{
+  "id": "clerestory",
+  "name": "Clerestory",
+  "author": "joshsaintjacque",
+  "about": "Clerestory: a stained-glass T3 Code theme whose windows kindle and cast light while your agent works",
+  "license": "MIT",
+  "source": "https://github.com/joshsaintjacque/t3code-theme-clerestory/blob/main/clerestory.json",
+  "added": "2026-11-21",
+  "stars": 0,
+  "css": {
+    "dark": "dark-clerestory.css"
+  }
+}

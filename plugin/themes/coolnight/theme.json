@@ -1,0 +1,14 @@
+{
+  "id": "coolnight",
+  "name": "Coolnight",
+  "author": "kpatdev",
+  "about": "Coolnight for T3 Code: deep navy with a mint accent and neon cyan, purple and pink, plus Coolnight Light. No outlines, frosted panels, a mint drifting glow, and a light streak around the message box: soft neon while idle, a randomly picked Coolnight palette while the agent works.",
+  "license": "See source repository",
+  "source": "https://github.com/kpatdev/t3code-themes/blob/main/themes/coolnight.json",
+  "added": "2026-12-13",
+  "stars": 0,
+  "css": {
+    "dark": "dark-coolnight.css",
+    "light": "light-coolnight.css"
+  }
+}

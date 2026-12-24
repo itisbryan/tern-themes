@@ -1,0 +1,13 @@
+{
+  "id": "lunar-graphite",
+  "name": "Lunar Graphite",
+  "author": "xiaohu31",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/xiaohu31/t3-code-themes/blob/main/themes/lunar-graphite.json",
+  "added": "2026-11-15",
+  "stars": 0,
+  "css": {
+    "dark": "dark-lunar-graphite.css"
+  }
+}

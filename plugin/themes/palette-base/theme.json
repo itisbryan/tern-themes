@@ -1,0 +1,14 @@
+{
+  "id": "palette-base",
+  "name": "Pétrole",
+  "author": "CorentinBoutillier",
+  "about": "A T3 Code theme drawn from Hokusai's Great Wave: petrol and Prussian blue, seigaiha waves, Fuji and the print itself.",
+  "license": "MIT",
+  "source": "https://github.com/CorentinBoutillier/t3-namiura-theme/blob/main/source/palette-base.json",
+  "added": "2026-11-17",
+  "stars": 0,
+  "css": {
+    "dark": "dark-palette-base.css",
+    "light": "light-palette-base.css"
+  }
+}

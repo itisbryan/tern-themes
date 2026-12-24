@@ -1,0 +1,13 @@
+{
+  "id": "old-school-dracula",
+  "name": "Old School Dracula",
+  "author": "sinisakendel",
+  "about": "",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/old-school-dracula/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-old-school-dracula.css"
+  }
+}

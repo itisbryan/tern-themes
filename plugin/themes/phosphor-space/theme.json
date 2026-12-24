@@ -1,0 +1,13 @@
+{
+  "id": "phosphor-space",
+  "name": "Phosphor Space",
+  "author": "sunrakerr",
+  "about": "Pixel-art space themes for T3 Code: Phosphor Space and Nebula Space",
+  "license": "See source repository",
+  "source": "https://github.com/sunrakerr/t3-space-themes/blob/main/phosphor-space.json",
+  "added": "2026-11-14",
+  "stars": 1,
+  "css": {
+    "dark": "dark-phosphor-space.css"
+  }
+}

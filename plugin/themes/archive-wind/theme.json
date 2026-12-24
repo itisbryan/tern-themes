@@ -1,0 +1,13 @@
+{
+  "id": "archive-wind",
+  "name": "Archive Wind",
+  "author": "Noah-Airmet",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/Noah-Airmet/windcode-theme/blob/main/themes/archive-wind.json",
+  "added": "2026-11-14",
+  "stars": 0,
+  "css": {
+    "dark": "dark-archive-wind.css"
+  }
+}

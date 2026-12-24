@@ -1,0 +1,14 @@
+{
+  "id": "hanami-kasumi",
+  "name": "Hanami Kasumi",
+  "author": "kashyapmanu",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/kashyapmanu/t3code-themes/blob/main/hanami/hanami-kasumi.json",
+  "added": "2026-12-13",
+  "stars": 0,
+  "css": {
+    "dark": "dark-hanami-kasumi.css",
+    "light": "light-hanami-kasumi.css"
+  }
+}

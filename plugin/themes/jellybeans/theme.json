@@ -1,0 +1,14 @@
+{
+  "id": "jellybeans",
+  "name": "Jellybeans",
+  "author": "dansomething",
+  "about": "A faithful port of the classic Jellybeans.vim theme, with a warm dark palette, violet accent, authentic syntax colors, and a matching light variant.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/jellybeans/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-jellybeans.css",
+    "light": "light-jellybeans.css"
+  }
+}

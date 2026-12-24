@@ -1,0 +1,13 @@
+{
+  "id": "catppuccin-mocha",
+  "name": "Catppuccin Mocha",
+  "author": "carsso",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/carsso/catppuccin-t3-code/blob/main/themes/catppuccin-mocha.json",
+  "added": "2026-12-08",
+  "stars": 0,
+  "css": {
+    "dark": "dark-catppuccin-mocha.css"
+  }
+}

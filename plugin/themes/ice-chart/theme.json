@@ -1,0 +1,13 @@
+{
+  "id": "ice-chart",
+  "name": "Ice Chart",
+  "author": "tiliakoos",
+  "about": "Light high-contrast theme with an LLM attention-map background: pulsing heatmap squares and azure accents.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/ice-chart/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "light": "light-ice-chart.css"
+  }
+}

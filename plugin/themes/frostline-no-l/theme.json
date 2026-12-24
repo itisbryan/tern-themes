@@ -1,0 +1,14 @@
+{
+  "id": "frostline-no-l",
+  "name": "Frostline Noël",
+  "author": "mikesulsenti",
+  "about": "A Christmas theme in midnight blue and winter daylight, with twinkling lights, a decorated tree, and a little red plow that clears snow from the frosted composer",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/frostline-no-l/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-frostline-no-l.css",
+    "light": "light-frostline-no-l.css"
+  }
+}

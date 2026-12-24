@@ -1,0 +1,14 @@
+{
+  "id": "one-dark-pro-night-flat",
+  "name": "One Dark Pro Night Flat",
+  "author": "pantharshit007",
+  "about": "VS Code-ported theme, with personalised customisation for T3Code.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/one-dark-pro-night-flat/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-one-dark-pro-night-flat.css",
+    "light": "light-one-dark-pro-night-flat.css"
+  }
+}

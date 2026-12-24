@@ -110,7 +110,6 @@ export function Detail({ theme }: { theme: CatalogTheme }) {
           </div>
           <dl className="facts">
             <div><dt>Custom CSS</dt><dd>{theme.css === 0 ? "None, colours only" : `${(theme.css / 1000).toFixed(1)} KB`}</dd></div>
-            {theme.image ? <div><dt>Wallpaper</dt><dd>{theme.animated ? "Animated GIF" : "Still image"} · {theme.opacity}% opacity</dd></div> : null}
             <div><dt>Licence</dt><dd>{theme.license ?? "See source"}</dd></div>
             <div><dt>Source</dt><dd><a href={theme.url} target="_blank" rel="noreferrer">{theme.repo}</a></dd></div>
           </dl>
@@ -150,9 +149,6 @@ export function Detail({ theme }: { theme: CatalogTheme }) {
         <ol>
           <li>Download <a href={fileUrl(`${theme.slug}.json`)} download={`${theme.slug}.json`}>the theme</a> or copy the {shown} CSS above.</li>
           <li>Save it as <code>{lookFile(theme, shown)}</code> in Tern's themes folder: Settings › Advanced › Themes folder (usually <code>~/Library/Application Support/Tern/themes</code>).</li>
-          {theme.image ? (
-            <li>For the wallpaper, copy its URL from <a href={fileUrl(theme.image)} download={theme.image}>this file</a> into Settings › Appearance › Background, or point the source at any local image, GIF, video or folder.</li>
-          ) : null}
           <li>In Tern, open <strong>Change theme…</strong> (⌃⌘T) or Settings › Appearance and choose {full?.file.name ?? theme.name}.</li>
         </ol>
       </section>

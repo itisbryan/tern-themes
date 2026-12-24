@@ -1,0 +1,14 @@
+{
+  "id": "rem-rain-garden",
+  "name": "雷姆 · 雨后庭园",
+  "author": "NaukiWang",
+  "about": "Rem Rain Garden theme for T3 Code",
+  "license": "See source repository",
+  "source": "https://github.com/NaukiWang/t3code-rem-rain-garden/blob/main/rem-rain-garden.json",
+  "added": "2026-12-10",
+  "stars": 0,
+  "css": {
+    "dark": "dark-rem-rain-garden.css",
+    "light": "light-rem-rain-garden.css"
+  }
+}

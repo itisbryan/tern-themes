@@ -1,0 +1,13 @@
+{
+  "id": "deep-space",
+  "name": "Deep Space",
+  "author": "0hmslice",
+  "about": "A living solar system theme for T3 Code: spinning planets, drifting nebulae, and a rotating cast of visitors from Starman's Roadster to the Millennium Falcon. Pure CSS + SVG.",
+  "license": "MIT",
+  "source": "https://github.com/0hmslice/t3-deep-space/blob/main/themes/deep-space.json",
+  "added": "2026-11-22",
+  "stars": 0,
+  "css": {
+    "dark": "dark-deep-space.css"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "phantom-inbox",
+  "name": "Phantom Inbox",
+  "author": "uzuki-P",
+  "about": "Phantom Inbox: a red, black and white JRPG phone-chat theme for T3 Code, WCAG AA in dark and light",
+  "license": "MIT",
+  "source": "https://github.com/uzuki-P/t3code-phantom-inbox/blob/main/phantom-inbox.json",
+  "added": "2026-11-20",
+  "stars": 0,
+  "css": {
+    "dark": "dark-phantom-inbox.css",
+    "light": "light-phantom-inbox.css"
+  }
+}

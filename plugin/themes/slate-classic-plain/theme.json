@@ -1,0 +1,14 @@
+{
+  "id": "slate-classic-plain",
+  "name": "Slate Classic Plain",
+  "author": "kpatdev",
+  "about": "The original Slate colors for T3 Code: lighter blue-slate dark mode, soft off-white light mode, steel-blue accent, no outlines, frosted panels. Plain version: the same colors with no streak, effects or glows.",
+  "license": "See source repository",
+  "source": "https://github.com/kpatdev/t3code-themes/blob/main/themes/slate-classic-plain.json",
+  "added": "2026-12-13",
+  "stars": 0,
+  "css": {
+    "dark": "dark-slate-classic-plain.css",
+    "light": "light-slate-classic-plain.css"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "pantheon-prometheus",
+  "name": "Pantheon Prometheus",
+  "author": "bigot41",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/bigot41/t3-olympus/blob/main/themes/pantheon-prometheus.json",
+  "added": "2026-10-21",
+  "stars": 0,
+  "css": {
+    "dark": "dark-pantheon-prometheus.css",
+    "light": "light-pantheon-prometheus.css"
+  }
+}

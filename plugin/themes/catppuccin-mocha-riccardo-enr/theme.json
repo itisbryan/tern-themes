@@ -1,0 +1,14 @@
+{
+  "id": "catppuccin-mocha-riccardo-enr",
+  "name": "Catppuccin Mocha",
+  "author": "jainvaibhav671",
+  "about": "A calmer Catppuccin Mocha theme for T3 Code with softer highlights and clearer controls",
+  "license": "See source repository",
+  "source": "https://github.com/riccardo-enr/t3-catppuccin-mocha/blob/main/catppuccin-mocha.json",
+  "added": "2026-11-10",
+  "stars": 0,
+  "css": {
+    "dark": "dark-catppuccin-mocha-riccardo-enr.css",
+    "light": "light-catppuccin-mocha-riccardo-enr.css"
+  }
+}

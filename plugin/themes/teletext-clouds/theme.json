@@ -1,0 +1,13 @@
+{
+  "id": "teletext-clouds",
+  "name": "Block Clouds",
+  "author": "burntcookiedough",
+  "about": "",
+  "license": "See source repository",
+  "source": "https://github.com/burntcookiedough/t3code-themes/blob/main/themes/teletext-clouds.json",
+  "added": "2026-11-16",
+  "stars": 1,
+  "css": {
+    "dark": "dark-teletext-clouds.css"
+  }
+}

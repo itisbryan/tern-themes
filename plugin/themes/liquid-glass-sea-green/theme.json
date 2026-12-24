@@ -1,0 +1,14 @@
+{
+  "id": "liquid-glass-sea-green",
+  "name": "Liquid Glass Sea Green",
+  "author": "EmmadUsmani",
+  "about": "",
+  "license": "See source repository",
+  "source": "https://github.com/EmmadUsmani/t3-themes/blob/main/themes/liquid-glass-sea-green.json",
+  "added": "2026-11-23",
+  "stars": 1,
+  "css": {
+    "dark": "dark-liquid-glass-sea-green.css",
+    "light": "light-liquid-glass-sea-green.css"
+  }
+}

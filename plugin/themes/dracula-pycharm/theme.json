@@ -1,0 +1,13 @@
+{
+  "id": "dracula-pycharm",
+  "name": "Dracula PyCharm",
+  "author": "YanivZalach",
+  "about": "PyCharm Dracula Theme",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/dracula-pycharm/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-dracula-pycharm.css"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "citadelle-astra",
+  "name": "Citadelle · Astra",
+  "author": "Sekoya88",
+  "about": "",
+  "license": "See source repository",
+  "source": "https://github.com/Sekoya88/t3-themes/blob/main/themes/citadelle-astra/theme.json",
+  "added": "2026-12-14",
+  "stars": 0,
+  "css": {
+    "dark": "dark-citadelle-astra.css",
+    "light": "light-citadelle-astra.css"
+  }
+}

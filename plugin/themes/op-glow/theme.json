@@ -1,0 +1,14 @@
+{
+  "id": "op-glow",
+  "name": "ObservePoint Glow",
+  "author": "jackmparker",
+  "about": "",
+  "license": "See source repository",
+  "source": "https://github.com/jackmparker/t3-observepoint-themes/blob/main/themes/op-glow.json",
+  "added": "2026-11-18",
+  "stars": 0,
+  "css": {
+    "dark": "dark-op-glow.css",
+    "light": "light-op-glow.css"
+  }
+}

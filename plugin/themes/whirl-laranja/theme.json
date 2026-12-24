@@ -1,0 +1,14 @@
+{
+  "id": "whirl-laranja",
+  "name": "Whirl Laranja",
+  "author": "karlos-silva",
+  "about": "Temas para o T3 Code, instaláveis com um prompt",
+  "license": "See source repository",
+  "source": "https://github.com/karlos-silva/t3-code-themes/blob/main/themes/whirl-laranja/whirl-laranja.json",
+  "added": "2026-12-09",
+  "stars": 0,
+  "css": {
+    "dark": "dark-whirl-laranja.css",
+    "light": "light-whirl-laranja.css"
+  }
+}

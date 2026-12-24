@@ -1,0 +1,13 @@
+{
+  "id": "mac-os-7-6-1",
+  "name": "Mac OS 7.6.1",
+  "author": "mike",
+  "about": "Classic System 7 light theme with striped title bars, Chicago-style Sysfont C, blue selections, black frames and stippled scroll tracks.",
+  "license": "See source repository",
+  "source": "https://github.com/mvarian/t3-classic-mac-themes/blob/main/themes/mac-os-7-6-1.json",
+  "added": "2026-12-18",
+  "stars": 0,
+  "css": {
+    "light": "light-mac-os-7-6-1.css"
+  }
+}

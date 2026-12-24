@@ -1,0 +1,14 @@
+{
+  "id": "hokusai-wave",
+  "name": "Hokusai Wave",
+  "author": "alexandrbasis",
+  "about": "",
+  "license": "See source repository",
+  "source": "https://github.com/alexandrbasis/t3-hokusai/blob/main/themes/hokusai-wave.json",
+  "added": "2026-12-16",
+  "stars": 1,
+  "css": {
+    "dark": "dark-hokusai-wave.css",
+    "light": "light-hokusai-wave.css"
+  }
+}

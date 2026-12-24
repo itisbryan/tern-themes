@@ -1,0 +1,13 @@
+{
+  "id": "ember-backdrop",
+  "name": "Ember Backdrop",
+  "author": "DeepExtrema",
+  "about": "Ember Backdrop: the Backdrops Ember scene by neverblinks as a T3 Code theme",
+  "license": "See source repository",
+  "source": "https://github.com/DeepExtrema/t3code-ember/blob/main/theme.json",
+  "added": "2026-11-18",
+  "stars": 0,
+  "css": {
+    "dark": "dark-ember-backdrop.css"
+  }
+}

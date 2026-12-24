@@ -1,0 +1,13 @@
+{
+  "id": "plotter-tide",
+  "name": "Plotter Tide",
+  "author": "burntcookiedough",
+  "about": "",
+  "license": "See source repository",
+  "source": "https://github.com/burntcookiedough/t3code-themes/blob/main/themes/plotter-tide.json",
+  "added": "2026-11-16",
+  "stars": 1,
+  "css": {
+    "light": "light-plotter-tide.css"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "t3-christmas-dark",
+  "name": "T3 Christmas Dark",
+  "author": "Kamo2323",
+  "about": "Christmas edition for T3 Code: an interactive dark-theme custom frontend and a standalone pure-CSS theme. One prompt installs either.",
+  "license": "MIT",
+  "source": "https://github.com/Kamo2323/t3-christmas/blob/main/t3-christmas-dark.json",
+  "added": "2026-12-10",
+  "stars": 0,
+  "css": {
+    "dark": "dark-t3-christmas-dark.css"
+  }
+}

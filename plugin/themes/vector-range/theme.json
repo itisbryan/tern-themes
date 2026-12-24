@@ -1,0 +1,13 @@
+{
+  "id": "vector-range",
+  "name": "Vector Range",
+  "author": "burntcookiedough",
+  "about": "",
+  "license": "See source repository",
+  "source": "https://github.com/burntcookiedough/t3code-themes/blob/main/themes/vector-range.json",
+  "added": "2026-11-16",
+  "stars": 1,
+  "css": {
+    "dark": "dark-vector-range.css"
+  }
+}

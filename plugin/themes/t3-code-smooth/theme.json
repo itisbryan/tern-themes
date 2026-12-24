@@ -1,0 +1,14 @@
+{
+  "id": "t3-code-smooth",
+  "name": "T3 Code Smooth",
+  "author": "PeterNiu7403",
+  "about": "T3 Code Smooth · A CDP-injected theme for T3 Code, adapted from Obsidian Prism for Google Antigravity.",
+  "license": "See source repository",
+  "source": "https://github.com/PeterNiu7403/T3-Code-Smooth/blob/main/theme/t3-code-smooth.json",
+  "added": "2026-12-22",
+  "stars": 1,
+  "css": {
+    "dark": "dark-t3-code-smooth.css",
+    "light": "light-t3-code-smooth.css"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "linear-magic-blue",
+  "name": "Linear Magic Blue",
+  "author": "glarivie",
+  "about": "Linear's Magic Blue variant: deep indigo-blue surfaces, the original Linear night look.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/linear-magic-blue/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-linear-magic-blue.css"
+  }
+}

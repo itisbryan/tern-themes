@@ -1,0 +1,13 @@
+{
+  "id": "dusk-valley",
+  "name": "Dusk Valley",
+  "author": "kassamkhoja",
+  "about": "Dusk Valley — a frosted-glass, dithered night hills theme for T3 Code",
+  "license": "See source repository",
+  "source": "https://github.com/kassamkhoja/t3-dusk-valley-theme/blob/main/dusk-valley.json",
+  "added": "2026-11-17",
+  "stars": 1,
+  "css": {
+    "dark": "dark-dusk-valley.css"
+  }
+}

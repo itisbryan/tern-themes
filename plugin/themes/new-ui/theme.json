@@ -1,0 +1,14 @@
+{
+  "id": "new-ui",
+  "name": "New UI",
+  "author": "rbutov",
+  "about": "New UI light and dark theme for T3 Code, inspired by JetBrains New UI",
+  "license": "MIT",
+  "source": "https://github.com/rbutov/t3-code-new-ui/blob/main/themes/new-ui.json",
+  "added": "2026-12-21",
+  "stars": 0,
+  "css": {
+    "dark": "dark-new-ui.css",
+    "light": "light-new-ui.css"
+  }
+}

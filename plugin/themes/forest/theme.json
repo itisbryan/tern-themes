@@ -1,0 +1,14 @@
+{
+  "id": "forest",
+  "name": "Forest",
+  "author": "kpatdev",
+  "about": "Woodland T3 Code theme: deep green-black with a sage accent, plus a sunlit light mode (Meadow). No outlines, frosted panels, a soft green glow, and a light streak around the message box: fern, lichen, bark and moss while idle, a randomly picked woodland palette while the agent works.",
+  "license": "See source repository",
+  "source": "https://github.com/kpatdev/t3code-themes/blob/main/themes/forest.json",
+  "added": "2026-12-13",
+  "stars": 0,
+  "css": {
+    "dark": "dark-forest.css",
+    "light": "light-forest.css"
+  }
+}

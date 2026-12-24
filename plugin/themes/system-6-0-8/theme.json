@@ -1,0 +1,13 @@
+{
+  "id": "system-6-0-8",
+  "name": "System 6.0.8",
+  "author": "mike",
+  "about": "Compact Macintosh theme with a checkerboard desktop, black-and-white Finder selections, six-line title bars and Chicago-style Sysfont C.",
+  "license": "See source repository",
+  "source": "https://github.com/mvarian/t3-classic-mac-themes/blob/main/themes/system-6-0-8.json",
+  "added": "2026-12-18",
+  "stars": 0,
+  "css": {
+    "light": "light-system-6-0-8.css"
+  }
+}

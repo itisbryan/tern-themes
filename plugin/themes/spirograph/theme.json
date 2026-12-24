@@ -1,0 +1,14 @@
+{
+  "id": "spirograph",
+  "name": "Spirograph",
+  "author": "djfbryant",
+  "about": "Cute pastel Spirograph toys (gears, a toothed ring, a rack) frame the chat. A gear rolls inside the ring only while an agent works. Dark plum and light gray modes.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/spirograph/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-spirograph.css",
+    "light": "light-spirograph.css"
+  }
+}

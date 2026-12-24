@@ -1,0 +1,14 @@
+{
+  "id": "t3-sidebar-sections",
+  "name": "T3 Sidebar Sections",
+  "author": "yorkeccak",
+  "about": "T3 Code sidebar mod: Working on top, a Done section, collapsible Idle. Pure theme CSS.",
+  "license": "MIT",
+  "source": "https://github.com/yorkeccak/t3-sidebar-sections/blob/main/theme.json",
+  "added": "2026-11-30",
+  "stars": 1,
+  "css": {
+    "dark": "dark-t3-sidebar-sections.css",
+    "light": "light-t3-sidebar-sections.css"
+  }
+}

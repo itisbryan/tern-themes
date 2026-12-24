@@ -1,0 +1,13 @@
+{
+  "id": "ai-dungeon-citadelle-v5",
+  "name": "AI Dungeon · Citadelle V5",
+  "author": "Sekoya88",
+  "about": "",
+  "license": "See source repository",
+  "source": "https://github.com/Sekoya88/t3-themes/blob/main/themes/ai-dungeon-citadelle-v5/theme.json",
+  "added": "2026-12-14",
+  "stars": 0,
+  "css": {
+    "dark": "dark-ai-dungeon-citadelle-v5.css"
+  }
+}

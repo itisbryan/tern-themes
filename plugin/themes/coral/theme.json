@@ -1,0 +1,13 @@
+{
+  "id": "coral",
+  "name": "Coral",
+  "author": "exgota",
+  "about": "Animated pixel-art reef theme for T3 Code",
+  "license": "MIT",
+  "source": "https://github.com/exgota/coral/blob/main/coral.json",
+  "added": "2026-11-18",
+  "stars": 0,
+  "css": {
+    "dark": "dark-coral.css"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "sable",
+  "name": "Sable",
+  "author": "dimsedra",
+  "about": "Sable is a matte dark theme built on deep charcoal panels, crisp monochrome contrast, and a grainy halftone backdrop. No loud accents, no visual noise—just a quiet, grounded space for focused work.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/sable/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-sable.css"
+  }
+}

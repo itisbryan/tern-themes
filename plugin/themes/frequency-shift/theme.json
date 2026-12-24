@@ -1,0 +1,14 @@
+{
+  "id": "frequency-shift",
+  "name": "Frequency Shift",
+  "author": "arvindmanikandan",
+  "about": "Deep plum, electric lime, and flowing waveforms",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/frequency-shift/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-frequency-shift.css",
+    "light": "light-frequency-shift.css"
+  }
+}

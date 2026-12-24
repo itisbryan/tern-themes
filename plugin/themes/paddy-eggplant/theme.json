@@ -1,0 +1,14 @@
+{
+  "id": "paddy-eggplant",
+  "name": "Paddy Eggplant",
+  "author": "speerdo",
+  "about": "Ported from the P. Upright \\ Eggplant VS Code theme by yile-ou: sand on deep muted violet, accented in amber",
+  "license": "See source repository",
+  "source": "https://github.com/speerdo/t3-code-themes-speerdo/blob/main/themes/paddy-eggplant.json",
+  "added": "2026-08-27",
+  "stars": 0,
+  "css": {
+    "dark": "dark-paddy-eggplant.css",
+    "light": "light-paddy-eggplant.css"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "coolnight-plain",
+  "name": "Coolnight Plain",
+  "author": "kpatdev",
+  "about": "Coolnight for T3 Code: deep navy with a mint accent and neon cyan, purple and pink, plus Coolnight Light. No outlines, frosted panels. Plain version: the same colors with no streak, effects or glows.",
+  "license": "See source repository",
+  "source": "https://github.com/kpatdev/t3code-themes/blob/main/themes/coolnight-plain.json",
+  "added": "2026-12-13",
+  "stars": 0,
+  "css": {
+    "dark": "dark-coolnight-plain.css",
+    "light": "light-coolnight-plain.css"
+  }
+}

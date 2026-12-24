@@ -1,0 +1,14 @@
+{
+  "id": "espresso",
+  "name": "Espresso",
+  "author": "SunkenInTime",
+  "about": "Coffee-house browns: a rich roast dark mode and a steamed-milk latte light.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/espresso/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-espresso.css",
+    "light": "light-espresso.css"
+  }
+}

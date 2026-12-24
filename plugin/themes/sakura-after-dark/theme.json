@@ -1,0 +1,13 @@
+{
+  "id": "sakura-after-dark",
+  "name": "Sakura After Dark",
+  "author": "petar-studocu",
+  "about": "Drifting petals over forest green and soft rose. The sun, moon and times are fixed. To follow your local sky, write a script to update their positions and times in the theme JSON every 10 minutes.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/sakura-after-dark/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-sakura-after-dark.css"
+  }
+}

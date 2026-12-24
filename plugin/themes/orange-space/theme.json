@@ -1,0 +1,13 @@
+{
+  "id": "orange-space",
+  "name": "Orange Space",
+  "author": "vertopolkaLF",
+  "about": "A dark orange space theme with an animated nebula, drifting stars, subtle grid lines, and translucent glass surfaces.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/orange-space/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-orange-space.css"
+  }
+}

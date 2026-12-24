@@ -1,0 +1,14 @@
+{
+  "id": "van-gogh-wheat-field",
+  "name": "Van Gogh · Wheat Field with Cypresses",
+  "author": "Majkey25",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/Majkey25/t3-pixel-themes/blob/main/themes/van-gogh-wheat-field.json",
+  "added": "2026-12-14",
+  "stars": 0,
+  "css": {
+    "dark": "dark-van-gogh-wheat-field.css",
+    "light": "light-van-gogh-wheat-field.css"
+  }
+}

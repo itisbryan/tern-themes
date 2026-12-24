@@ -1,0 +1,14 @@
+{
+  "id": "rainy-window",
+  "name": "Rainy Window",
+  "author": "niroula-kushal",
+  "about": "",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/rainy-window/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-rainy-window.css",
+    "light": "light-rainy-window.css"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "menu-entry-yotam1001",
+  "name": "Jacquard",
+  "author": "yotam1001",
+  "about": "Sumi ink-wash theme for T3 Code custom frontends (Classic). Fork of t3code-sumi; reapplies itself after every frontend update.",
+  "license": "MIT",
+  "source": "https://github.com/yotam1001/t3code-sumi-classic/blob/main/jacquard/menu-entry.json",
+  "added": "2026-12-17",
+  "stars": 0,
+  "css": {
+    "dark": "dark-menu-entry-yotam1001.css"
+  }
+}

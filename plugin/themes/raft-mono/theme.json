@@ -1,0 +1,14 @@
+{
+  "id": "raft-mono",
+  "name": "Raft Mono",
+  "author": "chenweigao",
+  "about": "Hand-drawn monochrome ink sketchbook in light mode and warm ochre-gold desk-lamp notebook in dark mode, with SVG sketch dividers and pixel bots. Inspired by Raft.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/raft-mono/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-raft-mono.css",
+    "light": "light-raft-mono.css"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "stargazer",
+  "name": "Stargazer",
+  "author": "wellbrained",
+  "about": "Stargazer, a night-sky theme for T3 Code: deep blue gradient, pixel stars and star signs that draw themselves beside your chat.",
+  "license": "See source repository",
+  "source": "https://github.com/wellbrained/t3code-stargazer/blob/main/stargazer.json",
+  "added": "2026-11-14",
+  "stars": 0,
+  "css": {
+    "dark": "dark-stargazer.css"
+  }
+}

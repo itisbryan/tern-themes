@@ -1,0 +1,13 @@
+{
+  "id": "rtech-bioluminescence",
+  "name": "rTech · Bioluminescence",
+  "author": "rodaddy",
+  "about": "",
+  "license": "MIT",
+  "source": "https://github.com/rodaddy/rTech-themes/blob/main/themes/rtech-bioluminescence.json",
+  "added": "2026-12-18",
+  "stars": 0,
+  "css": {
+    "dark": "dark-rtech-bioluminescence.css"
+  }
+}

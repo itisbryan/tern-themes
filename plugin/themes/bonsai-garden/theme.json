@@ -1,0 +1,14 @@
+{
+  "id": "bonsai-garden",
+  "name": "Bonsai Garden",
+  "author": "n0minal",
+  "about": "🌳 Calm pixel-art garden theme for T3 Code: bonsai trees, pandas and a koala under a starry night or a sunny day.",
+  "license": "MIT",
+  "source": "https://github.com/n0minal/bonsai-garden-t3-theme/blob/main/bonsai-garden.json",
+  "added": "2026-11-29",
+  "stars": 0,
+  "css": {
+    "dark": "dark-bonsai-garden.css",
+    "light": "light-bonsai-garden.css"
+  }
+}

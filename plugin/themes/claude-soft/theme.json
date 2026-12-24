@@ -1,0 +1,14 @@
+{
+  "id": "claude-soft",
+  "name": "Claude Soft",
+  "author": "stormluke",
+  "about": "",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/claude-soft/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-claude-soft.css",
+    "light": "light-claude-soft.css"
+  }
+}

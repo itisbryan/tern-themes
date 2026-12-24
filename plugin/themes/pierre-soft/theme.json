@@ -1,0 +1,14 @@
+{
+  "id": "pierre-soft",
+  "name": "Pierre Soft",
+  "author": "one-om-jha",
+  "about": "Pierre Computer soft VS Code theme, adapted for T3 Code. Source: github.com/pierrecomputer/theme (MIT).",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/pierre-soft/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-pierre-soft.css",
+    "light": "light-pierre-soft.css"
+  }
+}

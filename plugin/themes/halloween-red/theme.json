@@ -1,0 +1,13 @@
+{
+  "id": "halloween-red",
+  "name": "Halloween Red",
+  "author": "Princeyadav05",
+  "about": "Pure black with one sharp blood red. Strong red active row, white focus ring, built from a Slack Halloween look.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/halloween-red/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-halloween-red.css"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "moonpost",
+  "name": "Moonpost",
+  "author": "Stormix",
+  "about": "A fox courier watches over a lakeside post office. The scene shifts from lantern light and midnight blue in dark mode to apricot skies and teal in light mode.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/moonpost/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-moonpost.css",
+    "light": "light-moonpost.css"
+  }
+}

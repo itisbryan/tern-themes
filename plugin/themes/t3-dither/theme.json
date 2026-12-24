@@ -1,0 +1,14 @@
+{
+  "id": "t3-dither",
+  "name": "T3 Dither",
+  "author": "c4davide",
+  "about": "Dotted night-sky theme for T3 Code, with a walking bear",
+  "license": "MIT",
+  "source": "https://github.com/c4davide/t3-dither-theme/blob/main/t3-dither.json",
+  "added": "2026-11-25",
+  "stars": 0,
+  "css": {
+    "dark": "dark-t3-dither.css",
+    "light": "light-t3-dither.css"
+  }
+}

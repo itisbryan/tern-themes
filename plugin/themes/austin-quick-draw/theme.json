@@ -1,0 +1,14 @@
+{
+  "id": "austin-quick-draw",
+  "name": "Austin · Quick Draw",
+  "author": "Sekoya88",
+  "about": "",
+  "license": "See source repository",
+  "source": "https://github.com/Sekoya88/t3-themes/blob/main/themes/austin-quick-draw/theme.json",
+  "added": "2026-12-14",
+  "stars": 0,
+  "css": {
+    "dark": "dark-austin-quick-draw.css",
+    "light": "light-austin-quick-draw.css"
+  }
+}

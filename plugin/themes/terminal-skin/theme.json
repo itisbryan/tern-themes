@@ -1,0 +1,14 @@
+{
+  "id": "terminal-skin",
+  "name": "Terminal Skin",
+  "author": "jaimealekos",
+  "about": "Terminal Skin for T3 Code - modern monochrome terminal theme with a subtle stipple background",
+  "license": "See source repository",
+  "source": "https://github.com/jaimealekos/t3-terminal-skin/blob/main/themes/terminal-skin.json",
+  "added": "2026-12-08",
+  "stars": 0,
+  "css": {
+    "dark": "dark-terminal-skin.css",
+    "light": "light-terminal-skin.css"
+  }
+}
