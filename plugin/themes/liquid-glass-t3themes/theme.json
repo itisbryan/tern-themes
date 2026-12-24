@@ -1,0 +1,14 @@
+{
+  "id": "liquid-glass-t3themes",
+  "name": "Liquid Glass",
+  "author": "AMoharib",
+  "about": "Apple Liquid Glass (macOS Tahoe 26 / iOS 26+) with floating rounded panels, equal 8px gutters, crystal glass chrome, and subtle ambient light field for dark & light modes.",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/liquid-glass/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-liquid-glass-t3themes.css",
+    "light": "light-liquid-glass-t3themes.css"
+  }
+}

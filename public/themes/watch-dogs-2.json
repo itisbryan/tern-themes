@@ -7,8 +7,8 @@
   "license": "See source repository",
   "appearance": "both",
   "css": {
-    "dark": "/* Watch Dogs 2 · dark look for Tern. Save as dark-<name>.css in your Tern themes folder. */\n:root {\n  color-scheme: dark;\n  --tv-bg: #000000;\n  --tv-fg: #4cff4c;\n  --tv-cur: #e21cff;\n  --tv-cur-ink: #000000;\n  --tv-sel: #0a14f5;\n  --bg-1: #1a1a1a;\n  --bg-2: #000000;\n  --bg-3: #000000;\n  --bg-4: #0e0e0e;\n  --bg-5: #151515;\n  --bg-6: #111111;\n  --t1: #ececec;\n  --t2: #8c8c8c;\n  --t3: #7a7a7a;\n  --t4: #5c5c5c;\n  --ink: #ececec;\n  --accent: #3a41f8;\n  --accent-ink: #6166f8;\n  --accent-fill: #1a1a1a;\n  --ok: #3ecf8e;\n  --ok-fill: #29855c;\n  --warn: #ff6b12;\n  --warn-fill: #bf500e;\n  --bad: #ff2b3a;\n  --bad-fill: #dc2532;\n  --live: #a86af4;\n  --live-fill: #8756c4;\n  --ansi0: #0e2e0e;\n  --ansi1: #ff2b3a;\n  --ansi2: #3ecf8e;\n  --ansi3: #ff6b12;\n  --ansi4: #5b8cff;\n  --ansi5: #c792ea;\n  --ansi6: #4fd2ee;\n  --ansi7: #3bc73b;\n  --ansi8: #8c8c8c;\n  --ansi9: #ff5561;\n  --ansi10: #65d9a5;\n  --ansi11: #ff8941;\n  --ansi12: #7ca3ff;\n  --ansi13: #d2a8ee;\n  --ansi14: #72dbf1;\n  --ansi15: #4cff4c;\n  --tk-comment: #7a7a7a;\n  --tk-doc: #7a7a7a;\n  --tk-keyword: #c792ea;\n  --tk-function: #5b8cff;\n  --tk-macro: #c792ea;\n  --tk-variable: #ececec;\n  --tk-property: #7ca3ff;\n  --tk-string: #3ecf8e;\n  --tk-escape: #ff6b12;\n  --tk-number: #ff6b12;\n  --tk-constant: #ff6b12;\n  --tk-type: #4fd2ee;\n  --tk-tag: #ff2b3a;\n  --tk-heading: #c792ea;\n  --tk-link: #5b8cff;\n  --tk-operator: #ff2b3a;\n  --tk-punct: #8c8c8c;\n  --tk-inserted: #3ecf8e;\n  --tk-deleted: #ff2b3a;\n  --omp-mdHeading: #c792ea;\n  --omp-mdLink: #5b8cff;\n  --omp-mdCode: #ff6b12;\n  --omp-mdQuote: #8c8c8c;\n  --omp-mdListBullet: #6166f8;\n  --omp-syntaxKeyword: #c792ea;\n  --omp-syntaxString: #3ecf8e;\n  --omp-syntaxNumber: #ff6b12;\n  --omp-syntaxFunction: #5b8cff;\n  --omp-syntaxType: #4fd2ee;\n  --omp-syntaxComment: #7a7a7a;\n  --omp-toolDiffAdded: #3ecf8e;\n  --omp-toolDiffRemoved: #ff2b3a;\n}\n",
-    "light": "/* Watch Dogs 2 · light look for Tern. Save as light-<name>.css in your Tern themes folder. */\n:root {\n  color-scheme: light;\n  --tv-bg: #0a0a0a;\n  --tv-fg: #4cff4c;\n  --tv-cur: #e21cff;\n  --tv-cur-ink: #0a0a0a;\n  --tv-sel: #0a14f5;\n  --bg-1: #e3e0d6;\n  --bg-2: #e6e3da;\n  --bg-3: #0a0a0a;\n  --bg-4: #f7f5ef;\n  --bg-5: #ffffff;\n  --bg-6: #fbfaf6;\n  --t1: #0a0a0a;\n  --t2: #55524a;\n  --t3: #646056;\n  --t4: #858073;\n  --ink: #0a0a0a;\n  --accent: #0a14f5;\n  --accent-ink: #0a14f5;\n  --accent-fill: #757370;\n  --ok: #166e41;\n  --ok-fill: #166e41;\n  --warn: #a6450c;\n  --warn-fill: #a6450c;\n  --bad: #c10017;\n  --bad-fill: #c10017;\n  --live: #7336dc;\n  --live-fill: #7336dc;\n  --ansi0: #163616;\n  --ansi1: #c10017;\n  --ansi2: #166e41;\n  --ansi3: #a6450c;\n  --ansi4: #2f5fd0;\n  --ansi5: #9333ea;\n  --ansi6: #0e7490;\n  --ansi7: #3dc93d;\n  --ansi8: #615e57;\n  --ansi9: #cd3345;\n  --ansi10: #458b67;\n  --ansi11: #b86a3d;\n  --ansi12: #597fd9;\n  --ansi13: #a95cee;\n  --ansi14: #3e90a6;\n  --ansi15: #4cff4c;\n  --tk-comment: #646056;\n  --tk-doc: #646056;\n  --tk-keyword: #9333ea;\n  --tk-function: #2f5fd0;\n  --tk-macro: #9333ea;\n  --tk-variable: #0a0a0a;\n  --tk-property: #597fd9;\n  --tk-string: #166e41;\n  --tk-escape: #a6450c;\n  --tk-number: #a6450c;\n  --tk-constant: #a6450c;\n  --tk-type: #0e7490;\n  --tk-tag: #c10017;\n  --tk-heading: #9333ea;\n  --tk-link: #2f5fd0;\n  --tk-operator: #c10017;\n  --tk-punct: #55524a;\n  --tk-inserted: #166e41;\n  --tk-deleted: #c10017;\n  --omp-mdHeading: #9333ea;\n  --omp-mdLink: #2f5fd0;\n  --omp-mdCode: #a6450c;\n  --omp-mdQuote: #55524a;\n  --omp-mdListBullet: #0a14f5;\n  --omp-syntaxKeyword: #9333ea;\n  --omp-syntaxString: #166e41;\n  --omp-syntaxNumber: #a6450c;\n  --omp-syntaxFunction: #2f5fd0;\n  --omp-syntaxType: #0e7490;\n  --omp-syntaxComment: #646056;\n  --omp-toolDiffAdded: #166e41;\n  --omp-toolDiffRemoved: #c10017;\n}\n"
+    "dark": "/* Watch Dogs 2 · dark look for Tern. Save as dark-<name>.css in your Tern themes folder. */\n:root {\n  color-scheme: dark;\n  --tv-bg: #000000;\n  --tv-fg: #4cff4c;\n  --tv-cur: #e21cff;\n  --tv-cur-ink: #000000;\n  --tv-sel: #0a14f5;\n  --bg-1: #1a1a1a;\n  --bg-2: #000000;\n  --bg-3: #000000;\n  --bg-4: #0e0e0e;\n  --bg-5: #151515;\n  --bg-6: #111111;\n  --t1: #ececec;\n  --t2: #8c8c8c;\n  --t3: #838383;\n  --t4: #676767;\n  --ink: #ececec;\n  --accent: #3a41f8;\n  --accent-ink: #6166f8;\n  --accent-fill: #1a1a1a;\n  --ok: #3ecf8e;\n  --ok-fill: #29855c;\n  --warn: #ff6b12;\n  --warn-fill: #bf500e;\n  --bad: #ff2b3a;\n  --bad-fill: #dc2532;\n  --live: #a86af4;\n  --live-fill: #8756c4;\n  --ansi0: #0e2e0e;\n  --ansi1: #ff2b3a;\n  --ansi2: #3ecf8e;\n  --ansi3: #ff6b12;\n  --ansi4: #5b8cff;\n  --ansi5: #c792ea;\n  --ansi6: #4fd2ee;\n  --ansi7: #3bc73b;\n  --ansi8: #8c8c8c;\n  --ansi9: #ff5561;\n  --ansi10: #65d9a5;\n  --ansi11: #ff8941;\n  --ansi12: #7ca3ff;\n  --ansi13: #d2a8ee;\n  --ansi14: #72dbf1;\n  --ansi15: #4cff4c;\n  --tk-comment: #838383;\n  --tk-doc: #838383;\n  --tk-keyword: #c792ea;\n  --tk-function: #5b8cff;\n  --tk-macro: #c792ea;\n  --tk-variable: #ececec;\n  --tk-property: #7ca3ff;\n  --tk-string: #3ecf8e;\n  --tk-escape: #ff6b12;\n  --tk-number: #ff6b12;\n  --tk-constant: #ff6b12;\n  --tk-type: #4fd2ee;\n  --tk-tag: #ff2b3a;\n  --tk-heading: #c792ea;\n  --tk-link: #5b8cff;\n  --tk-operator: #ff2b3a;\n  --tk-punct: #8c8c8c;\n  --tk-inserted: #3ecf8e;\n  --tk-deleted: #ff2b3a;\n  --omp-mdHeading: #c792ea;\n  --omp-mdLink: #5b8cff;\n  --omp-mdCode: #ff6b12;\n  --omp-mdQuote: #8c8c8c;\n  --omp-mdListBullet: #6166f8;\n  --omp-syntaxKeyword: #c792ea;\n  --omp-syntaxString: #3ecf8e;\n  --omp-syntaxNumber: #ff6b12;\n  --omp-syntaxFunction: #5b8cff;\n  --omp-syntaxType: #4fd2ee;\n  --omp-syntaxComment: #838383;\n  --omp-toolDiffAdded: #3ecf8e;\n  --omp-toolDiffRemoved: #ff2b3a;\n}\n",
+    "light": "/* Watch Dogs 2 · light look for Tern. Save as light-<name>.css in your Tern themes folder. */\n:root {\n  color-scheme: light;\n  --tv-bg: #0a0a0a;\n  --tv-fg: #4cff4c;\n  --tv-cur: #e21cff;\n  --tv-cur-ink: #0a0a0a;\n  --tv-sel: #0a14f5;\n  --bg-1: #e3e0d6;\n  --bg-2: #e6e3da;\n  --bg-3: #e6e3da;\n  --bg-4: #f7f5ef;\n  --bg-5: #ffffff;\n  --bg-6: #fbfaf6;\n  --t1: #0a0a0a;\n  --t2: #55524a;\n  --t3: #646056;\n  --t4: #858073;\n  --ink: #0a0a0a;\n  --accent: #0a14f5;\n  --accent-ink: #0a14f5;\n  --accent-fill: #757370;\n  --ok: #166e41;\n  --ok-fill: #166e41;\n  --warn: #a6450c;\n  --warn-fill: #a6450c;\n  --bad: #c10017;\n  --bad-fill: #c10017;\n  --live: #7336dc;\n  --live-fill: #7336dc;\n  --ansi0: #163616;\n  --ansi1: #c10017;\n  --ansi2: #166e41;\n  --ansi3: #a6450c;\n  --ansi4: #2f5fd0;\n  --ansi5: #9333ea;\n  --ansi6: #0e7490;\n  --ansi7: #3dc93d;\n  --ansi8: #615e57;\n  --ansi9: #cd3345;\n  --ansi10: #458b67;\n  --ansi11: #b86a3d;\n  --ansi12: #597fd9;\n  --ansi13: #a95cee;\n  --ansi14: #3e90a6;\n  --ansi15: #4cff4c;\n  --tk-comment: #646056;\n  --tk-doc: #646056;\n  --tk-keyword: #9333ea;\n  --tk-function: #2f5fd0;\n  --tk-macro: #9333ea;\n  --tk-variable: #0a0a0a;\n  --tk-property: #597fd9;\n  --tk-string: #166e41;\n  --tk-escape: #a6450c;\n  --tk-number: #a6450c;\n  --tk-constant: #a6450c;\n  --tk-type: #0e7490;\n  --tk-tag: #c10017;\n  --tk-heading: #9333ea;\n  --tk-link: #2f5fd0;\n  --tk-operator: #c10017;\n  --tk-punct: #55524a;\n  --tk-inserted: #166e41;\n  --tk-deleted: #c10017;\n  --omp-mdHeading: #9333ea;\n  --omp-mdLink: #2f5fd0;\n  --omp-mdCode: #a6450c;\n  --omp-mdQuote: #55524a;\n  --omp-mdListBullet: #0a14f5;\n  --omp-syntaxKeyword: #9333ea;\n  --omp-syntaxString: #166e41;\n  --omp-syntaxNumber: #a6450c;\n  --omp-syntaxFunction: #2f5fd0;\n  --omp-syntaxType: #0e7490;\n  --omp-syntaxComment: #646056;\n  --omp-toolDiffAdded: #166e41;\n  --omp-toolDiffRemoved: #c10017;\n}\n"
   },
   "palettes": {
     "dark": {
@@ -25,8 +25,8 @@
       "bg-6": "#111111",
       "t1": "#ececec",
       "t2": "#8c8c8c",
-      "t3": "#7a7a7a",
-      "t4": "#5c5c5c",
+      "t3": "#838383",
+      "t4": "#676767",
       "ink": "#ececec",
       "accent": "#3a41f8",
       "accent-ink": "#6166f8",
@@ -55,8 +55,8 @@
       "ansi13": "#d2a8ee",
       "ansi14": "#72dbf1",
       "ansi15": "#4cff4c",
-      "tk-comment": "#7a7a7a",
-      "tk-doc": "#7a7a7a",
+      "tk-comment": "#838383",
+      "tk-doc": "#838383",
       "tk-keyword": "#c792ea",
       "tk-function": "#5b8cff",
       "tk-macro": "#c792ea",
@@ -84,7 +84,7 @@
       "omp-syntaxNumber": "#ff6b12",
       "omp-syntaxFunction": "#5b8cff",
       "omp-syntaxType": "#4fd2ee",
-      "omp-syntaxComment": "#7a7a7a",
+      "omp-syntaxComment": "#838383",
       "omp-toolDiffAdded": "#3ecf8e",
       "omp-toolDiffRemoved": "#ff2b3a"
     },
@@ -96,7 +96,7 @@
       "tv-sel": "#0a14f5",
       "bg-1": "#e3e0d6",
       "bg-2": "#e6e3da",
-      "bg-3": "#0a0a0a",
+      "bg-3": "#e6e3da",
       "bg-4": "#f7f5ef",
       "bg-5": "#ffffff",
       "bg-6": "#fbfaf6",

@@ -1,0 +1,14 @@
+{
+  "id": "blockworks",
+  "name": "Minecraft Retro",
+  "author": "wrestle-R",
+  "about": "",
+  "license": "See source repository",
+  "source": "https://github.com/wrestle-R/T3code-Themes/blob/main/next/public/downloads/blockworks.json",
+  "added": "2026-11-26",
+  "stars": 4,
+  "css": {
+    "dark": "dark-blockworks.css",
+    "light": "light-blockworks.css"
+  }
+}

@@ -68,7 +68,7 @@ const FIRST_LOOKS = ["aurora-drift", "koi-pond", "sakura-night", "neon-alley", "
 function readPath(): string | null {
   const rest = location.pathname.slice(BASE.length);
   const slug = /^t\/([a-z0-9-]+)\/?$/.exec(rest)?.[1];
-  return findTheme(slug)?.hosted ? slug! : null;
+  return findTheme(slug) ? slug! : null;
 }
 
 /** Returns true when this is a first look, so the strip should play its opening sweep. */

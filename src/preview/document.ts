@@ -30,7 +30,7 @@ const BODY = `<div class="tv-layer">
       <div class="tabs-right"><span class="chip">tern-themes</span><span>main</span></div>
     </div>
     <div class="split">
-      <section class="pane">
+      <section class="pane pane-term">
         <div class="pane-head"><b>zsh</b><span>~/tern-themes</span><span class="badge">done</span></div>
         <div class="term">
           <div class="line"><span class="cyan">~/tern-themes</span> <span class="dim">on</span> <span class="mag">main</span></div>

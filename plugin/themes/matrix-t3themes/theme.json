@@ -1,0 +1,13 @@
+{
+  "id": "matrix-t3themes",
+  "name": "The Matrix",
+  "author": "niroula-kushal",
+  "about": "",
+  "license": "See source repository",
+  "source": "https://t3themes.com/themes/matrix/",
+  "added": "2026-11-01",
+  "stars": 0,
+  "css": {
+    "dark": "dark-matrix-t3themes.css"
+  }
+}

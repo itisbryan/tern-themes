@@ -1,4 +1,4 @@
-// Photographs every hosted theme in the Tern preview window: public/shots/<slug>.<mode>.webp.
+// Photographs every theme in the Tern preview window: public/shots/<slug>.<mode>.webp.
 // Options: --only=a,b
 import { access, mkdir, readFile } from "node:fs/promises";
 import path from "node:path";
@@ -38,7 +38,7 @@ for (const candidate of candidates) {
 type Job = { slug: string; mode: Mode; file: ThemeFile };
 const jobs: Job[] = [];
 for (const entry of catalog.themes) {
-  if (!entry.hosted || (only && !only.includes(entry.slug))) continue;
+  if (only && !only.includes(entry.slug)) continue;
   const file = JSON.parse(await readFile(path.join(root, `public/themes/${entry.slug}.json`), "utf8")) as ThemeFile;
   for (const mode of Object.keys(file.css) as Mode[]) jobs.push({ slug: entry.slug, mode, file });
 }

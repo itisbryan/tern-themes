@@ -7,7 +7,7 @@
   "license": "See source repository",
   "appearance": "light",
   "css": {
-    "light": "/* NeXTSTEP 3.3 · light look for Tern. Save as light-<name>.css in your Tern themes folder. */\n:root {\n  color-scheme: light;\n  --tv-bg: #ffffff;\n  --tv-fg: #000000;\n  --tv-cur: #000000;\n  --tv-cur-ink: #ffffff;\n  --tv-sel: #aaaaaa;\n  --bg-1: #aaaaaa;\n  --bg-2: #555577;\n  --bg-3: #ffffff;\n  --bg-4: #aaaaaa;\n  --bg-5: #ffffff;\n  --bg-6: #aaaaaa;\n  --t1: #cfcfcf;\n  --t2: #cfcfcf;\n  --t3: #cfcfcf;\n  --t4: #a9a9a9;\n  --ink: #cfcfcf;\n  --accent: #a9a9a9;\n  --accent-ink: #cfcfcf;\n  --accent-fill: #000000;\n  --ok: #b7d7c7;\n  --ok-fill: #667970;\n  --warn: #eacd94;\n  --warn-fill: #847353;\n  --bad: #f2c3c3;\n  --bad-fill: #866d6d;\n  --live: #d9c6f8;\n  --live-fill: #7a6f8c;\n  --ansi0: #d1d1d1;\n  --ansi1: #a78787;\n  --ansi2: #7f968b;\n  --ansi3: #a48f67;\n  --ansi4: #2f5fd0;\n  --ansi5: #9333ea;\n  --ansi6: #0e7490;\n  --ansi7: #383838;\n  --ansi8: #8f8f8f;\n  --ansi9: #a08a8a;\n  --ansi10: #84948c;\n  --ansi11: #9d8e73;\n  --ansi12: #597fd9;\n  --ansi13: #a95cee;\n  --ansi14: #3e90a6;\n  --ansi15: #000000;\n  --tk-comment: #cfcfcf;\n  --tk-doc: #cfcfcf;\n  --tk-keyword: #9333ea;\n  --tk-function: #2f5fd0;\n  --tk-macro: #9333ea;\n  --tk-variable: #cfcfcf;\n  --tk-property: #597fd9;\n  --tk-string: #7f968b;\n  --tk-escape: #a48f67;\n  --tk-number: #a48f67;\n  --tk-constant: #a48f67;\n  --tk-type: #0e7490;\n  --tk-tag: #a78787;\n  --tk-heading: #9333ea;\n  --tk-link: #2f5fd0;\n  --tk-operator: #a78787;\n  --tk-punct: #cfcfcf;\n  --tk-inserted: #7f968b;\n  --tk-deleted: #a78787;\n  --omp-mdHeading: #9333ea;\n  --omp-mdLink: #2f5fd0;\n  --omp-mdCode: #a48f67;\n  --omp-mdQuote: #cfcfcf;\n  --omp-mdListBullet: #cfcfcf;\n  --omp-syntaxKeyword: #9333ea;\n  --omp-syntaxString: #7f968b;\n  --omp-syntaxNumber: #a48f67;\n  --omp-syntaxFunction: #2f5fd0;\n  --omp-syntaxType: #0e7490;\n  --omp-syntaxComment: #cfcfcf;\n  --omp-toolDiffAdded: #7f968b;\n  --omp-toolDiffRemoved: #a78787;\n}\n"
+    "light": "/* NeXTSTEP 3.3 · light look for Tern. Save as light-<name>.css in your Tern themes folder. */\n:root {\n  color-scheme: light;\n  --tv-bg: #ffffff;\n  --tv-fg: #000000;\n  --tv-cur: #000000;\n  --tv-cur-ink: #ffffff;\n  --tv-sel: #aaaaaa;\n  --bg-1: #aaaaaa;\n  --bg-2: #555577;\n  --bg-3: #555577;\n  --bg-4: #aaaaaa;\n  --bg-5: #ffffff;\n  --bg-6: #aaaaaa;\n  --t1: #cfcfcf;\n  --t2: #cfcfcf;\n  --t3: #cfcfcf;\n  --t4: #aeaeae;\n  --ink: #cfcfcf;\n  --accent: #a9a9a9;\n  --accent-ink: #cfcfcf;\n  --accent-fill: #000000;\n  --ok: #b7d7c7;\n  --ok-fill: #667970;\n  --warn: #eacd94;\n  --warn-fill: #847353;\n  --bad: #f2c3c3;\n  --bad-fill: #866d6d;\n  --live: #d9c6f8;\n  --live-fill: #7a6f8c;\n  --ansi0: #d1d1d1;\n  --ansi1: #a78787;\n  --ansi2: #7f968b;\n  --ansi3: #a48f67;\n  --ansi4: #2f5fd0;\n  --ansi5: #9333ea;\n  --ansi6: #0e7490;\n  --ansi7: #383838;\n  --ansi8: #8f8f8f;\n  --ansi9: #a08a8a;\n  --ansi10: #84948c;\n  --ansi11: #9d8e73;\n  --ansi12: #597fd9;\n  --ansi13: #a95cee;\n  --ansi14: #3e90a6;\n  --ansi15: #000000;\n  --tk-comment: #cfcfcf;\n  --tk-doc: #cfcfcf;\n  --tk-keyword: #9333ea;\n  --tk-function: #2f5fd0;\n  --tk-macro: #9333ea;\n  --tk-variable: #cfcfcf;\n  --tk-property: #597fd9;\n  --tk-string: #7f968b;\n  --tk-escape: #a48f67;\n  --tk-number: #a48f67;\n  --tk-constant: #a48f67;\n  --tk-type: #0e7490;\n  --tk-tag: #a78787;\n  --tk-heading: #9333ea;\n  --tk-link: #2f5fd0;\n  --tk-operator: #a78787;\n  --tk-punct: #cfcfcf;\n  --tk-inserted: #7f968b;\n  --tk-deleted: #a78787;\n  --omp-mdHeading: #9333ea;\n  --omp-mdLink: #2f5fd0;\n  --omp-mdCode: #a48f67;\n  --omp-mdQuote: #cfcfcf;\n  --omp-mdListBullet: #cfcfcf;\n  --omp-syntaxKeyword: #9333ea;\n  --omp-syntaxString: #7f968b;\n  --omp-syntaxNumber: #a48f67;\n  --omp-syntaxFunction: #2f5fd0;\n  --omp-syntaxType: #0e7490;\n  --omp-syntaxComment: #cfcfcf;\n  --omp-toolDiffAdded: #7f968b;\n  --omp-toolDiffRemoved: #a78787;\n}\n"
   },
   "palettes": {
     "light": {
@@ -18,14 +18,14 @@
       "tv-sel": "#aaaaaa",
       "bg-1": "#aaaaaa",
       "bg-2": "#555577",
-      "bg-3": "#ffffff",
+      "bg-3": "#555577",
       "bg-4": "#aaaaaa",
       "bg-5": "#ffffff",
       "bg-6": "#aaaaaa",
       "t1": "#cfcfcf",
       "t2": "#cfcfcf",
       "t3": "#cfcfcf",
-      "t4": "#a9a9a9",
+      "t4": "#aeaeae",
       "ink": "#cfcfcf",
       "accent": "#a9a9a9",
       "accent-ink": "#cfcfcf",

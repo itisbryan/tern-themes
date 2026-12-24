@@ -1,0 +1,13 @@
+{
+  "id": "sinnoh-lake-life",
+  "name": "Sinnoh Rift · Lake Life",
+  "author": "franklinblanco",
+  "about": "Sinnoh Lake Life theme and Pokétch quota monitor for T3 Code",
+  "license": "See source repository",
+  "source": "https://github.com/franklinblanco/t3-sinnoh-lake/blob/main/assets/sinnoh-lake-life.json",
+  "added": "2026-11-18",
+  "stars": 0,
+  "css": {
+    "dark": "dark-sinnoh-lake-life.css"
+  }
+}

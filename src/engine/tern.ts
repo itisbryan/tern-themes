@@ -113,38 +113,41 @@ export function lookPalette(palette: Palette, mode: Mode): Palette {
 
 export function wearOf(palette: Palette, mode: Mode): Wear {
   const p = palette;
-  const color = (name: string, fallback: string) => {
+  const color = (name: string, fallback: string): string => {
     const value = p[name];
     return value && hexOf(value) ? hexOf(value)! : fallback;
   };
   const dark = mode === "dark";
-  const canvas = color("tv-bg", dark ? "#0b0b0c" : "#fcfcfb");
-  const text = color("tv-fg", dark ? "#e4e4e7" : "#1f2126");
+  // Site chrome paints from the Tern tokens themselves: --bg-2 is the page and sidebar,
+  // --bg-4/--bg-5 the cards, --t1/--t2 the text. --tv-bg stays the terminal ground only, so
+  // a light theme with a dark terminal (Washi) no longer paints the whole site dark.
+  const canvas = color("bg-2", color("panel", dark ? "#0b0b0c" : "#fcfcfb"));
+  const text = color("t1", color("tv-fg", dark ? "#e4e4e7" : "#1f2126"));
   const accent = color("accent", dark ? "#5a8cff" : "#3d6fff");
-  const surface = color("panel", canvas);
-  const raised = color("card", dark ? "#161619" : "#ffffff");
+  const surface = color("bg-4", color("card", dark ? "#161619" : "#ffffff"));
+  const raised = color("bg-5", color("raise", dark ? "#1d1d21" : "#f4f4f6"));
   const line = color("l2", inkOn(surface, text) === text ? surface : raised);
   const action = color("accent-fill", accent);
   return {
     canvas,
-    surface: surface === canvas && raised !== canvas ? raised : surface,
+    surface,
     raised,
     line: hexOf(line) ?? line,
     text,
     muted: color("t2", dark ? "#a1a1a1" : "#55575f"),
     accent,
     action,
-    actionText: inkOn(action, canvas),
+    actionText: inkOn(action, "#ffffff"),
   };
 }
 
-/** Palette for a look without a file behind it (a theme in the catalog that only links out). */
+/** Palette for a look without a file behind it. */
 export function roughPalette(wear: Wear): Palette {
   return {
     "tv-bg": wear.canvas,
-    "page": wear.canvas,
-    "panel": wear.surface,
-    "card": wear.raised,
+    "bg-2": wear.canvas,
+    "bg-4": wear.surface,
+    "bg-5": wear.raised,
     "tv-fg": wear.text,
     "t1": wear.text,
     "t2": wear.muted,
@@ -239,10 +242,12 @@ export function composeTheme(name: string, bg: string, accent: string, mode: Mod
     "tv-fg": fg,
     "tv-cur": accent,
     "tv-cur-ink": inkOn(accent, bg),
-    "page": bg,
-    "panel": bg,
-    "card": card,
-    "raise": raise,
+    "bg-1": bg,
+    "bg-2": bg,
+    "bg-3": bg,
+    "bg-4": card,
+    "bg-5": raise,
+    "bg-6": line,
     "l2": line,
     "t1": fg,
     "t2": muted,

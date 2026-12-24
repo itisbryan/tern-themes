@@ -27,10 +27,8 @@ export type CatalogTheme = {
   about: string;
   stars: number;
   added: string;
-  /** SPDX id, or null when the theme is only linked. */
+  /** SPDX id. */
   license: string | null;
-  /** True when the CSS is stored here and can be copied. */
-  hosted: boolean;
   /** Characters of CSS across both looks. */
   css: number;
   animated: boolean;

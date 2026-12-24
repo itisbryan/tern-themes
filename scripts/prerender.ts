@@ -13,10 +13,9 @@ const origin = (process.env.SITE_ORIGIN ?? "").replace(/\/$/, "");
 
 const catalog = JSON.parse(await readFile(path.join(root, "src/data/catalog.json"), "utf8")) as Catalog;
 const shell = await readFile(path.join(dist, "index.html"), "utf8");
-const hosted = catalog.themes.filter((theme) => theme.hosted);
 
 await Promise.all(
-  hosted.map(async (theme) => {
+  catalog.themes.map(async (theme) => {
     const dir = path.join(dist, "t", theme.slug);
     await mkdir(dir, { recursive: true });
     await writeFile(path.join(dir, "index.html"), themePage(shell, theme, `${origin}${base}`));
@@ -36,10 +35,10 @@ const notices = await Promise.all(
 await mkdir(path.join(dist, "licenses"), { recursive: true });
 await writeFile(path.join(dist, "licenses/site.txt"), notices.join("\n\n----\n\n"));
 if (origin) {
-  const urls = ["", ...hosted.map((theme) => `t/${theme.slug}/`)].map((at) => `<url><loc>${origin}${base}${at}</loc></url>`);
+  const urls = ["", ...catalog.themes.map((theme) => `t/${theme.slug}/`)].map((at) => `<url><loc>${origin}${base}${at}</loc></url>`);
   await writeFile(
     path.join(dist, "sitemap.xml"),
     `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${urls.join("")}</urlset>\n`,
   );
 }
-console.log(`${hosted.length} theme pages`);
+console.log(`${catalog.themes.length} theme pages`);

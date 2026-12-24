@@ -30,7 +30,7 @@ export function strip(mode: Mode): CatalogTheme[] {
   let list = strips.get(mode);
   if (!list) {
     list = catalog.themes
-      .filter((theme) => theme.hosted && theme.modes[mode])
+      .filter((theme) => theme.modes[mode])
       .sort((a, b) => a.hue - b.hue || a.slug.localeCompare(b.slug));
     strips.set(mode, list);
   }
@@ -79,7 +79,7 @@ export function similar(theme: CatalogTheme, mode: Mode, count: number): Catalog
   const shownAs = modeFor(theme, mode);
   const perRepo = new Map<string, number>();
   return catalog.themes
-    .filter((t) => t.hosted && t.slug !== theme.slug && t.modes[shownAs])
+    .filter((t) => t.slug !== theme.slug && t.modes[shownAs])
     .map((t) => {
       const w = t.modes[shownAs]!;
       return {
@@ -99,7 +99,7 @@ export function similar(theme: CatalogTheme, mode: Mode, count: number): Catalog
 
 export type Sort = "popular" | "new" | "color" | "name";
 export type Style = "both" | "single";
-export type Query = { text: string; styles: Style[]; sort: Sort; links: boolean };
+export type Query = { text: string; styles: Style[]; sort: Sort };
 
 const collator = new Intl.Collator("en", { numeric: true, sensitivity: "base" });
 export const hexIn = (text: string) => {
@@ -114,7 +114,7 @@ export function search(query: Query, mode: Mode): CatalogTheme[] {
   const color = hexIn(query.text);
   const words = color ? [] : query.text.toLowerCase().split(/\s+/).filter(Boolean);
   const list = catalog.themes.filter((t) => {
-    if (!t.modes[mode] || (!query.links && !t.hosted)) return false;
+    if (!t.modes[mode]) return false;
     if (query.styles.includes("both") && !(t.modes.dark && t.modes.light)) return false;
     if (query.styles.includes("single") && t.modes.dark && t.modes.light) return false;
     if (words.length === 0) return true;
@@ -126,9 +126,8 @@ export function search(query: Query, mode: Mode): CatalogTheme[] {
       Math.min(colorDistance(t.modes[mode]!.accent, color), colorDistance(t.modes[mode]!.action, color), colorDistance(t.modes[mode]!.canvas, color));
     return list.map((t) => ({ t, d: near(t) })).sort((a, b) => a.d - b.d).map(({ t }) => t);
   }
-  const links = (t: CatalogTheme) => Number(!t.hosted);
   if (query.sort === "name") return list.sort((a, b) => collator.compare(a.name, b.name));
-  if (query.sort === "color") return list.sort((a, b) => links(a) - links(b) || a.hue - b.hue);
-  if (query.sort === "new") return list.sort((a, b) => links(a) - links(b) || b.added.localeCompare(a.added) || b.stars - a.stars);
-  return list.sort((a, b) => links(a) - links(b) || b.stars - a.stars || a.slug.localeCompare(b.slug));
+  if (query.sort === "color") return list.sort((a, b) => a.hue - b.hue);
+  if (query.sort === "new") return list.sort((a, b) => b.added.localeCompare(a.added) || b.stars - a.stars);
+  return list.sort((a, b) => b.stars - a.stars || a.slug.localeCompare(b.slug));
 }

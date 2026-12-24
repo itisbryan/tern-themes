@@ -13,9 +13,9 @@
   --bg-5: #ffffff;
   --bg-6: #ffffff;
   --t1: #141413;
-  --t2: #6b6a64;
+  --t2: #73726c;
   --t3: #6b6a64;
-  --t4: #87857e;
+  --t4: #918f88;
   --ink: #141413;
   --accent: #c96442;
   --accent-ink: #ae5639;
@@ -36,7 +36,7 @@
   --ansi5: #9333ea;
   --ansi6: #0e7490;
   --ansi7: #656561;
-  --ansi8: #6b6a64;
+  --ansi8: #73726c;
   --ansi9: #c46a59;
   --ansi10: #48996f;
   --ansi11: #b08248;
@@ -60,13 +60,13 @@
   --tk-heading: #9333ea;
   --tk-link: #2f5fd0;
   --tk-operator: #b5452f;
-  --tk-punct: #6b6a64;
+  --tk-punct: #73726c;
   --tk-inserted: #1a7f4b;
   --tk-deleted: #b5452f;
   --omp-mdHeading: #9333ea;
   --omp-mdLink: #2f5fd0;
   --omp-mdCode: #9c631a;
-  --omp-mdQuote: #6b6a64;
+  --omp-mdQuote: #73726c;
   --omp-mdListBullet: #ae5639;
   --omp-syntaxKeyword: #9333ea;
   --omp-syntaxString: #1a7f4b;

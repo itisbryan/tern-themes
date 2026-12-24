@@ -7,8 +7,8 @@
   "license": "MIT",
   "appearance": "both",
   "css": {
-    "dark": "/* Tern theme · Aurora Drift (dark)\n   Install into <config>/themes as dark-aurora-drift.css */\n:root {\n  color-scheme: dark;\n  --tv-bg: #07111f;\n  --tv-fg: #dcecff;\n  --tv-cur: #5eead4;\n  --tv-cur-ink: #07111f;\n  --ansi0: #293443;\n  --ansi1: #ff6b8b;\n  --ansi2: #7ce38b;\n  --ansi3: #f6d365;\n  --ansi4: #6aa9ff;\n  --ansi5: #c792ea;\n  --ansi6: #67e8f9;\n  --ansi7: #9caabc;\n  --ansi8: #8ba7c6;\n  --ansi9: #ff86a0;\n  --ansi10: #94e8a0;\n  --ansi11: #f8db81;\n  --ansi12: #85b8ff;\n  --ansi13: #d1a6ee;\n  --ansi14: #82ecfa;\n  --ansi15: #dcecff;\n  --page: #07111f;\n  --panel: #0c1a2d;\n  --bg-2: #0c1a2d;\n  --card: #172639;\n  --raise: #212f42;\n  --line: #2d3c4f;\n  --ink: #dcecff;\n  --accent: #5eead4;\n  --accent-fill: #5eead4;\n  --ok: #7ce38b;\n  --bad: #ff6b8b;\n  --warn: #f6d365;\n  --t1: #dcecff;\n  --t2: #8ba7c6;\n  --t3: #6e86a1;\n  --t4: #546880;\n  --omp-mdHeading: #c792ea;\n  --omp-mdLink: #6aa9ff;\n  --omp-mdCode: #f6d365;\n  --tk-keyword: #c792ea;\n  --tk-string: #7ce38b;\n  --tk-number: #f6d365;\n  --tk-comment: #8ba7c6;\n  --tk-function: #6aa9ff;\n  --tk-type: #67e8f9;\n  --tk-operator: #ff6b8b;\n}\n",
-    "light": "/* Tern theme · Aurora Drift (light)\n   Install into <config>/themes as light-aurora-drift.css */\n:root {\n  color-scheme: light;\n  --tv-bg: #f3f8fb;\n  --tv-fg: #132433;\n  --tv-cur: #0b7d73;\n  --tv-cur-ink: #f3f8fb;\n  --ansi0: #cfd6db;\n  --ansi1: #c4375c;\n  --ansi2: #2b7a53;\n  --ansi3: #8a6200;\n  --ansi4: #2563eb;\n  --ansi5: #9333ea;\n  --ansi6: #067a97;\n  --ansi7: #56646f;\n  --ansi8: #567084;\n  --ansi9: #cf5b79;\n  --ansi10: #519272;\n  --ansi11: #9f7e2e;\n  --ansi12: #4c7fef;\n  --ansi13: #a658ee;\n  --ansi14: #3392aa;\n  --ansi15: #132433;\n  --page: #f3f8fb;\n  --panel: #e8f2f7;\n  --bg-2: #e8f2f7;\n  --card: #dce7ec;\n  --raise: #d3dde3;\n  --line: #c6d1d8;\n  --ink: #132433;\n  --accent: #0b7d73;\n  --accent-fill: #0b7d73;\n  --ok: #2b7a53;\n  --bad: #c4375c;\n  --warn: #8a6200;\n  --t1: #132433;\n  --t2: #567084;\n  --t3: #798e9e;\n  --t4: #98a9b6;\n  --omp-mdHeading: #9333ea;\n  --omp-mdLink: #2563eb;\n  --omp-mdCode: #8a6200;\n  --tk-keyword: #9333ea;\n  --tk-string: #2b7a53;\n  --tk-number: #8a6200;\n  --tk-comment: #567084;\n  --tk-function: #2563eb;\n  --tk-type: #067a97;\n  --tk-operator: #c4375c;\n}\n"
+    "dark": "/* Tern theme · Aurora Drift (dark)\n   Install into <config>/themes as dark-aurora-drift.css */\n:root {\n  color-scheme: dark;\n  --tv-bg: #07111f;\n  --tv-fg: #dcecff;\n  --tv-cur: #5eead4;\n  --tv-cur-ink: #07111f;\n  --ansi0: #293443;\n  --ansi1: #ff6b8b;\n  --ansi2: #7ce38b;\n  --ansi3: #f6d365;\n  --ansi4: #6aa9ff;\n  --ansi5: #c792ea;\n  --ansi6: #67e8f9;\n  --ansi7: #9caabc;\n  --ansi8: #8ba7c6;\n  --ansi9: #ff86a0;\n  --ansi10: #94e8a0;\n  --ansi11: #f8db81;\n  --ansi12: #85b8ff;\n  --ansi13: #d1a6ee;\n  --ansi14: #82ecfa;\n  --ansi15: #dcecff;\n  --page: #07111f;\n  --panel: #0c1a2d;\n  --bg-2: #0c1a2d;\n  --bg-1: #0a1626;\n  --bg-3: #07111f;\n  --bg-4: #172639;\n  --bg-5: #212f42;\n  --bg-6: #273649;\n  --accent-ink: #dcecff;\n  --card: #172639;\n  --raise: #212f42;\n  --line: #2d3c4f;\n  --ink: #dcecff;\n  --accent: #5eead4;\n  --accent-fill: #5eead4;\n  --ok: #7ce38b;\n  --bad: #ff6b8b;\n  --warn: #f6d365;\n  --t1: #dcecff;\n  --t2: #8ba7c6;\n  --t3: #6e86a1;\n  --t4: #546880;\n  --omp-mdHeading: #c792ea;\n  --omp-mdLink: #6aa9ff;\n  --omp-mdCode: #f6d365;\n  --tk-keyword: #c792ea;\n  --tk-string: #7ce38b;\n  --tk-number: #f6d365;\n  --tk-comment: #8ba7c6;\n  --tk-function: #6aa9ff;\n  --tk-type: #67e8f9;\n  --tk-operator: #ff6b8b;\n}\n",
+    "light": "/* Tern theme · Aurora Drift (light)\n   Install into <config>/themes as light-aurora-drift.css */\n:root {\n  color-scheme: light;\n  --tv-bg: #f3f8fb;\n  --tv-fg: #132433;\n  --tv-cur: #0b7d73;\n  --tv-cur-ink: #f3f8fb;\n  --ansi0: #cfd6db;\n  --ansi1: #c4375c;\n  --ansi2: #2b7a53;\n  --ansi3: #8a6200;\n  --ansi4: #2563eb;\n  --ansi5: #9333ea;\n  --ansi6: #067a97;\n  --ansi7: #56646f;\n  --ansi8: #567084;\n  --ansi9: #cf5b79;\n  --ansi10: #519272;\n  --ansi11: #9f7e2e;\n  --ansi12: #4c7fef;\n  --ansi13: #a658ee;\n  --ansi14: #3392aa;\n  --ansi15: #132433;\n  --page: #f3f8fb;\n  --panel: #e8f2f7;\n  --bg-2: #e8f2f7;\n  --bg-1: #eef5f9;\n  --bg-3: #f3f8fb;\n  --bg-4: #dce7ec;\n  --bg-5: #d3dde3;\n  --bg-6: #cdd7de;\n  --accent-ink: #132433;\n  --card: #dce7ec;\n  --raise: #d3dde3;\n  --line: #c6d1d8;\n  --ink: #132433;\n  --accent: #0b7d73;\n  --accent-fill: #0b7d73;\n  --ok: #2b7a53;\n  --bad: #c4375c;\n  --warn: #8a6200;\n  --t1: #132433;\n  --t2: #567084;\n  --t3: #798e9e;\n  --t4: #98a9b6;\n  --omp-mdHeading: #9333ea;\n  --omp-mdLink: #2563eb;\n  --omp-mdCode: #8a6200;\n  --tk-keyword: #9333ea;\n  --tk-string: #2b7a53;\n  --tk-number: #8a6200;\n  --tk-comment: #567084;\n  --tk-function: #2563eb;\n  --tk-type: #067a97;\n  --tk-operator: #c4375c;\n}\n"
   },
   "palettes": {
     "dark": {
@@ -35,6 +35,12 @@
       "page": "#07111f",
       "panel": "#0c1a2d",
       "bg-2": "#0c1a2d",
+      "bg-1": "#0a1626",
+      "bg-3": "#07111f",
+      "bg-4": "#172639",
+      "bg-5": "#212f42",
+      "bg-6": "#273649",
+      "accent-ink": "#dcecff",
       "card": "#172639",
       "raise": "#212f42",
       "line": "#2d3c4f",
@@ -83,6 +89,12 @@
       "page": "#f3f8fb",
       "panel": "#e8f2f7",
       "bg-2": "#e8f2f7",
+      "bg-1": "#eef5f9",
+      "bg-3": "#f3f8fb",
+      "bg-4": "#dce7ec",
+      "bg-5": "#d3dde3",
+      "bg-6": "#cdd7de",
+      "accent-ink": "#132433",
       "card": "#dce7ec",
       "raise": "#d3dde3",
       "line": "#c6d1d8",

@@ -7,7 +7,7 @@
   "license": "MIT",
   "appearance": "light",
   "css": {
-    "light": "/* Grand Theft Code · light look for Tern. Save as light-<name>.css in your Tern themes folder. */\n:root {\n  color-scheme: light;\n  --tv-bg: #fdf2ff;\n  --tv-fg: #2a1050;\n  --tv-cur: #ff2e97;\n  --tv-cur-ink: #000000;\n  --tv-sel: #bff3ff;\n  --bg-1: #ffdae6;\n  --bg-2: #fff7fb;\n  --bg-3: #fdf2ff;\n  --bg-4: #fff0f5;\n  --bg-5: #ffdfe9;\n  --bg-6: #fbd5e1;\n  --t1: #2a1050;\n  --t2: #6d5590;\n  --t3: #7b6c72;\n  --t4: #786068;\n  --ink: #2a1050;\n  --accent: #ff2e97;\n  --accent-ink: #cd2579;\n  --accent-fill: #c35500;\n  --ok: #1a7f4b;\n  --ok-fill: #1a7f4b;\n  --warn: #a56400;\n  --warn-fill: #a56400;\n  --bad: #d9262f;\n  --bad-fill: #d9262f;\n  --live: #7c3aed;\n  --live-fill: #7c3aed;\n  --ansi0: #d7c9e0;\n  --ansi1: #d9262f;\n  --ansi2: #1a7f4b;\n  --ansi3: #a56400;\n  --ansi4: #2f5fd0;\n  --ansi5: #9333ea;\n  --ansi6: #0e7490;\n  --ansi7: #584277;\n  --ansi8: #6d5590;\n  --ansi9: #e15159;\n  --ansi10: #48996f;\n  --ansi11: #b78333;\n  --ansi12: #597fd9;\n  --ansi13: #a95cee;\n  --ansi14: #3e90a6;\n  --ansi15: #2a1050;\n  --tk-comment: #7b6c72;\n  --tk-doc: #7b6c72;\n  --tk-keyword: #9333ea;\n  --tk-function: #2f5fd0;\n  --tk-macro: #9333ea;\n  --tk-variable: #2a1050;\n  --tk-property: #597fd9;\n  --tk-string: #1a7f4b;\n  --tk-escape: #a56400;\n  --tk-number: #a56400;\n  --tk-constant: #a56400;\n  --tk-type: #0e7490;\n  --tk-tag: #d9262f;\n  --tk-heading: #9333ea;\n  --tk-link: #2f5fd0;\n  --tk-operator: #d9262f;\n  --tk-punct: #6d5590;\n  --tk-inserted: #1a7f4b;\n  --tk-deleted: #d9262f;\n  --omp-mdHeading: #9333ea;\n  --omp-mdLink: #2f5fd0;\n  --omp-mdCode: #a56400;\n  --omp-mdQuote: #6d5590;\n  --omp-mdListBullet: #cd2579;\n  --omp-syntaxKeyword: #9333ea;\n  --omp-syntaxString: #1a7f4b;\n  --omp-syntaxNumber: #a56400;\n  --omp-syntaxFunction: #2f5fd0;\n  --omp-syntaxType: #0e7490;\n  --omp-syntaxComment: #7b6c72;\n  --omp-toolDiffAdded: #1a7f4b;\n  --omp-toolDiffRemoved: #d9262f;\n}\n"
+    "light": "/* Grand Theft Code · light look for Tern. Save as light-<name>.css in your Tern themes folder. */\n:root {\n  color-scheme: light;\n  --tv-bg: #fdf2ff;\n  --tv-fg: #2a1050;\n  --tv-cur: #ff2e97;\n  --tv-cur-ink: #000000;\n  --tv-sel: #bff3ff;\n  --bg-1: #ffdae6;\n  --bg-2: #fff7fb;\n  --bg-3: #fdf2ff;\n  --bg-4: #fff0f5;\n  --bg-5: #ffdfe9;\n  --bg-6: #fbd5e1;\n  --t1: #2a1050;\n  --t2: #6d5590;\n  --t3: #72646a;\n  --t4: #786068;\n  --ink: #2a1050;\n  --accent: #ff2e97;\n  --accent-ink: #cd2579;\n  --accent-fill: #c35500;\n  --ok: #1a7f4b;\n  --ok-fill: #1a7f4b;\n  --warn: #a56400;\n  --warn-fill: #a56400;\n  --bad: #d9262f;\n  --bad-fill: #d9262f;\n  --live: #7c3aed;\n  --live-fill: #7c3aed;\n  --ansi0: #d7c9e0;\n  --ansi1: #d9262f;\n  --ansi2: #1a7f4b;\n  --ansi3: #a56400;\n  --ansi4: #2f5fd0;\n  --ansi5: #9333ea;\n  --ansi6: #0e7490;\n  --ansi7: #584277;\n  --ansi8: #6d5590;\n  --ansi9: #e15159;\n  --ansi10: #48996f;\n  --ansi11: #b78333;\n  --ansi12: #597fd9;\n  --ansi13: #a95cee;\n  --ansi14: #3e90a6;\n  --ansi15: #2a1050;\n  --tk-comment: #72646a;\n  --tk-doc: #72646a;\n  --tk-keyword: #9333ea;\n  --tk-function: #2f5fd0;\n  --tk-macro: #9333ea;\n  --tk-variable: #2a1050;\n  --tk-property: #597fd9;\n  --tk-string: #1a7f4b;\n  --tk-escape: #a56400;\n  --tk-number: #a56400;\n  --tk-constant: #a56400;\n  --tk-type: #0e7490;\n  --tk-tag: #d9262f;\n  --tk-heading: #9333ea;\n  --tk-link: #2f5fd0;\n  --tk-operator: #d9262f;\n  --tk-punct: #6d5590;\n  --tk-inserted: #1a7f4b;\n  --tk-deleted: #d9262f;\n  --omp-mdHeading: #9333ea;\n  --omp-mdLink: #2f5fd0;\n  --omp-mdCode: #a56400;\n  --omp-mdQuote: #6d5590;\n  --omp-mdListBullet: #cd2579;\n  --omp-syntaxKeyword: #9333ea;\n  --omp-syntaxString: #1a7f4b;\n  --omp-syntaxNumber: #a56400;\n  --omp-syntaxFunction: #2f5fd0;\n  --omp-syntaxType: #0e7490;\n  --omp-syntaxComment: #72646a;\n  --omp-toolDiffAdded: #1a7f4b;\n  --omp-toolDiffRemoved: #d9262f;\n}\n"
   },
   "palettes": {
     "light": {
@@ -24,7 +24,7 @@
       "bg-6": "#fbd5e1",
       "t1": "#2a1050",
       "t2": "#6d5590",
-      "t3": "#7b6c72",
+      "t3": "#72646a",
       "t4": "#786068",
       "ink": "#2a1050",
       "accent": "#ff2e97",
@@ -54,8 +54,8 @@
       "ansi13": "#a95cee",
       "ansi14": "#3e90a6",
       "ansi15": "#2a1050",
-      "tk-comment": "#7b6c72",
-      "tk-doc": "#7b6c72",
+      "tk-comment": "#72646a",
+      "tk-doc": "#72646a",
       "tk-keyword": "#9333ea",
       "tk-function": "#2f5fd0",
       "tk-macro": "#9333ea",
@@ -83,7 +83,7 @@
       "omp-syntaxNumber": "#a56400",
       "omp-syntaxFunction": "#2f5fd0",
       "omp-syntaxType": "#0e7490",
-      "omp-syntaxComment": "#7b6c72",
+      "omp-syntaxComment": "#72646a",
       "omp-toolDiffAdded": "#1a7f4b",
       "omp-toolDiffRemoved": "#d9262f"
     }

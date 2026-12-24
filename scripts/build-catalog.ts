@@ -1,6 +1,6 @@
-// Builds src/data/catalog.json and public/themes/<slug>.json from plugin/themes/<slug>/theme.json,
-// merged with the linked-only entries from src/data/t3-imported.json (themes whose source could
-// not be fetched). Run after adding or editing a theme: `npm run catalog`.
+// Builds src/data/catalog.json and public/themes/<slug>.json from plugin/themes/<slug>/theme.json.
+// Every theme in the catalog is hosted: import-upstream converts what it fetches and the
+// builder drops anything it could not convert. Run after adding or editing a theme: `npm run catalog`.
 import { mkdir, readFile, readdir, rm, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { resolveTheme } from "../src/engine/tern.ts";
@@ -22,26 +22,8 @@ type Manifest = {
   source?: string;
   css: Partial<Record<Mode, string>>;
 };
-type Imported = {
-  updated: string;
-  themes: {
-    slug: string;
-    name: string;
-    author: string;
-    repo: string;
-    url: string;
-    about: string;
-    stars: number;
-    added: string;
-    license: string | null;
-    hosted: boolean;
-    modes?: Partial<Record<Mode, CatalogTheme["modes"][Mode]>>;
-    hue?: number;
-  }[];
-};
-
 const SWATCHES = [
-  "tv-bg", "bg-2", "bg-4", "tv-fg", "t2", "t3", "accent", "accent-fill", "ok", "warn", "bad",
+  "tv-bg", "bg-2", "bg-3", "bg-4", "bg-5", "tv-fg", "t1", "t2", "t3", "accent", "accent-fill", "ok", "warn", "bad",
   "ansi1", "ansi2", "ansi3", "ansi4", "ansi5", "ansi6", "ansi7",
 ];
 
@@ -92,7 +74,6 @@ for (const dir of (await readdir(bundles)).sort()) {
     stars: manifest.stars ?? 0,
     added: manifest.added,
     license: manifest.license,
-    hosted: true,
     css: resolved.css,
     animated: resolved.animated,
     calm: resolved.calm,
@@ -104,33 +85,13 @@ for (const dir of (await readdir(bundles)).sort()) {
 }
 
 let updated = "2026-12-23";
-let importedCount = 0;
 try {
-  const linked = JSON.parse(await readFile(path.join(root, "src/data/linked.json"), "utf8")) as Imported;
-  for (const entry of linked.themes) {
-    importedCount++;
-    themes.push({
-      slug: entry.slug,
-      name: entry.name,
-      author: entry.author,
-      repo: entry.repo,
-      url: entry.url,
-      about: entry.about,
-      stars: entry.stars,
-      added: entry.added,
-      license: entry.license,
-      hosted: false,
-      css: 0,
-      animated: false,
-      calm: false,
-      art: false,
-      modes: entry.modes ?? {},
-      palettes: {},
-      hue: entry.hue ?? 360,
-    });
+  const imported: unknown = JSON.parse(await readFile(path.join(root, "src/data/t3-imported.json"), "utf8"));
+  if (imported && typeof imported === "object" && "updated" in imported && typeof imported.updated === "string") {
+    updated = imported.updated;
   }
 } catch {
-  // No linked list yet.
+  // No import metadata yet; keep the fallback date.
 }
 
 themes.sort((a, b) => a.name.localeCompare(b.name));
@@ -146,4 +107,4 @@ for (const dir of (await readdir(bundles)).sort()) {
   index.push({ id: manifest.id, name: manifest.name, css: manifest.css });
 }
 await writeFile(path.join(root, "plugin/index.json"), JSON.stringify(index) + "\n");
-console.log(`${themes.length} themes (${themes.filter((theme) => theme.hosted).length} hosted, ${importedCount} linked) in catalog`);
+console.log(`${themes.length} themes in catalog`);

@@ -14,7 +14,7 @@
   --bg-6: #0e202a;
   --t1: #f0f9ff;
   --t2: #6f8cb0;
-  --t3: #77848f;
+  --t3: #818d97;
   --t4: #718590;
   --ink: #f0f9ff;
   --accent: #38bdf8;
@@ -44,8 +44,8 @@
   --ansi13: #d2a8ee;
   --ansi14: #72dbf1;
   --ansi15: #38bdf8;
-  --tk-comment: #77848f;
-  --tk-doc: #77848f;
+  --tk-comment: #818d97;
+  --tk-doc: #818d97;
   --tk-keyword: #c792ea;
   --tk-function: #5b8cff;
   --tk-macro: #c792ea;
@@ -73,7 +73,7 @@
   --omp-syntaxNumber: #fe9a00;
   --omp-syntaxFunction: #5b8cff;
   --omp-syntaxType: #4fd2ee;
-  --omp-syntaxComment: #77848f;
+  --omp-syntaxComment: #818d97;
   --omp-toolDiffAdded: #3ecf8e;
   --omp-toolDiffRemoved: #fb414a;
 }

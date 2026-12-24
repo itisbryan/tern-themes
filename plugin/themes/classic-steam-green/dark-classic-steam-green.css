@@ -13,8 +13,8 @@
   --bg-5: #53624c;
   --bg-6: #5c6a52;
   --t1: #edf0d7;
-  --t2: #bfc79b;
-  --t3: #bfc79b;
+  --t2: #c3cba2;
+  --t3: #c3cba2;
   --t4: #d6dfb4;
   --ink: #edf0d7;
   --accent: #b2c34f;
@@ -36,7 +36,7 @@
   --ansi5: #c792ea;
   --ansi6: #4fd2ee;
   --ansi7: #b3bc98;
-  --ansi8: #bfc79b;
+  --ansi8: #c3cba2;
   --ansi9: #ebb5a9;
   --ansi10: #65d9a5;
   --ansi11: #e1bd79;
@@ -44,8 +44,8 @@
   --ansi13: #d2a8ee;
   --ansi14: #72dbf1;
   --ansi15: #dce5ba;
-  --tk-comment: #bfc79b;
-  --tk-doc: #bfc79b;
+  --tk-comment: #c3cba2;
+  --tk-doc: #c3cba2;
   --tk-keyword: #c792ea;
   --tk-function: #5b8cff;
   --tk-macro: #c792ea;
@@ -60,20 +60,20 @@
   --tk-heading: #c792ea;
   --tk-link: #5b8cff;
   --tk-operator: #e6a294;
-  --tk-punct: #bfc79b;
+  --tk-punct: #c3cba2;
   --tk-inserted: #3ecf8e;
   --tk-deleted: #e6a294;
   --omp-mdHeading: #c792ea;
   --omp-mdLink: #5b8cff;
   --omp-mdCode: #d9ad58;
-  --omp-mdQuote: #bfc79b;
+  --omp-mdQuote: #c3cba2;
   --omp-mdListBullet: #b2c34f;
   --omp-syntaxKeyword: #c792ea;
   --omp-syntaxString: #3ecf8e;
   --omp-syntaxNumber: #d9ad58;
   --omp-syntaxFunction: #5b8cff;
   --omp-syntaxType: #4fd2ee;
-  --omp-syntaxComment: #bfc79b;
+  --omp-syntaxComment: #c3cba2;
   --omp-toolDiffAdded: #3ecf8e;
   --omp-toolDiffRemoved: #e6a294;
 }

@@ -7,8 +7,8 @@
   "license": "MIT",
   "appearance": "both",
   "css": {
-    "dark": "/* Tern theme · Moss & Stone (dark)\n   Install into <config>/themes as dark-moss-stone.css */\n:root {\n  color-scheme: dark;\n  --tv-bg: #0e1410;\n  --tv-fg: #e8f0e6;\n  --tv-cur: #a3d977;\n  --tv-cur-ink: #0e1410;\n  --ansi0: #313732;\n  --ansi1: #e67373;\n  --ansi2: #8fd18f;\n  --ansi3: #e0c86a;\n  --ansi4: #7ea6d9;\n  --ansi5: #c497d9;\n  --ansi6: #74d1c3;\n  --ansi7: #a7aea6;\n  --ansi8: #96a995;\n  --ansi9: #eb8c8c;\n  --ansi10: #a3d9a3;\n  --ansi11: #e6d285;\n  --ansi12: #95b6e0;\n  --ansi13: #cfaae0;\n  --ansi14: #8dd9ce;\n  --ansi15: #e8f0e6;\n  --page: #0e1410;\n  --panel: #161f18;\n  --bg-2: #161f18;\n  --card: #222a23;\n  --raise: #2b342d;\n  --line: #384039;\n  --ink: #e8f0e6;\n  --accent: #a3d977;\n  --accent-fill: #a3d977;\n  --ok: #8fd18f;\n  --bad: #e67373;\n  --warn: #e0c86a;\n  --t1: #e8f0e6;\n  --t2: #96a995;\n  --t3: #788878;\n  --t4: #5d6a5d;\n  --omp-mdHeading: #c497d9;\n  --omp-mdLink: #7ea6d9;\n  --omp-mdCode: #e0c86a;\n  --tk-keyword: #c497d9;\n  --tk-string: #8fd18f;\n  --tk-number: #e0c86a;\n  --tk-comment: #96a995;\n  --tk-function: #7ea6d9;\n  --tk-type: #74d1c3;\n  --tk-operator: #e67373;\n}\n",
-    "light": "/* Tern theme · Moss & Stone (light)\n   Install into <config>/themes as light-moss-stone.css */\n:root {\n  color-scheme: light;\n  --tv-bg: #f3f2ec;\n  --tv-fg: #1f2620;\n  --tv-cur: #47720e;\n  --tv-cur-ink: #f3f2ec;\n  --ansi0: #d1d1cb;\n  --ansi1: #b91c1c;\n  --ansi2: #2f7d32;\n  --ansi3: #836600;\n  --ansi4: #1d4ed8;\n  --ansi5: #86198f;\n  --ansi6: #0e7490;\n  --ansi7: #5f635d;\n  --ansi8: #667168;\n  --ansi9: #c64545;\n  --ansi10: #549457;\n  --ansi11: #99822e;\n  --ansi12: #466edf;\n  --ansi13: #9c42a3;\n  --ansi14: #398da4;\n  --ansi15: #1f2620;\n  --page: #f3f2ec;\n  --panel: #e8e6dc;\n  --bg-2: #e8e6dc;\n  --card: #dddbd2;\n  --raise: #d4d3c9;\n  --line: #c8c7be;\n  --ink: #1f2620;\n  --accent: #47720e;\n  --accent-fill: #47720e;\n  --ok: #2f7d32;\n  --bad: #b91c1c;\n  --warn: #836600;\n  --t1: #1f2620;\n  --t2: #667168;\n  --t3: #858d85;\n  --t4: #a1a79f;\n  --omp-mdHeading: #86198f;\n  --omp-mdLink: #1d4ed8;\n  --omp-mdCode: #836600;\n  --tk-keyword: #86198f;\n  --tk-string: #2f7d32;\n  --tk-number: #836600;\n  --tk-comment: #667168;\n  --tk-function: #1d4ed8;\n  --tk-type: #0e7490;\n  --tk-operator: #b91c1c;\n}\n"
+    "dark": "/* Tern theme · Moss & Stone (dark)\n   Install into <config>/themes as dark-moss-stone.css */\n:root {\n  color-scheme: dark;\n  --tv-bg: #0e1410;\n  --tv-fg: #e8f0e6;\n  --tv-cur: #a3d977;\n  --tv-cur-ink: #0e1410;\n  --ansi0: #313732;\n  --ansi1: #e67373;\n  --ansi2: #8fd18f;\n  --ansi3: #e0c86a;\n  --ansi4: #7ea6d9;\n  --ansi5: #c497d9;\n  --ansi6: #74d1c3;\n  --ansi7: #a7aea6;\n  --ansi8: #96a995;\n  --ansi9: #eb8c8c;\n  --ansi10: #a3d9a3;\n  --ansi11: #e6d285;\n  --ansi12: #95b6e0;\n  --ansi13: #cfaae0;\n  --ansi14: #8dd9ce;\n  --ansi15: #e8f0e6;\n  --page: #0e1410;\n  --panel: #161f18;\n  --bg-2: #161f18;\n  --bg-1: #121a14;\n  --bg-3: #0e1410;\n  --bg-4: #222a23;\n  --bg-5: #2b342d;\n  --bg-6: #323a33;\n  --accent-ink: #e8f0e6;\n  --card: #222a23;\n  --raise: #2b342d;\n  --line: #384039;\n  --ink: #e8f0e6;\n  --accent: #a3d977;\n  --accent-fill: #a3d977;\n  --ok: #8fd18f;\n  --bad: #e67373;\n  --warn: #e0c86a;\n  --t1: #e8f0e6;\n  --t2: #96a995;\n  --t3: #788878;\n  --t4: #5d6a5d;\n  --omp-mdHeading: #c497d9;\n  --omp-mdLink: #7ea6d9;\n  --omp-mdCode: #e0c86a;\n  --tk-keyword: #c497d9;\n  --tk-string: #8fd18f;\n  --tk-number: #e0c86a;\n  --tk-comment: #96a995;\n  --tk-function: #7ea6d9;\n  --tk-type: #74d1c3;\n  --tk-operator: #e67373;\n}\n",
+    "light": "/* Tern theme · Moss & Stone (light)\n   Install into <config>/themes as light-moss-stone.css */\n:root {\n  color-scheme: light;\n  --tv-bg: #f3f2ec;\n  --tv-fg: #1f2620;\n  --tv-cur: #47720e;\n  --tv-cur-ink: #f3f2ec;\n  --ansi0: #d1d1cb;\n  --ansi1: #b91c1c;\n  --ansi2: #2f7d32;\n  --ansi3: #836600;\n  --ansi4: #1d4ed8;\n  --ansi5: #86198f;\n  --ansi6: #0e7490;\n  --ansi7: #5f635d;\n  --ansi8: #667168;\n  --ansi9: #c64545;\n  --ansi10: #549457;\n  --ansi11: #99822e;\n  --ansi12: #466edf;\n  --ansi13: #9c42a3;\n  --ansi14: #398da4;\n  --ansi15: #1f2620;\n  --page: #f3f2ec;\n  --panel: #e8e6dc;\n  --bg-2: #e8e6dc;\n  --bg-1: #eeece4;\n  --bg-3: #f3f2ec;\n  --bg-4: #dddbd2;\n  --bg-5: #d4d3c9;\n  --bg-6: #cecdc4;\n  --accent-ink: #1f2620;\n  --card: #dddbd2;\n  --raise: #d4d3c9;\n  --line: #c8c7be;\n  --ink: #1f2620;\n  --accent: #47720e;\n  --accent-fill: #47720e;\n  --ok: #2f7d32;\n  --bad: #b91c1c;\n  --warn: #836600;\n  --t1: #1f2620;\n  --t2: #667168;\n  --t3: #858d85;\n  --t4: #a1a79f;\n  --omp-mdHeading: #86198f;\n  --omp-mdLink: #1d4ed8;\n  --omp-mdCode: #836600;\n  --tk-keyword: #86198f;\n  --tk-string: #2f7d32;\n  --tk-number: #836600;\n  --tk-comment: #667168;\n  --tk-function: #1d4ed8;\n  --tk-type: #0e7490;\n  --tk-operator: #b91c1c;\n}\n"
   },
   "palettes": {
     "dark": {
@@ -35,6 +35,12 @@
       "page": "#0e1410",
       "panel": "#161f18",
       "bg-2": "#161f18",
+      "bg-1": "#121a14",
+      "bg-3": "#0e1410",
+      "bg-4": "#222a23",
+      "bg-5": "#2b342d",
+      "bg-6": "#323a33",
+      "accent-ink": "#e8f0e6",
       "card": "#222a23",
       "raise": "#2b342d",
       "line": "#384039",
@@ -83,6 +89,12 @@
       "page": "#f3f2ec",
       "panel": "#e8e6dc",
       "bg-2": "#e8e6dc",
+      "bg-1": "#eeece4",
+      "bg-3": "#f3f2ec",
+      "bg-4": "#dddbd2",
+      "bg-5": "#d4d3c9",
+      "bg-6": "#cecdc4",
+      "accent-ink": "#1f2620",
       "card": "#dddbd2",
       "raise": "#d4d3c9",
       "line": "#c8c7be",

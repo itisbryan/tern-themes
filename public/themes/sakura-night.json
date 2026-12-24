@@ -7,8 +7,8 @@
   "license": "MIT",
   "appearance": "both",
   "css": {
-    "dark": "/* Tern theme · Sakura Night (dark)\n   Install into <config>/themes as dark-sakura-night.css */\n:root {\n  color-scheme: dark;\n  --tv-bg: #15101b;\n  --tv-fg: #f5e9f7;\n  --tv-cur: #ff8fb8;\n  --tv-cur-ink: #15101b;\n  --ansi0: #39333e;\n  --ansi1: #ff6b8a;\n  --ansi2: #9fe3a8;\n  --ansi3: #f5d78e;\n  --ansi4: #8aa9ff;\n  --ansi5: #e28cff;\n  --ansi6: #7fe3e0;\n  --ansi7: #b2a8b5;\n  --ansi8: #ad98b8;\n  --ansi9: #ff869f;\n  --ansi10: #b0e8b8;\n  --ansi11: #f7dea2;\n  --ansi12: #9fb8ff;\n  --ansi13: #e7a1ff;\n  --ansi14: #96e8e6;\n  --ansi15: #f5e9f7;\n  --page: #15101b;\n  --panel: #201829;\n  --bg-2: #201829;\n  --card: #2c2334;\n  --raise: #352d3e;\n  --line: #42394a;\n  --ink: #f5e9f7;\n  --accent: #ff8fb8;\n  --accent-fill: #ff8fb8;\n  --ok: #9fe3a8;\n  --bad: #ff6b8a;\n  --warn: #f5d78e;\n  --t1: #f5e9f7;\n  --t2: #ad98b8;\n  --t3: #8c7a95;\n  --t4: #6d5f76;\n  --omp-mdHeading: #e28cff;\n  --omp-mdLink: #8aa9ff;\n  --omp-mdCode: #f5d78e;\n  --tk-keyword: #e28cff;\n  --tk-string: #9fe3a8;\n  --tk-number: #f5d78e;\n  --tk-comment: #ad98b8;\n  --tk-function: #8aa9ff;\n  --tk-type: #7fe3e0;\n  --tk-operator: #ff6b8a;\n}\n",
-    "light": "/* Tern theme · Sakura Night (light)\n   Install into <config>/themes as light-sakura-night.css */\n:root {\n  color-scheme: light;\n  --tv-bg: #fdf5f7;\n  --tv-fg: #2c1b26;\n  --tv-cur: #c2185b;\n  --tv-cur-ink: #fdf5f7;\n  --ansi0: #dcd2d6;\n  --ansi1: #be123c;\n  --ansi2: #3f7f4b;\n  --ansi3: #916a12;\n  --ansi4: #3b5bdb;\n  --ansi5: #9c27b0;\n  --ansi6: #0e7490;\n  --ansi7: #6b5c65;\n  --ansi8: #7a5f6e;\n  --ansi9: #ca3d5f;\n  --ansi10: #62966b;\n  --ansi11: #a5853d;\n  --ansi12: #5e79e1;\n  --ansi13: #ae4ebe;\n  --ansi14: #398da4;\n  --ansi15: #2c1b26;\n  --page: #fdf5f7;\n  --panel: #f6e7ec;\n  --bg-2: #f6e7ec;\n  --card: #ebdce1;\n  --raise: #e2d3d8;\n  --line: #d6c6cc;\n  --ink: #2c1b26;\n  --accent: #c2185b;\n  --accent-fill: #c2185b;\n  --ok: #3f7f4b;\n  --bad: #be123c;\n  --warn: #916a12;\n  --t1: #2c1b26;\n  --t2: #7a5f6e;\n  --t3: #97808c;\n  --t4: #b19ea8;\n  --omp-mdHeading: #9c27b0;\n  --omp-mdLink: #3b5bdb;\n  --omp-mdCode: #916a12;\n  --tk-keyword: #9c27b0;\n  --tk-string: #3f7f4b;\n  --tk-number: #916a12;\n  --tk-comment: #7a5f6e;\n  --tk-function: #3b5bdb;\n  --tk-type: #0e7490;\n  --tk-operator: #be123c;\n}\n"
+    "dark": "/* Tern theme · Sakura Night (dark)\n   Install into <config>/themes as dark-sakura-night.css */\n:root {\n  color-scheme: dark;\n  --tv-bg: #15101b;\n  --tv-fg: #f5e9f7;\n  --tv-cur: #ff8fb8;\n  --tv-cur-ink: #15101b;\n  --ansi0: #39333e;\n  --ansi1: #ff6b8a;\n  --ansi2: #9fe3a8;\n  --ansi3: #f5d78e;\n  --ansi4: #8aa9ff;\n  --ansi5: #e28cff;\n  --ansi6: #7fe3e0;\n  --ansi7: #b2a8b5;\n  --ansi8: #ad98b8;\n  --ansi9: #ff869f;\n  --ansi10: #b0e8b8;\n  --ansi11: #f7dea2;\n  --ansi12: #9fb8ff;\n  --ansi13: #e7a1ff;\n  --ansi14: #96e8e6;\n  --ansi15: #f5e9f7;\n  --page: #15101b;\n  --panel: #201829;\n  --bg-2: #201829;\n  --bg-1: #1b1422;\n  --bg-3: #15101b;\n  --bg-4: #2c2334;\n  --bg-5: #352d3e;\n  --bg-6: #3c3344;\n  --accent-ink: #f5e9f7;\n  --card: #2c2334;\n  --raise: #352d3e;\n  --line: #42394a;\n  --ink: #f5e9f7;\n  --accent: #ff8fb8;\n  --accent-fill: #ff8fb8;\n  --ok: #9fe3a8;\n  --bad: #ff6b8a;\n  --warn: #f5d78e;\n  --t1: #f5e9f7;\n  --t2: #ad98b8;\n  --t3: #8c7a95;\n  --t4: #6d5f76;\n  --omp-mdHeading: #e28cff;\n  --omp-mdLink: #8aa9ff;\n  --omp-mdCode: #f5d78e;\n  --tk-keyword: #e28cff;\n  --tk-string: #9fe3a8;\n  --tk-number: #f5d78e;\n  --tk-comment: #ad98b8;\n  --tk-function: #8aa9ff;\n  --tk-type: #7fe3e0;\n  --tk-operator: #ff6b8a;\n}\n",
+    "light": "/* Tern theme · Sakura Night (light)\n   Install into <config>/themes as light-sakura-night.css */\n:root {\n  color-scheme: light;\n  --tv-bg: #fdf5f7;\n  --tv-fg: #2c1b26;\n  --tv-cur: #c2185b;\n  --tv-cur-ink: #fdf5f7;\n  --ansi0: #dcd2d6;\n  --ansi1: #be123c;\n  --ansi2: #3f7f4b;\n  --ansi3: #916a12;\n  --ansi4: #3b5bdb;\n  --ansi5: #9c27b0;\n  --ansi6: #0e7490;\n  --ansi7: #6b5c65;\n  --ansi8: #7a5f6e;\n  --ansi9: #ca3d5f;\n  --ansi10: #62966b;\n  --ansi11: #a5853d;\n  --ansi12: #5e79e1;\n  --ansi13: #ae4ebe;\n  --ansi14: #398da4;\n  --ansi15: #2c1b26;\n  --page: #fdf5f7;\n  --panel: #f6e7ec;\n  --bg-2: #f6e7ec;\n  --bg-1: #faeef2;\n  --bg-3: #fdf5f7;\n  --bg-4: #ebdce1;\n  --bg-5: #e2d3d8;\n  --bg-6: #dccdd2;\n  --accent-ink: #2c1b26;\n  --card: #ebdce1;\n  --raise: #e2d3d8;\n  --line: #d6c6cc;\n  --ink: #2c1b26;\n  --accent: #c2185b;\n  --accent-fill: #c2185b;\n  --ok: #3f7f4b;\n  --bad: #be123c;\n  --warn: #916a12;\n  --t1: #2c1b26;\n  --t2: #7a5f6e;\n  --t3: #97808c;\n  --t4: #b19ea8;\n  --omp-mdHeading: #9c27b0;\n  --omp-mdLink: #3b5bdb;\n  --omp-mdCode: #916a12;\n  --tk-keyword: #9c27b0;\n  --tk-string: #3f7f4b;\n  --tk-number: #916a12;\n  --tk-comment: #7a5f6e;\n  --tk-function: #3b5bdb;\n  --tk-type: #0e7490;\n  --tk-operator: #be123c;\n}\n"
   },
   "palettes": {
     "dark": {
@@ -35,6 +35,12 @@
       "page": "#15101b",
       "panel": "#201829",
       "bg-2": "#201829",
+      "bg-1": "#1b1422",
+      "bg-3": "#15101b",
+      "bg-4": "#2c2334",
+      "bg-5": "#352d3e",
+      "bg-6": "#3c3344",
+      "accent-ink": "#f5e9f7",
       "card": "#2c2334",
       "raise": "#352d3e",
       "line": "#42394a",
@@ -83,6 +89,12 @@
       "page": "#fdf5f7",
       "panel": "#f6e7ec",
       "bg-2": "#f6e7ec",
+      "bg-1": "#faeef2",
+      "bg-3": "#fdf5f7",
+      "bg-4": "#ebdce1",
+      "bg-5": "#e2d3d8",
+      "bg-6": "#dccdd2",
+      "accent-ink": "#2c1b26",
       "card": "#ebdce1",
       "raise": "#e2d3d8",
       "line": "#d6c6cc",

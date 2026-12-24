@@ -22,7 +22,7 @@ const SORTS: { id: Sort; label: string }[] = [
 
 export function Wall() {
   const mode = useStore((s) => s.mode);
-  const [query, setQuery] = useState<Query>({ text: "", styles: [], sort: "popular", links: true });
+  const [query, setQuery] = useState<Query>({ text: "", styles: [], sort: "popular" });
   const [count, setCount] = useState(STEP);
   const [limit, setLimit] = useState(STRETCH);
   const settled = useDeferredValue(query);
@@ -103,9 +103,6 @@ export function Wall() {
               {label}
             </button>
           ))}
-          <button type="button" className="chip" aria-pressed={!query.links} onClick={() => change({ links: !query.links })}>
-            Ready to copy
-          </button>
         </div>
         <div className="sort" role="group" aria-label="Order">
           {SORTS.map(({ id, label }) => (
@@ -125,7 +122,7 @@ export function Wall() {
       {results.length === 0 ? (
         <div className="empty">
           <p>No {mode} theme matches that.</p>
-          <button type="button" className="button" onClick={() => setQuery({ text: "", styles: [], sort: "popular", links: true })}>
+          <button type="button" className="button" onClick={() => setQuery({ text: "", styles: [], sort: "popular" })}>
             Clear search and filters
           </button>
         </div>

@@ -1,11 +1,12 @@
 {
   "id": "arcs-05",
   "name": "Dither Live",
-  "author": "itisbryan",
+  "author": "Marve10s",
   "about": "",
   "license": "MIT",
-  "source": "https://github.com/fursonek/t3code-themes",
-  "added": "2026-11-14",
+  "source": "https://github.com/Marve10s/t3code-dotted-gradient/blob/main/themes/05-arcs.json",
+  "added": "2026-11-16",
+  "stars": 1,
   "css": {
     "dark": "dark-arcs-05.css"
   }

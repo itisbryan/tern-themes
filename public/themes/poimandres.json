@@ -7,7 +7,7 @@
   "license": "See source repository",
   "appearance": "dark",
   "css": {
-    "dark": "/* Poimandres · dark look for Tern. Save as dark-<name>.css in your Tern themes folder. */\n:root {\n  color-scheme: dark;\n  --tv-bg: #1b1e28;\n  --tv-fg: #a6accd;\n  --tv-cur: #5de4c7;\n  --tv-cur-ink: #1b1e28;\n  --tv-sel: #30354b;\n  --bg-1: #303340;\n  --bg-2: #1b1e28;\n  --bg-3: #1b1e28;\n  --bg-4: #21242f;\n  --bg-5: #262934;\n  --bg-6: #2b2e3a;\n  --t1: #a6accd;\n  --t2: #8085a4;\n  --t3: #8085a4;\n  --t4: #767c9d;\n  --ink: #a6accd;\n  --accent: #5de4c7;\n  --accent-ink: #5de4c7;\n  --accent-fill: #347f70;\n  --ok: #3ecf8e;\n  --ok-fill: #29855c;\n  --warn: #fffac2;\n  --warn-fill: #737156;\n  --bad: #d0679d;\n  --bad-fill: #a6537e;\n  --live: #a86af4;\n  --live-fill: #8756c4;\n  --ansi0: #343846;\n  --ansi1: #d0679d;\n  --ansi2: #3ecf8e;\n  --ansi3: #fffac2;\n  --ansi4: #5b8cff;\n  --ansi5: #c792ea;\n  --ansi6: #4fd2ee;\n  --ansi7: #878da9;\n  --ansi8: #8085a4;\n  --ansi9: #d985b1;\n  --ansi10: #65d9a5;\n  --ansi11: #fffbce;\n  --ansi12: #7ca3ff;\n  --ansi13: #d2a8ee;\n  --ansi14: #72dbf1;\n  --ansi15: #a6accd;\n  --tk-comment: #8085a4;\n  --tk-doc: #8085a4;\n  --tk-keyword: #c792ea;\n  --tk-function: #5b8cff;\n  --tk-macro: #c792ea;\n  --tk-variable: #a6accd;\n  --tk-property: #7ca3ff;\n  --tk-string: #3ecf8e;\n  --tk-escape: #fffac2;\n  --tk-number: #fffac2;\n  --tk-constant: #fffac2;\n  --tk-type: #4fd2ee;\n  --tk-tag: #d0679d;\n  --tk-heading: #c792ea;\n  --tk-link: #5b8cff;\n  --tk-operator: #d0679d;\n  --tk-punct: #8085a4;\n  --tk-inserted: #3ecf8e;\n  --tk-deleted: #d0679d;\n  --omp-mdHeading: #c792ea;\n  --omp-mdLink: #5b8cff;\n  --omp-mdCode: #fffac2;\n  --omp-mdQuote: #8085a4;\n  --omp-mdListBullet: #5de4c7;\n  --omp-syntaxKeyword: #c792ea;\n  --omp-syntaxString: #3ecf8e;\n  --omp-syntaxNumber: #fffac2;\n  --omp-syntaxFunction: #5b8cff;\n  --omp-syntaxType: #4fd2ee;\n  --omp-syntaxComment: #8085a4;\n  --omp-toolDiffAdded: #3ecf8e;\n  --omp-toolDiffRemoved: #d0679d;\n}\n"
+    "dark": "/* Poimandres · dark look for Tern. Save as dark-<name>.css in your Tern themes folder. */\n:root {\n  color-scheme: dark;\n  --tv-bg: #1b1e28;\n  --tv-fg: #a6accd;\n  --tv-cur: #5de4c7;\n  --tv-cur-ink: #1b1e28;\n  --tv-sel: #30354b;\n  --bg-1: #303340;\n  --bg-2: #1b1e28;\n  --bg-3: #1b1e28;\n  --bg-4: #21242f;\n  --bg-5: #262934;\n  --bg-6: #2b2e3a;\n  --t1: #a6accd;\n  --t2: #898eaa;\n  --t3: #898eaa;\n  --t4: #767c9d;\n  --ink: #a6accd;\n  --accent: #5de4c7;\n  --accent-ink: #5de4c7;\n  --accent-fill: #347f70;\n  --ok: #3ecf8e;\n  --ok-fill: #29855c;\n  --warn: #fffac2;\n  --warn-fill: #737156;\n  --bad: #d0679d;\n  --bad-fill: #a6537e;\n  --live: #a86af4;\n  --live-fill: #8756c4;\n  --ansi0: #343846;\n  --ansi1: #d0679d;\n  --ansi2: #3ecf8e;\n  --ansi3: #fffac2;\n  --ansi4: #5b8cff;\n  --ansi5: #c792ea;\n  --ansi6: #4fd2ee;\n  --ansi7: #878da9;\n  --ansi8: #898eaa;\n  --ansi9: #d985b1;\n  --ansi10: #65d9a5;\n  --ansi11: #fffbce;\n  --ansi12: #7ca3ff;\n  --ansi13: #d2a8ee;\n  --ansi14: #72dbf1;\n  --ansi15: #a6accd;\n  --tk-comment: #898eaa;\n  --tk-doc: #898eaa;\n  --tk-keyword: #c792ea;\n  --tk-function: #5b8cff;\n  --tk-macro: #c792ea;\n  --tk-variable: #a6accd;\n  --tk-property: #7ca3ff;\n  --tk-string: #3ecf8e;\n  --tk-escape: #fffac2;\n  --tk-number: #fffac2;\n  --tk-constant: #fffac2;\n  --tk-type: #4fd2ee;\n  --tk-tag: #d0679d;\n  --tk-heading: #c792ea;\n  --tk-link: #5b8cff;\n  --tk-operator: #d0679d;\n  --tk-punct: #898eaa;\n  --tk-inserted: #3ecf8e;\n  --tk-deleted: #d0679d;\n  --omp-mdHeading: #c792ea;\n  --omp-mdLink: #5b8cff;\n  --omp-mdCode: #fffac2;\n  --omp-mdQuote: #898eaa;\n  --omp-mdListBullet: #5de4c7;\n  --omp-syntaxKeyword: #c792ea;\n  --omp-syntaxString: #3ecf8e;\n  --omp-syntaxNumber: #fffac2;\n  --omp-syntaxFunction: #5b8cff;\n  --omp-syntaxType: #4fd2ee;\n  --omp-syntaxComment: #898eaa;\n  --omp-toolDiffAdded: #3ecf8e;\n  --omp-toolDiffRemoved: #d0679d;\n}\n"
   },
   "palettes": {
     "dark": {
@@ -23,8 +23,8 @@
       "bg-5": "#262934",
       "bg-6": "#2b2e3a",
       "t1": "#a6accd",
-      "t2": "#8085a4",
-      "t3": "#8085a4",
+      "t2": "#898eaa",
+      "t3": "#898eaa",
       "t4": "#767c9d",
       "ink": "#a6accd",
       "accent": "#5de4c7",
@@ -46,7 +46,7 @@
       "ansi5": "#c792ea",
       "ansi6": "#4fd2ee",
       "ansi7": "#878da9",
-      "ansi8": "#8085a4",
+      "ansi8": "#898eaa",
       "ansi9": "#d985b1",
       "ansi10": "#65d9a5",
       "ansi11": "#fffbce",
@@ -54,8 +54,8 @@
       "ansi13": "#d2a8ee",
       "ansi14": "#72dbf1",
       "ansi15": "#a6accd",
-      "tk-comment": "#8085a4",
-      "tk-doc": "#8085a4",
+      "tk-comment": "#898eaa",
+      "tk-doc": "#898eaa",
       "tk-keyword": "#c792ea",
       "tk-function": "#5b8cff",
       "tk-macro": "#c792ea",
@@ -70,20 +70,20 @@
       "tk-heading": "#c792ea",
       "tk-link": "#5b8cff",
       "tk-operator": "#d0679d",
-      "tk-punct": "#8085a4",
+      "tk-punct": "#898eaa",
       "tk-inserted": "#3ecf8e",
       "tk-deleted": "#d0679d",
       "omp-mdHeading": "#c792ea",
       "omp-mdLink": "#5b8cff",
       "omp-mdCode": "#fffac2",
-      "omp-mdQuote": "#8085a4",
+      "omp-mdQuote": "#898eaa",
       "omp-mdListBullet": "#5de4c7",
       "omp-syntaxKeyword": "#c792ea",
       "omp-syntaxString": "#3ecf8e",
       "omp-syntaxNumber": "#fffac2",
       "omp-syntaxFunction": "#5b8cff",
       "omp-syntaxType": "#4fd2ee",
-      "omp-syntaxComment": "#8085a4",
+      "omp-syntaxComment": "#898eaa",
       "omp-toolDiffAdded": "#3ecf8e",
       "omp-toolDiffRemoved": "#d0679d"
     }

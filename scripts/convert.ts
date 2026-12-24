@@ -1,7 +1,7 @@
 // Converts a T3 Code theme file into Tern CSS looks (dark and light), mapping T3's colour roles
 // onto Tern's theme variables. T3's own app CSS (which targets T3's DOM and background images) is
 // deliberately not carried over: Tern themes are CSS variables plus whatever rules apply to Tern.
-import { resolvePalettes } from "./upstream-engine/resolve.ts";
+import { looksLikeTheme, normalizeTheme, resolvePalettes } from "./upstream-engine/resolve.ts";
 import type { ThemeFile as T3ThemeFile } from "./upstream-engine/types.ts";
 import type { Mode } from "../src/engine/types.ts";
 
@@ -50,14 +50,16 @@ export const contrast = (a: string, b: string): number => {
 };
 export const inkOn = (paint: string, wish: string): string =>
   contrast(paint, wish) >= 4.5 ? wish : contrast(paint, "#000000") >= contrast(paint, "#ffffff") ? "#000000" : "#ffffff";
-/** Moves `color` toward white on a dark ground or black on a light one until `ratio` is met. */
+/** Moves `color` toward whichever of black or white contrasts the ground more until `ratio` is met. */
 const relight = (color: string, bg: string, ratio: number): string => {
   if (contrast(color, bg) >= ratio) return color;
-  const target = luminance(bg) < 0.45 ? "#ffffff" : "#000000";
+  const target = contrast(bg, "#ffffff") >= contrast(bg, "#000000") ? "#ffffff" : "#000000";
   let out = color;
   for (let i = 0; i < 40 && contrast(out, bg) < ratio; i++) out = mix(out, target, 0.07);
   return out;
 };
+/** True when the ground is dark enough that text on it should be light. */
+const isDarkGround = (hex: string): boolean => luminance(hex) < 0.18;
 
 const BLUE: Record<Mode, string> = { dark: "#5b8cff", light: "#2f5fd0" };
 const MAGENTA: Record<Mode, string> = { dark: "#c792ea", light: "#9333ea" };
@@ -81,15 +83,24 @@ export function convertLook(roles: Record<string, string>, mode: Mode, name: str
 
   const bg1 = raw("secondary", raw("surface", chrome));
   const bg2 = chrome;
-  const bg3 = tvBg;
+  // --bg-3 paints pane content. Keep it on the terminal ground when chrome and terminal
+  // share polarity, but on a light theme with a dark terminal it must stay light: Tern
+  // draws chat text in --t1 (relit for the light chrome), so a dark pane would hide it.
+  const bg3 = isDarkGround(tvBg) === isDarkGround(chrome) ? tvBg : chrome;
   const bg4 = raw("surface", chrome);
   const bg5 = raw("surfaceRaised", bg4);
   const bg6 = raw("surfaceOverlay", bg5);
 
-  const t1 = relight(raw("text", tvFg), bg2, 4.5);
-  const t2 = relight(raw("textMuted", raw("mutedForeground", bg2)), bg2, 4.5);
-  const t3 = relight(raw("secondaryLabel", raw("textMuted", bg2)), bg2, 4.5);
-  const t4 = relight(raw("placeholder", raw("textMuted", bg2)), bg2, 3);
+  const textGround = [bg2, bg4, bg3].filter((ground) => ground !== tvBg);
+  const relightText = (color: string, ratio: number): string => {
+    let out = color;
+    for (const ground of textGround) out = relight(out, ground, ratio);
+    return out;
+  };
+  const t1 = relightText(raw("text", tvFg), 4.5);
+  const t2 = relightText(raw("textMuted", raw("mutedForeground", bg2)), 4.5);
+  const t3 = relightText(raw("secondaryLabel", raw("textMuted", bg2)), 4.5);
+  const t4 = relightText(raw("placeholder", raw("textMuted", bg2)), 3);
 
   const accent = relight(raw("accent", BLUE[mode]), bg2, 3);
   const accentInk = relight(accent, bg2, 4.5);
@@ -123,7 +134,7 @@ export function convertLook(roles: Record<string, string>, mode: Mode, name: str
   const ansi15 = tvFg;
 
   const palette: Record<string, string> = {
-    "tv-bg": bg3,
+    "tv-bg": tvBg,
     "tv-fg": tvFg,
     "tv-cur": tvCur,
     "tv-cur-ink": inkOn(tvCur, tvBg),
@@ -211,7 +222,10 @@ export type ConvertedTheme = {
 
 /** Every look a T3 theme file defines, as Tern CSS. */
 export function convertTheme(theme: T3Theme): ConvertedTheme {
-  const resolved = resolvePalettes(theme as unknown as T3ThemeFile);
+  // Themes-folder files may leave out `version`, `id` and `colors`; normalizeTheme fills
+  // them from canvas/accent so resolvePalettes can lay them out like any other theme.
+  const file = looksLikeTheme(theme) ? normalizeTheme(theme as Record<string, unknown>, theme.id ?? "") : theme;
+  const resolved = resolvePalettes(file as unknown as T3ThemeFile);
   const css: Partial<Record<Mode, string>> = {};
   for (const mode of ["dark", "light"] as Mode[]) {
     const roles = resolved[mode];
