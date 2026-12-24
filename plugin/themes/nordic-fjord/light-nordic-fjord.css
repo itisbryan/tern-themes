@@ -1,0 +1,51 @@
+/* Tern theme · Nordic Fjord (light)
+   Install into <config>/themes as light-nordic-fjord.css */
+:root {
+  color-scheme: light;
+  --tv-bg: #f2f6fa;
+  --tv-fg: #152334;
+  --tv-cur: #0369a1;
+  --tv-cur-ink: #f2f6fa;
+  --ansi0: #cfd4da;
+  --ansi1: #be123c;
+  --ansi2: #1f7a52;
+  --ansi3: #836300;
+  --ansi4: #1d4ed8;
+  --ansi5: #6d28d9;
+  --ansi6: #0e7490;
+  --ansi7: #57626f;
+  --ansi8: #5b6f83;
+  --ansi9: #ca3d5f;
+  --ansi10: #479271;
+  --ansi11: #997f2e;
+  --ansi12: #466edf;
+  --ansi13: #874fe0;
+  --ansi14: #398da4;
+  --ansi15: #152334;
+  --page: #f2f6fa;
+  --panel: #e6edf5;
+  --bg-2: #e6edf5;
+  --card: #dbe2ea;
+  --raise: #d1d9e2;
+  --line: #c5cdd6;
+  --ink: #152334;
+  --accent: #0369a1;
+  --accent-fill: #0369a1;
+  --ok: #1f7a52;
+  --bad: #be123c;
+  --warn: #836300;
+  --t1: #152334;
+  --t2: #5b6f83;
+  --t3: #7c8d9d;
+  --t4: #9aa8b5;
+  --omp-mdHeading: #6d28d9;
+  --omp-mdLink: #1d4ed8;
+  --omp-mdCode: #836300;
+  --tk-keyword: #6d28d9;
+  --tk-string: #1f7a52;
+  --tk-number: #836300;
+  --tk-comment: #5b6f83;
+  --tk-function: #1d4ed8;
+  --tk-type: #0e7490;
+  --tk-operator: #be123c;
+}

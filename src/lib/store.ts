@@ -55,7 +55,7 @@ function paint() {
   for (const [name, value] of Object.entries(colors)) root.style.setProperty(name, value);
   root.style.colorScheme = mode;
   document.querySelector('meta[name="theme-color"]')?.setAttribute("content", colors["--canvas"]);
-  document.title = state.open ? `${theme.name} for T3 Code | ${SITE_NAME}` : SITE_NAME;
+  document.title = state.open ? `${theme.name} for Tern | ${SITE_NAME}` : SITE_NAME;
   clearTimeout(save);
   save = setTimeout(() => {
     localStorage.setItem("wear", JSON.stringify({ slug: state.worn, mode, colors }));
@@ -63,7 +63,7 @@ function paint() {
   }, 400);
 }
 
-const FIRST_LOOKS = ["pacman", "nyx", "skirk", "aurora-blue", "golden-spring", "t3-clawd", "acid-wave"];
+const FIRST_LOOKS = ["aurora-drift", "koi-pond", "sakura-night", "neon-alley", "golden-hour", "nordic-fjord", "ember-dusk", "mono-ink"];
 
 function readPath(): string | null {
   const rest = location.pathname.slice(BASE.length);

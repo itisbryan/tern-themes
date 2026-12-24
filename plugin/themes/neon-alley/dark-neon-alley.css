@@ -1,0 +1,51 @@
+/* Tern theme · Neon Alley (dark)
+   Install into <config>/themes as dark-neon-alley.css */
+:root {
+  color-scheme: dark;
+  --tv-bg: #0a0714;
+  --tv-fg: #f0e9ff;
+  --tv-cur: #22d3ee;
+  --tv-cur-ink: #0a0714;
+  --ansi0: #2f2b3a;
+  --ansi1: #ff4d8d;
+  --ansi2: #5ef2a0;
+  --ansi3: #f9e75e;
+  --ansi4: #5b8cff;
+  --ansi5: #ff5cf0;
+  --ansi6: #35f2ff;
+  --ansi7: #aba5b9;
+  --ansi8: #9b8ebc;
+  --ansi9: #ff6da2;
+  --ansi10: #7bf4b1;
+  --ansi11: #faeb7b;
+  --ansi12: #79a1ff;
+  --ansi13: #ff79f3;
+  --ansi14: #59f4ff;
+  --ansi15: #f0e9ff;
+  --page: #0a0714;
+  --panel: #120d24;
+  --bg-2: #120d24;
+  --card: #1e1930;
+  --raise: #28233a;
+  --line: #363047;
+  --ink: #f0e9ff;
+  --accent: #22d3ee;
+  --accent-fill: #22d3ee;
+  --ok: #5ef2a0;
+  --bad: #ff4d8d;
+  --warn: #f9e75e;
+  --t1: #f0e9ff;
+  --t2: #9b8ebc;
+  --t3: #7b7097;
+  --t4: #5e5575;
+  --omp-mdHeading: #ff5cf0;
+  --omp-mdLink: #5b8cff;
+  --omp-mdCode: #f9e75e;
+  --tk-keyword: #ff5cf0;
+  --tk-string: #5ef2a0;
+  --tk-number: #f9e75e;
+  --tk-comment: #9b8ebc;
+  --tk-function: #5b8cff;
+  --tk-type: #35f2ff;
+  --tk-operator: #ff4d8d;
+}

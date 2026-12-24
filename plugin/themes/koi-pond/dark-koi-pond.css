@@ -1,0 +1,51 @@
+/* Tern theme · Koi Pond (dark)
+   Install into <config>/themes as dark-koi-pond.css */
+:root {
+  color-scheme: dark;
+  --tv-bg: #071716;
+  --tv-fg: #e5f6f2;
+  --tv-cur: #ff7a59;
+  --tv-cur-ink: #071716;
+  --ansi0: #2b3b39;
+  --ansi1: #ff6b6b;
+  --ansi2: #86d993;
+  --ansi3: #f2c14e;
+  --ansi4: #5fb3d9;
+  --ansi5: #d99be8;
+  --ansi6: #5fe0d0;
+  --ansi7: #a2b3b0;
+  --ansi8: #88aba5;
+  --ansi9: #ff8686;
+  --ansi10: #9ce0a6;
+  --ansi11: #f4cc6e;
+  --ansi12: #7cc1e0;
+  --ansi13: #e0adec;
+  --ansi14: #7ce6d8;
+  --ansi15: #e5f6f2;
+  --page: #071716;
+  --panel: #0c2321;
+  --bg-2: #0c2321;
+  --card: #182f2c;
+  --raise: #223836;
+  --line: #2f4542;
+  --ink: #e5f6f2;
+  --accent: #ff7a59;
+  --accent-fill: #ff7a59;
+  --ok: #86d993;
+  --bad: #ff6b6b;
+  --warn: #f2c14e;
+  --t1: #e5f6f2;
+  --t2: #88aba5;
+  --t3: #6c8a86;
+  --t4: #526d69;
+  --omp-mdHeading: #d99be8;
+  --omp-mdLink: #5fb3d9;
+  --omp-mdCode: #f2c14e;
+  --tk-keyword: #d99be8;
+  --tk-string: #86d993;
+  --tk-number: #f2c14e;
+  --tk-comment: #88aba5;
+  --tk-function: #5fb3d9;
+  --tk-type: #5fe0d0;
+  --tk-operator: #ff6b6b;
+}

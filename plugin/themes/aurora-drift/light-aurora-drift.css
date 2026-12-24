@@ -1,0 +1,51 @@
+/* Tern theme · Aurora Drift (light)
+   Install into <config>/themes as light-aurora-drift.css */
+:root {
+  color-scheme: light;
+  --tv-bg: #f3f8fb;
+  --tv-fg: #132433;
+  --tv-cur: #0b7d73;
+  --tv-cur-ink: #f3f8fb;
+  --ansi0: #cfd6db;
+  --ansi1: #c4375c;
+  --ansi2: #2b7a53;
+  --ansi3: #8a6200;
+  --ansi4: #2563eb;
+  --ansi5: #9333ea;
+  --ansi6: #067a97;
+  --ansi7: #56646f;
+  --ansi8: #567084;
+  --ansi9: #cf5b79;
+  --ansi10: #519272;
+  --ansi11: #9f7e2e;
+  --ansi12: #4c7fef;
+  --ansi13: #a658ee;
+  --ansi14: #3392aa;
+  --ansi15: #132433;
+  --page: #f3f8fb;
+  --panel: #e8f2f7;
+  --bg-2: #e8f2f7;
+  --card: #dce7ec;
+  --raise: #d3dde3;
+  --line: #c6d1d8;
+  --ink: #132433;
+  --accent: #0b7d73;
+  --accent-fill: #0b7d73;
+  --ok: #2b7a53;
+  --bad: #c4375c;
+  --warn: #8a6200;
+  --t1: #132433;
+  --t2: #567084;
+  --t3: #798e9e;
+  --t4: #98a9b6;
+  --omp-mdHeading: #9333ea;
+  --omp-mdLink: #2563eb;
+  --omp-mdCode: #8a6200;
+  --tk-keyword: #9333ea;
+  --tk-string: #2b7a53;
+  --tk-number: #8a6200;
+  --tk-comment: #567084;
+  --tk-function: #2563eb;
+  --tk-type: #067a97;
+  --tk-operator: #c4375c;
+}

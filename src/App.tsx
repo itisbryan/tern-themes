@@ -6,8 +6,8 @@ import { Icon } from "./components/Icon.tsx";
 import { Maker } from "./components/Maker.tsx";
 import { Wall } from "./components/Wall.tsx";
 import { REPO_URL } from "./lib/config.ts";
-import { useStore } from "./lib/store.ts";
-import { catalog, findTheme } from "./lib/themes.ts";
+import { getState, setState, useStore } from "./lib/store.ts";
+import { catalog, findTheme, strip } from "./lib/themes.ts";
 
 export function App({ sweep }: { sweep: boolean }) {
   const open = useStore((s) => s.open);
@@ -19,6 +19,17 @@ export function App({ sweep }: { sweep: boolean }) {
       if ((event.key === "/" && !typing) || (event.key.toLowerCase() === "k" && (event.metaKey || event.ctrlKey))) {
         event.preventDefault();
         focusSearch();
+        return;
+      }
+      // Omarchy-style: T flips to the next theme, and the whole page wears it.
+      if (event.key.toLowerCase() === "t" && !typing && !event.metaKey && !event.ctrlKey && !event.altKey) {
+        if ((event.target as HTMLElement).closest("[role=slider]")) return;
+        event.preventDefault();
+        const { mode, worn } = getState();
+        const list = strip(mode);
+        if (list.length === 0) return;
+        const at = Math.max(0, list.findIndex((t) => t.slug === worn));
+        setState({ worn: list[(at + 1) % list.length]!.slug });
       }
     };
     addEventListener("keydown", keys);
@@ -47,19 +58,19 @@ function Footer() {
   return (
     <footer className="footer">
       <p>
-        This is an unofficial community project. It is not affiliated with, endorsed by, or
-        maintained by T3 Tools, Inc.
+        This is an unofficial community project for Tern. It is not affiliated with, endorsed by, or
+        maintained by Stencil.
       </p>
       <p>
         {catalog.themes.length.toLocaleString("en")} themes from {catalog.repos} sources, last
         checked {catalog.updated}. Themes belong to their authors and keep their own licences.
-        Previews run in a copy of the T3 Code window, so small details can differ from the app.
+        Previews run in a copy of the Tern window, so small details can differ from the app.
       </p>
       <p className="footer-links">
         <a href={REPO_URL} target="_blank" rel="noreferrer">Source code</a>
-        <a href="https://github.com/pingdotgg/t3code" target="_blank" rel="noreferrer">T3 Code</a>
-        <a href="https://t3themes.com" target="_blank" rel="noreferrer">t3themes.com</a>
-        <a href="https://github.com/pingdotgg/t3code/blob/main/docs/user/appearance.md" target="_blank" rel="noreferrer">Theme docs</a>
+        <a href="https://docs.stencil.so/tern" target="_blank" rel="noreferrer">Tern docs</a>
+        <a href="https://docs.stencil.so/tern/guides/themes" target="_blank" rel="noreferrer">Theme docs</a>
+        <a href="https://github.com/fursonek/t3code-themes" target="_blank" rel="noreferrer">Inspired by T3Code Themes</a>
       </p>
     </footer>
   );

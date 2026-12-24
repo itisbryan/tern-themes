@@ -11,9 +11,9 @@ function put(html: string, pattern: RegExp, value: string): string {
 
 /** The site's HTML with the title, description and picture of one theme. */
 export function themePage(shell: string, theme: CatalogTheme, site: string): string {
-  const title = escape(`${theme.name} for T3 Code | T3Code Themes`);
+  const title = escape(`${theme.name} for Tern | Tern Themes`);
   const text = escape(
-    `${theme.name} by ${theme.author}, an open-source theme for T3 Code. Try it on in your browser, then copy it.`,
+    `${theme.name} by ${theme.author}, an open-source theme for Tern. Try it on in your browser, then copy it.`,
   );
   const mode = theme.modes.dark ? "dark" : "light";
   let html = put(shell, /<title>[^<]*<\/title>/, `<title>${title}</title>`);

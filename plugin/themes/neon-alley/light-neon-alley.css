@@ -1,0 +1,51 @@
+/* Tern theme · Neon Alley (light)
+   Install into <config>/themes as light-neon-alley.css */
+:root {
+  color-scheme: light;
+  --tv-bg: #f6f2ff;
+  --tv-fg: #1c1433;
+  --tv-cur: #7c3aed;
+  --tv-cur-ink: #f6f2ff;
+  --ansi0: #d3cede;
+  --ansi1: #b123c2;
+  --ansi2: #0f766e;
+  --ansi3: #946100;
+  --ansi4: #2563eb;
+  --ansi5: #a21caf;
+  --ansi6: #06708b;
+  --ansi7: #5d5770;
+  --ansi8: #6c5f87;
+  --ansi9: #bf4bcd;
+  --ansi10: #3a8f88;
+  --ansi11: #a77d2e;
+  --ansi12: #4c7fef;
+  --ansi13: #b345bd;
+  --ansi14: #338aa0;
+  --ansi15: #1c1433;
+  --page: #f6f2ff;
+  --panel: #ebe3ff;
+  --bg-2: #ebe3ff;
+  --card: #e0d8f4;
+  --raise: #d6ceeb;
+  --line: #cac2de;
+  --ink: #1c1433;
+  --accent: #7c3aed;
+  --accent-fill: #7c3aed;
+  --ok: #0f766e;
+  --bad: #b123c2;
+  --warn: #946100;
+  --t1: #1c1433;
+  --t2: #6c5f87;
+  --t3: #8a7fa1;
+  --t4: #a69db9;
+  --omp-mdHeading: #a21caf;
+  --omp-mdLink: #2563eb;
+  --omp-mdCode: #946100;
+  --tk-keyword: #a21caf;
+  --tk-string: #0f766e;
+  --tk-number: #946100;
+  --tk-comment: #6c5f87;
+  --tk-function: #2563eb;
+  --tk-type: #06708b;
+  --tk-operator: #b123c2;
+}

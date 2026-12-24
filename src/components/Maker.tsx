@@ -1,19 +1,18 @@
-import { useEffect, useMemo, useState } from "react";
-import type { Mode, ThemeFile } from "../engine/types.ts";
+import { useMemo, useState } from "react";
+import type { Mode } from "../engine/types.ts";
+import { composeTheme } from "../engine/tern.ts";
 import { REPO_URL } from "../lib/config.ts";
-import { CopyButton } from "./CopyButton.tsx";
+import { copyText } from "./CopyButton.tsx";
 import { Icon } from "./Icon.tsx";
 import { PreviewWindow } from "./PreviewWindow.tsx";
 
-type Engine = typeof import("../engine/resolve.ts");
-
 const PAIRS: [string, string][] = [
-  ["#0f1420", "#ff8a5c"],
-  ["#1b1026", "#5ce1c6"],
-  ["#f3efe4", "#b3261e"],
-  ["#0c1f1a", "#f2c14e"],
-  ["#eaf1fb", "#3b4ad8"],
-  ["#22161a", "#ff7aa8"],
+  ["#0b1420", "#7dd3fc"],
+  ["#15101b", "#ff8fb8"],
+  ["#f7f4ec", "#b3261e"],
+  ["#071716", "#ff7a59"],
+  ["#f3f8fb", "#0d9488"],
+  ["#1b1210", "#f59e0b"],
 ];
 
 const lightness = (hex: string) => {
@@ -24,28 +23,28 @@ const lightness = (hex: string) => {
 export function Maker() {
   const [name, setName] = useState("My theme");
   const [pair, setPair] = useState(PAIRS[0]!);
-  const [engine, setEngine] = useState<Engine | null>(null);
+  const [copied, setCopied] = useState(false);
   const [canvas, accent] = pair;
   const mode: Mode = lightness(canvas) < 0.5 ? "dark" : "light";
+  const made = useMemo(() => composeTheme(name.trim() || "My theme", canvas, accent, mode), [name, canvas, accent, mode]);
 
-  useEffect(() => {
-    void import("../engine/resolve.ts").then(setEngine);
-  }, []);
-
-  const file: ThemeFile = useMemo(() => {
-    const label = name.trim() || "My theme";
-    const id = label.normalize("NFKD").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 48);
-    return { version: 1, id: id || "my-theme", name: label, appearance: mode, canvas, accent, colors: { canvas, accent } };
-  }, [name, mode, canvas, accent]);
-  const palette = useMemo(() => engine?.resolvePalettes(file)[mode], [engine, file, mode]);
+  const copy = async () => {
+    try {
+      await copyText(made.css);
+      setCopied(true);
+      setTimeout(() => setCopied(false), 2200);
+    } catch (error) {
+      alert((error as Error).message);
+    }
+  };
 
   return (
     <section className="make" id="make" aria-labelledby="make-title">
       <div className="make-text">
         <h2 id="make-title">Two colours make a theme</h2>
         <p>
-          T3 Code works out the other 59 from a background and an accent. Pick yours, watch the
-          window, and copy the result.
+          Tern themes are CSS. Pick a background and an accent, watch the Tern window, and copy the
+          result as a ready-to-drop theme file.
         </p>
         <div className="make-fields">
           <label className="field">
@@ -74,13 +73,27 @@ export function Maker() {
           ))}
         </div>
         <div className="actions">
-          <CopyButton text={() => `${JSON.stringify(file, null, 2)}\n`} />
+          <button type="button" className="button primary" data-copied={copied || undefined} onClick={copy}>
+            <span className="swap">
+              <Icon name="copy" />
+              <Icon name="check" />
+            </span>
+            <span className="swap">
+              <span>Copy {made.file}</span>
+              <span>Copied</span>
+            </span>
+          </button>
+          <a className="button" href={REPO_URL} target="_blank" rel="noreferrer">
+            <Icon name="external-link" />
+            Share it
+          </a>
         </div>
         <div className="share">
           <h3>Share it here</h3>
           <p>
-            Put the file in a public GitHub repository with an open licence and the
-            topic <code>t3code-theme</code>. The catalog looks for new themes every day.
+            Add a folder under <code>plugin/themes/</code> with <code>theme.json</code>, a dark and
+            a light CSS file, and a background image, then open a pull request. The catalog picks
+            new themes up on the next build.
           </p>
           <p>
             Own a theme here and want it changed or gone?{" "}
@@ -89,7 +102,7 @@ export function Maker() {
         </div>
       </div>
       <div className="make-window">
-        {palette ? <PreviewWindow palette={palette} mode={mode} /> : <div className="window" style={{ aspectRatio: "1280 / 800" }} />}
+        <PreviewWindow palette={made.palette} mode={mode} />
       </div>
     </section>
   );

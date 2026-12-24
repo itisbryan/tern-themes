@@ -2,7 +2,8 @@ import { memo, useRef, useState } from "react";
 import type { CatalogTheme, Mode } from "../engine/types.ts";
 import { shotUrl, themePath } from "../lib/config.ts";
 import { openTheme, wearVariables } from "../lib/store.ts";
-import { inkOn, modeFor, wearOf } from "../lib/themes.ts";
+import { inkOn } from "../engine/tern.ts";
+import { modeFor, wearOf } from "../lib/themes.ts";
 import { stillness } from "../lib/transition.ts";
 import { Icon } from "./Icon.tsx";
 import { PreviewWindow } from "./PreviewWindow.tsx";
@@ -14,7 +15,7 @@ export const Tile = memo(function Tile({ theme, mode }: { theme: CatalogTheme; m
   const wear = wearOf(theme, mode);
   const [live, setLive] = useState<"off" | "on" | "leaving">("off");
   const timer = useRef<ReturnType<typeof setTimeout>>(undefined);
-  const style = { ...wearVariables(wear), "--paint": wear.accent, "--ink": inkOn(wear.accent, wear.canvas) } as React.CSSProperties;
+  const style = { ...wearVariables(wear), "--paint": wear.canvas, "--ink": inkOn(wear.canvas, wear.text) } as React.CSSProperties;
 
   if (!theme.hosted) {
     return (
@@ -27,7 +28,7 @@ export const Tile = memo(function Tile({ theme, mode }: { theme: CatalogTheme; m
           ))}
         </span>
         <span className="tile-out">
-          Open on {theme.repo === "t3themes.com" ? "t3themes.com" : "GitHub"}
+          Open on GitHub
           <Icon name="external-link" size={14} />
         </span>
       </a>
@@ -35,7 +36,7 @@ export const Tile = memo(function Tile({ theme, mode }: { theme: CatalogTheme; m
   }
 
   const enter = () => {
-    if (!theme.animated || !canHover.matches || stillness.matches) return;
+    if (!canHover.matches || stillness.matches) return;
     clearTimeout(timer.current);
     if (live === "leaving") setLive("on");
     else timer.current = setTimeout(() => setLive("on"), 260);
@@ -69,7 +70,7 @@ export const Tile = memo(function Tile({ theme, mode }: { theme: CatalogTheme; m
       <span className="tile-by">by {theme.author}</span>
       <span className="tile-shot" data-shot={theme.slug}>
         <img src={shotUrl(theme.slug, shown)} alt="" loading="lazy" decoding="async" width={880} height={550} />
-        {live === "off" ? null : <PreviewWindow theme={theme} mode={mode} working poster className={live} />}
+        {live === "off" ? null : <PreviewWindow theme={theme} mode={mode} poster className={live} />}
       </span>
     </a>
   );

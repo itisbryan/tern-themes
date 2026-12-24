@@ -1,0 +1,51 @@
+/* Tern theme · Ember Dusk (light)
+   Install into <config>/themes as light-ember-dusk.css */
+:root {
+  color-scheme: light;
+  --tv-bg: #fbf3ec;
+  --tv-fg: #2a1a13;
+  --tv-cur: #c2410c;
+  --tv-cur-ink: #fbf3ec;
+  --ansi0: #dad0c9;
+  --ansi1: #b91c1c;
+  --ansi2: #4d7c0f;
+  --ansi3: #9a5d00;
+  --ansi4: #1d4ed8;
+  --ansi5: #a21caf;
+  --ansi6: #0e7490;
+  --ansi7: #695b54;
+  --ansi8: #795e50;
+  --ansi9: #c64545;
+  --ansi10: #6d943a;
+  --ansi11: #ac7a2e;
+  --ansi12: #466edf;
+  --ansi13: #b345bd;
+  --ansi14: #398da4;
+  --ansi15: #2a1a13;
+  --page: #fbf3ec;
+  --panel: #f4e7da;
+  --bg-2: #f4e7da;
+  --card: #e9dccf;
+  --raise: #e0d3c6;
+  --line: #d4c6ba;
+  --ink: #2a1a13;
+  --accent: #c2410c;
+  --accent-fill: #c2410c;
+  --ok: #4d7c0f;
+  --bad: #b91c1c;
+  --warn: #9a5d00;
+  --t1: #2a1a13;
+  --t2: #795e50;
+  --t3: #967f72;
+  --t4: #b09d92;
+  --omp-mdHeading: #a21caf;
+  --omp-mdLink: #1d4ed8;
+  --omp-mdCode: #9a5d00;
+  --tk-keyword: #a21caf;
+  --tk-string: #4d7c0f;
+  --tk-number: #9a5d00;
+  --tk-comment: #795e50;
+  --tk-function: #1d4ed8;
+  --tk-type: #0e7490;
+  --tk-operator: #b91c1c;
+}

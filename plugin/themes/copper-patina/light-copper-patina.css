@@ -1,0 +1,51 @@
+/* Tern theme · Copper Patina (light)
+   Install into <config>/themes as light-copper-patina.css */
+:root {
+  color-scheme: light;
+  --tv-bg: #f4f1e9;
+  --tv-fg: #1d2a2b;
+  --tv-cur: #a34a24;
+  --tv-cur-ink: #f4f1e9;
+  --ansi0: #d2d1cb;
+  --ansi1: #b02a37;
+  --ansi2: #2d7a5a;
+  --ansi3: #836000;
+  --ansi4: #1d5f8a;
+  --ansi5: #7e3f8f;
+  --ansi6: #0e7490;
+  --ansi7: #5e6664;
+  --ansi8: #5a6b68;
+  --ansi9: #be505b;
+  --ansi10: #539278;
+  --ansi11: #997d2e;
+  --ansi12: #467c9f;
+  --ansi13: #9562a3;
+  --ansi14: #398da4;
+  --ansi15: #1d2a2b;
+  --page: #f4f1e9;
+  --panel: #e9e3d6;
+  --bg-2: #e9e3d6;
+  --card: #ded9cd;
+  --raise: #d5d1c5;
+  --line: #c8c5bb;
+  --ink: #1d2a2b;
+  --accent: #a34a24;
+  --accent-fill: #a34a24;
+  --ok: #2d7a5a;
+  --bad: #b02a37;
+  --warn: #836000;
+  --t1: #1d2a2b;
+  --t2: #5a6b68;
+  --t3: #7c8884;
+  --t4: #9ba39e;
+  --omp-mdHeading: #7e3f8f;
+  --omp-mdLink: #1d5f8a;
+  --omp-mdCode: #836000;
+  --tk-keyword: #7e3f8f;
+  --tk-string: #2d7a5a;
+  --tk-number: #836000;
+  --tk-comment: #5a6b68;
+  --tk-function: #1d5f8a;
+  --tk-type: #0e7490;
+  --tk-operator: #b02a37;
+}

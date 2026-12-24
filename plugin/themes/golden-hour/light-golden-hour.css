@@ -1,0 +1,51 @@
+/* Tern theme · Golden Hour (light)
+   Install into <config>/themes as light-golden-hour.css */
+:root {
+  color-scheme: light;
+  --tv-bg: #fff7ed;
+  --tv-fg: #2c1c10;
+  --tv-cur: #b45309;
+  --tv-cur-ink: #fff7ed;
+  --ansi0: #ddd4ca;
+  --ansi1: #b91c1c;
+  --ansi2: #4d7c0f;
+  --ansi3: #9a5d00;
+  --ansi4: #1d4ed8;
+  --ansi5: #a21caf;
+  --ansi6: #0e7490;
+  --ansi7: #6b5e52;
+  --ansi8: #7d614a;
+  --ansi9: #c64545;
+  --ansi10: #6d943a;
+  --ansi11: #ac7a2e;
+  --ansi12: #466edf;
+  --ansi13: #b345bd;
+  --ansi14: #398da4;
+  --ansi15: #2c1c10;
+  --page: #fff7ed;
+  --panel: #f8ead8;
+  --bg-2: #f8ead8;
+  --card: #eddfcd;
+  --raise: #e4d5c4;
+  --line: #d7c9b8;
+  --ink: #2c1c10;
+  --accent: #b45309;
+  --accent-fill: #b45309;
+  --ok: #4d7c0f;
+  --bad: #b91c1c;
+  --warn: #9a5d00;
+  --t1: #2c1c10;
+  --t2: #7d614a;
+  --t3: #9a826e;
+  --t4: #b4a08e;
+  --omp-mdHeading: #a21caf;
+  --omp-mdLink: #1d4ed8;
+  --omp-mdCode: #9a5d00;
+  --tk-keyword: #a21caf;
+  --tk-string: #4d7c0f;
+  --tk-number: #9a5d00;
+  --tk-comment: #7d614a;
+  --tk-function: #1d4ed8;
+  --tk-type: #0e7490;
+  --tk-operator: #b91c1c;
+}

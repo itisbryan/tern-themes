@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { getState, openTheme, setState, useStore } from "../lib/store.ts";
-import { findTheme, loadTheme, strip } from "../lib/themes.ts";
+import { findTheme, loadTheme, modeFor, strip } from "../lib/themes.ts";
 import { stillness } from "../lib/transition.ts";
 import { CopyButton } from "./CopyButton.tsx";
 import { Icon } from "./Icon.tsx";
@@ -93,11 +93,11 @@ export function Hero({ sweep }: { sweep: boolean }) {
           by <a href={`https://github.com/${theme.author}`} target="_blank" rel="noreferrer">{theme.author}</a>
         </p>
         <p className="hero-lead">
-          Drag along the strip to try on {themes.length.toLocaleString("en")} {mode} themes for T3 Code.
-          When one feels right, copy it.
+          Drag along the strip to try on {themes.length.toLocaleString("en")} {mode} themes for Tern.
+          When one feels right, copy it. Press <kbd>T</kbd> to flip through them.
         </p>
         <div className="actions">
-          <CopyButton theme={theme} />
+          <CopyButton theme={theme} mode={modeFor(theme, mode)} />
           <button
             type="button"
             className="button"

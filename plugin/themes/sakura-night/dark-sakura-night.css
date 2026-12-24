@@ -1,0 +1,51 @@
+/* Tern theme · Sakura Night (dark)
+   Install into <config>/themes as dark-sakura-night.css */
+:root {
+  color-scheme: dark;
+  --tv-bg: #15101b;
+  --tv-fg: #f5e9f7;
+  --tv-cur: #ff8fb8;
+  --tv-cur-ink: #15101b;
+  --ansi0: #39333e;
+  --ansi1: #ff6b8a;
+  --ansi2: #9fe3a8;
+  --ansi3: #f5d78e;
+  --ansi4: #8aa9ff;
+  --ansi5: #e28cff;
+  --ansi6: #7fe3e0;
+  --ansi7: #b2a8b5;
+  --ansi8: #ad98b8;
+  --ansi9: #ff869f;
+  --ansi10: #b0e8b8;
+  --ansi11: #f7dea2;
+  --ansi12: #9fb8ff;
+  --ansi13: #e7a1ff;
+  --ansi14: #96e8e6;
+  --ansi15: #f5e9f7;
+  --page: #15101b;
+  --panel: #201829;
+  --bg-2: #201829;
+  --card: #2c2334;
+  --raise: #352d3e;
+  --line: #42394a;
+  --ink: #f5e9f7;
+  --accent: #ff8fb8;
+  --accent-fill: #ff8fb8;
+  --ok: #9fe3a8;
+  --bad: #ff6b8a;
+  --warn: #f5d78e;
+  --t1: #f5e9f7;
+  --t2: #ad98b8;
+  --t3: #8c7a95;
+  --t4: #6d5f76;
+  --omp-mdHeading: #e28cff;
+  --omp-mdLink: #8aa9ff;
+  --omp-mdCode: #f5d78e;
+  --tk-keyword: #e28cff;
+  --tk-string: #9fe3a8;
+  --tk-number: #f5d78e;
+  --tk-comment: #ad98b8;
+  --tk-function: #8aa9ff;
+  --tk-type: #7fe3e0;
+  --tk-operator: #ff6b8a;
+}

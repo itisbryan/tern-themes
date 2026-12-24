@@ -1,0 +1,51 @@
+/* Tern theme · Moss & Stone (dark)
+   Install into <config>/themes as dark-moss-stone.css */
+:root {
+  color-scheme: dark;
+  --tv-bg: #0e1410;
+  --tv-fg: #e8f0e6;
+  --tv-cur: #a3d977;
+  --tv-cur-ink: #0e1410;
+  --ansi0: #313732;
+  --ansi1: #e67373;
+  --ansi2: #8fd18f;
+  --ansi3: #e0c86a;
+  --ansi4: #7ea6d9;
+  --ansi5: #c497d9;
+  --ansi6: #74d1c3;
+  --ansi7: #a7aea6;
+  --ansi8: #96a995;
+  --ansi9: #eb8c8c;
+  --ansi10: #a3d9a3;
+  --ansi11: #e6d285;
+  --ansi12: #95b6e0;
+  --ansi13: #cfaae0;
+  --ansi14: #8dd9ce;
+  --ansi15: #e8f0e6;
+  --page: #0e1410;
+  --panel: #161f18;
+  --bg-2: #161f18;
+  --card: #222a23;
+  --raise: #2b342d;
+  --line: #384039;
+  --ink: #e8f0e6;
+  --accent: #a3d977;
+  --accent-fill: #a3d977;
+  --ok: #8fd18f;
+  --bad: #e67373;
+  --warn: #e0c86a;
+  --t1: #e8f0e6;
+  --t2: #96a995;
+  --t3: #788878;
+  --t4: #5d6a5d;
+  --omp-mdHeading: #c497d9;
+  --omp-mdLink: #7ea6d9;
+  --omp-mdCode: #e0c86a;
+  --tk-keyword: #c497d9;
+  --tk-string: #8fd18f;
+  --tk-number: #e0c86a;
+  --tk-comment: #96a995;
+  --tk-function: #7ea6d9;
+  --tk-type: #74d1c3;
+  --tk-operator: #e67373;
+}

@@ -11,12 +11,12 @@ const STEP = 36;
 const STRETCH = STEP * 4;
 const STYLES: { id: Style; label: string }[] = [
   { id: "animated", label: "Animated" },
-  { id: "art", label: "With artwork" },
+  { id: "art", label: "With wallpaper" },
   { id: "plain", label: "Colours only" },
   { id: "both", label: "Dark and light" },
 ];
 const SORTS: { id: Sort; label: string }[] = [
-  { id: "popular", label: "Popular" },
+  { id: "popular", label: "Featured" },
   { id: "new", label: "New" },
   { id: "color", label: "By colour" },
   { id: "name", label: "A to Z" },

@@ -2,7 +2,7 @@ import interUrl from "@fontsource-variable/inter/files/inter-latin-wght-normal.w
 import { useEffect, useRef, useState } from "react";
 import type { CatalogTheme, Mode, Palette } from "../engine/types.ts";
 import { fileUrl, shotUrl } from "../lib/config.ts";
-import { loadedNow, loadTheme, modeFor, roughPalette, wearOf } from "../lib/themes.ts";
+import { loadedNow, loadTheme, modeFor, paletteOf } from "../lib/themes.ts";
 import appCss from "../preview/app.css?raw";
 import { applyPreview, PREVIEW_HEIGHT, PREVIEW_WIDTH, previewDocument } from "../preview/document.ts";
 
@@ -21,7 +21,6 @@ const drawable = (doc: Document, image: string | undefined) => {
 
 type Props = {
   mode: Mode;
-  working?: boolean;
   gliding?: boolean;
   /** Show the still picture until the live window has the theme on. */
   poster?: boolean;
@@ -32,7 +31,7 @@ type Props = {
   | { theme?: undefined; palette: Palette }
 );
 
-export function PreviewWindow({ theme, palette, mode, working = false, gliding = false, poster = false, className = "" }: Props) {
+export function PreviewWindow({ theme, palette, mode, gliding = false, poster = false, className = "" }: Props) {
   const box = useRef<HTMLDivElement>(null);
   const frame = useRef<HTMLIFrameElement>(null);
   const [ready, setReady] = useState(false);
@@ -69,8 +68,8 @@ export function PreviewWindow({ theme, palette, mode, working = false, gliding =
         mode: shown,
         palette: colors,
         css,
-        image: css ? image : undefined,
-        working,
+        image,
+        opacity: theme?.opacity,
       });
     if (!theme) {
       put(palette, "");
@@ -79,19 +78,20 @@ export function PreviewWindow({ theme, palette, mode, working = false, gliding =
     const show = () => drawable(doc, image).then(() => current && setDressed(slug));
     const now = loadedNow(slug);
     if (now && !gliding) {
-      put(now.palettes[shown]!, now.file.css ?? "");
+      put(now.file.palettes[shown] ?? paletteOf(theme, mode), now.file.css[shown] ?? "");
       void show();
       return () => {
         current = false;
       };
     }
-    put(now?.palettes[shown] ?? roughPalette(wearOf(theme, mode)), "");
+    // While dragging, the catalog's own palette paints at once; the CSS render comes after a beat.
+    put(paletteOf(theme, mode), now?.file.css[shown] ?? "");
     if (gliding) return;
     const timer = setTimeout(() => {
       loadTheme(slug).then(
         (full) => {
           if (!current) return;
-          put(full.palettes[shown]!, full.file.css ?? "");
+          put(full.file.palettes[shown] ?? paletteOf(theme, mode), full.file.css[shown] ?? "");
           void show();
         },
         () => {
@@ -103,7 +103,7 @@ export function PreviewWindow({ theme, palette, mode, working = false, gliding =
       current = false;
       clearTimeout(timer);
     };
-  }, [ready, theme, slug, palette, mode, shown, working, gliding]);
+  }, [ready, theme, slug, palette, mode, shown, gliding]);
 
   return (
     <div

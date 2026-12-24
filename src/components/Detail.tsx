@@ -1,28 +1,28 @@
 import { useEffect, useMemo, useState } from "react";
-import { THEME_COLOR_ROLES } from "../engine/t3code/themePalettes.ts";
 import type { CatalogTheme } from "../engine/types.ts";
 import { BASE, fileUrl, shotUrl } from "../lib/config.ts";
 import { closeTheme, openTheme, setMode, toast, useStore } from "../lib/store.ts";
-import { loadTheme, modeFor, similar, strip, type LoadedTheme } from "../lib/themes.ts";
-import { copyText, CopyButton } from "./CopyButton.tsx";
+import { loadTheme, modeFor, paletteOf, similar, strip, type LoadedTheme } from "../lib/themes.ts";
+import { copyText, CopyButton, lookFile } from "./CopyButton.tsx";
 import { Icon } from "./Icon.tsx";
 import { NamePlate } from "./NamePlate.tsx";
 import { PreviewWindow } from "./PreviewWindow.tsx";
 import { Tile } from "./Tile.tsx";
 
-const readable = (role: string) => role.replace(/([A-Z])/g, " $1").toLowerCase();
-const cssSize = (chars: number) =>
-  chars === 0 ? "None, colours only" : chars < 1000 ? `${chars} characters` : `${Math.round(chars / 1000)} KB`;
+const SWATCH_KEYS = [
+  "tv-bg", "panel", "card", "tv-fg", "t2", "t3", "accent", "accent-fill", "ok", "warn", "bad",
+  "ansi1", "ansi2", "ansi3", "ansi4", "ansi5", "ansi6", "ansi7",
+];
+const readable = (key: string) => key.replace(/-/g, " ");
 
 export function Detail({ theme }: { theme: CatalogTheme }) {
   const mode = useStore((s) => s.mode);
   const shown = modeFor(theme, mode);
-  const [working, setWorking] = useState(false);
   const [full, setFull] = useState<LoadedTheme | null>(null);
-  const [role, setRole] = useState<string | null>(null);
+  const [key, setKey] = useState<string | null>(null);
   // Two full rows of the grid, whatever its width.
   const near = useMemo(() => similar(theme, mode, Math.max(4, Math.floor(innerWidth / 340) * 2)), [theme, mode]);
-  const palette = full?.palettes[shown];
+  const palette = full?.file.palettes[shown] ?? paletteOf(theme, mode);
   const list = strip(shown);
   const at = list.indexOf(theme);
   const step = (by: number) => openTheme(list[(at + by + list.length) % list.length]!.slug);
@@ -30,10 +30,13 @@ export function Detail({ theme }: { theme: CatalogTheme }) {
   useEffect(() => {
     let current = true;
     setFull(null);
-    setRole(null);
+    setKey(null);
     loadTheme(theme.slug).then((loaded) => current && setFull(loaded), () => {});
     // The arrows lead to these two, so have their pictures at hand.
-    for (const by of [-1, 1]) new Image().src = shotUrl(list[(at + by + list.length) % list.length]!.slug, shown);
+    for (const by of [-1, 1]) {
+      const next = list[(at + by + list.length) % list.length]!;
+      new Image().src = shotUrl(next.slug, modeFor(next, shown));
+    }
     return () => {
       current = false;
     };
@@ -80,7 +83,7 @@ export function Detail({ theme }: { theme: CatalogTheme }) {
 
       <div className="detail-main">
         <div className="detail-window" data-shot={theme.slug}>
-          <PreviewWindow key={theme.slug} theme={theme} mode={mode} working={working} poster />
+          <PreviewWindow key={theme.slug} theme={theme} mode={mode} poster />
         </div>
         <aside>
           <p className="hero-by">
@@ -88,7 +91,7 @@ export function Detail({ theme }: { theme: CatalogTheme }) {
           </p>
           {theme.about ? <p className="about">{theme.about}</p> : null}
           <div className="actions">
-            <CopyButton theme={theme} />
+            <CopyButton theme={theme} mode={shown} />
             <a className="button" href={fileUrl(`${theme.slug}.json`)} download={`${theme.slug}.json`}>
               <Icon name="download" />
               Download
@@ -104,22 +107,11 @@ export function Detail({ theme }: { theme: CatalogTheme }) {
               ]}
               onChange={(next, from) => setMode(next as "dark" | "light", from)}
             />
-            <Pair
-              label="Agent"
-              value={working ? "working" : "idle"}
-              options={[
-                { id: "idle", label: "Idle" },
-                { id: "working", label: "Working" },
-              ]}
-              onChange={(next) => setWorking(next === "working")}
-            />
           </div>
           <dl className="facts">
-            <div><dt>Custom CSS</dt><dd>{cssSize(theme.css)}</dd></div>
-            {theme.animated ? (
-              <div><dt>Motion</dt><dd>{theme.calm ? "Yes, stops with reduced motion" : "Yes, ignores reduced motion"}</dd></div>
-            ) : null}
-            <div><dt>Licence</dt><dd><a href={`${BASE}licenses/${theme.repo.replace("/", "--")}.txt`} target="_blank" rel="noreferrer">{theme.license}</a></dd></div>
+            <div><dt>Custom CSS</dt><dd>{theme.css === 0 ? "None, colours only" : `${(theme.css / 1000).toFixed(1)} KB`}</dd></div>
+            {theme.image ? <div><dt>Wallpaper</dt><dd>{theme.animated ? "Animated GIF" : "Still image"} · {theme.opacity}% opacity</dd></div> : null}
+            <div><dt>Licence</dt><dd>{theme.license ?? "See source"}</dd></div>
             <div><dt>Source</dt><dd><a href={theme.url} target="_blank" rel="noreferrer">{theme.repo}</a></dd></div>
           </dl>
         </aside>
@@ -127,14 +119,14 @@ export function Detail({ theme }: { theme: CatalogTheme }) {
 
       <section className="palette" aria-label="Colours">
         <p className="palette-now" aria-live="polite">
-          {role && palette ? (
-            <><b>{readable(role)}</b> {palette[role as keyof typeof palette]}</>
+          {key && palette ? (
+            <><b>{readable(key)}</b> {palette[key]}</>
           ) : (
-            "Every colour in the theme. Select one to copy it."
+            "The colours this theme sets. Select one to copy it."
           )}
         </p>
-        <div className="palette-band" onPointerLeave={() => setRole(null)}>
-          {THEME_COLOR_ROLES.map((name, i) => {
+        <div className="palette-band" onPointerLeave={() => setKey(null)}>
+          {SWATCH_KEYS.map((name, i) => {
             const value = palette?.[name];
             return (
               <button
@@ -142,8 +134,8 @@ export function Detail({ theme }: { theme: CatalogTheme }) {
                 type="button"
                 aria-label={`Copy ${readable(name)}${value ? `, ${value}` : ""}`}
                 style={{ background: value ?? "var(--raised)", "--i": i } as React.CSSProperties}
-                onPointerEnter={() => setRole(name)}
-                onFocus={() => setRole(name)}
+                onPointerEnter={() => setKey(name)}
+                onFocus={() => setKey(name)}
                 onClick={() =>
                   value && copyText(value).then(() => toast("Colour copied", `${readable(name)} is ${value}`), (error: Error) => toast("Colour not copied", error.message))
                 }
@@ -154,20 +146,15 @@ export function Detail({ theme }: { theme: CatalogTheme }) {
       </section>
 
       <section className="install">
-        <h2>Add it to T3 Code</h2>
-        {theme.image ? (
-          <ol>
-            <li>Download <a href={fileUrl(`${theme.slug}.json`)} download={`${theme.slug}.json`}>the theme</a> and <a href={fileUrl(theme.image)} download={theme.image}>its background image</a>. Keep both file names.</li>
-            <li>Move both files to <code>.t3/userdata/themes</code> in your home folder.</li>
-            <li>In T3 Code, open Settings, then Appearance, and choose {full?.file.name ?? theme.name}.</li>
-          </ol>
-        ) : (
-          <ol>
-            <li>Copy the theme with the button above.</li>
-            <li>In T3 Code, open Settings, then Appearance, and choose Add theme.</li>
-            <li>Paste, then select Add theme.</li>
-          </ol>
-        )}
+        <h2>Add it to Tern</h2>
+        <ol>
+          <li>Download <a href={fileUrl(`${theme.slug}.json`)} download={`${theme.slug}.json`}>the theme</a> or copy the {shown} CSS above.</li>
+          <li>Save it as <code>{lookFile(theme, shown)}</code> in Tern's themes folder: Settings › Advanced › Themes folder (usually <code>~/Library/Application Support/Tern/themes</code>).</li>
+          {theme.image ? (
+            <li>For the wallpaper, copy its URL from <a href={fileUrl(theme.image)} download={theme.image}>this file</a> into Settings › Appearance › Background, or point the source at any local image, GIF, video or folder.</li>
+          ) : null}
+          <li>In Tern, open <strong>Change theme…</strong> (⌃⌘T) or Settings › Appearance and choose {full?.file.name ?? theme.name}.</li>
+        </ol>
       </section>
 
       <section className="near">

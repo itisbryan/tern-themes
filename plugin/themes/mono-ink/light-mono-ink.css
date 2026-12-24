@@ -1,0 +1,51 @@
+/* Tern theme · Mono Ink (light)
+   Install into <config>/themes as light-mono-ink.css */
+:root {
+  color-scheme: light;
+  --tv-bg: #f7f4ec;
+  --tv-fg: #141414;
+  --tv-cur: #171717;
+  --tv-cur-ink: #f7f4ec;
+  --ansi0: #d3d0c9;
+  --ansi1: #b3261e;
+  --ansi2: #3f6d2f;
+  --ansi3: #7f5f00;
+  --ansi4: #254e8a;
+  --ansi5: #7a3b8a;
+  --ansi6: #1b6f6b;
+  --ansi7: #585755;
+  --ansi8: #68635b;
+  --ansi9: #c14d47;
+  --ansi10: #628754;
+  --ansi11: #967c2e;
+  --ansi12: #4c6e9f;
+  --ansi13: #925e9f;
+  --ansi14: #448986;
+  --ansi15: #141414;
+  --page: #f7f4ec;
+  --panel: #ece7dc;
+  --bg-2: #ece7dc;
+  --card: #e0dbd1;
+  --raise: #d6d2c8;
+  --line: #c9c5bc;
+  --ink: #141414;
+  --accent: #171717;
+  --accent-fill: #171717;
+  --ok: #3f6d2f;
+  --bad: #b3261e;
+  --warn: #7f5f00;
+  --t1: #141414;
+  --t2: #68635b;
+  --t3: #87837b;
+  --t4: #a4a098;
+  --omp-mdHeading: #7a3b8a;
+  --omp-mdLink: #254e8a;
+  --omp-mdCode: #7f5f00;
+  --tk-keyword: #7a3b8a;
+  --tk-string: #3f6d2f;
+  --tk-number: #7f5f00;
+  --tk-comment: #68635b;
+  --tk-function: #254e8a;
+  --tk-type: #1b6f6b;
+  --tk-operator: #b3261e;
+}

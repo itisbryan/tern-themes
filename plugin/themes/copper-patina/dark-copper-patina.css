@@ -1,0 +1,51 @@
+/* Tern theme · Copper Patina (dark)
+   Install into <config>/themes as dark-copper-patina.css */
+:root {
+  color-scheme: dark;
+  --tv-bg: #0d1718;
+  --tv-fg: #e9f2ef;
+  --tv-cur: #e8966a;
+  --tv-cur-ink: #0d1718;
+  --ansi0: #303a3a;
+  --ansi1: #ef7a6f;
+  --ansi2: #7fc8a9;
+  --ansi3: #e8c170;
+  --ansi4: #7faec9;
+  --ansi5: #c79ac7;
+  --ansi6: #6ad1c5;
+  --ansi7: #a7b0af;
+  --ansi8: #92a9a4;
+  --ansi9: #f29289;
+  --ansi10: #96d2b8;
+  --ansi11: #eccc8a;
+  --ansi12: #96bdd3;
+  --ansi13: #d1acd1;
+  --ansi14: #85d9cf;
+  --ansi15: #e9f2ef;
+  --page: #0d1718;
+  --panel: #142425;
+  --bg-2: #142425;
+  --card: #202f30;
+  --raise: #293939;
+  --line: #364545;
+  --ink: #e9f2ef;
+  --accent: #e8966a;
+  --accent-fill: #e8966a;
+  --ok: #7fc8a9;
+  --bad: #ef7a6f;
+  --warn: #e8c170;
+  --t1: #e9f2ef;
+  --t2: #92a9a4;
+  --t3: #758985;
+  --t4: #5a6c69;
+  --omp-mdHeading: #c79ac7;
+  --omp-mdLink: #7faec9;
+  --omp-mdCode: #e8c170;
+  --tk-keyword: #c79ac7;
+  --tk-string: #7fc8a9;
+  --tk-number: #e8c170;
+  --tk-comment: #92a9a4;
+  --tk-function: #7faec9;
+  --tk-type: #6ad1c5;
+  --tk-operator: #ef7a6f;
+}

@@ -1,0 +1,21 @@
+{
+  "id": "aurora-drift",
+  "name": "Aurora Drift",
+  "author": "itisbryan",
+  "about": "Polar teal and violet ribbons over deep navy, with a frost-white daylight twin.",
+  "license": "MIT",
+  "added": "2026-12-24",
+  "order": 1,
+  "background": "background.gif",
+  "opacity": 48,
+  "interval": 15,
+  "shuffle": true,
+  "crossfade": true,
+  "fade_ms": 1400,
+  "css": {
+    "dark": "dark-aurora-drift.css",
+    "light": "light-aurora-drift.css"
+  },
+  "appearance": "both",
+  "image": "background.gif"
+}

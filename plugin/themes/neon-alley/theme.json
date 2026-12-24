@@ -1,0 +1,21 @@
+{
+  "id": "neon-alley",
+  "name": "Neon Alley",
+  "author": "itisbryan",
+  "about": "Electric cyan, hot magenta and violet gridlines — a late-night arcade street.",
+  "license": "MIT",
+  "added": "2026-12-24",
+  "order": 7,
+  "background": "background.jpg",
+  "opacity": 52,
+  "interval": 15,
+  "shuffle": true,
+  "crossfade": true,
+  "fade_ms": 1400,
+  "css": {
+    "dark": "dark-neon-alley.css",
+    "light": "light-neon-alley.css"
+  },
+  "appearance": "both",
+  "image": "background.jpg"
+}

@@ -1,0 +1,5 @@
+palette "Switch theme"
+key Enter
+wait 200
+key Enter
+wait 1500

@@ -1,0 +1,21 @@
+{
+  "id": "copper-patina",
+  "name": "Copper Patina",
+  "author": "itisbryan",
+  "about": "Warm copper against oxidized verdigris, like a weathered observatory dome.",
+  "license": "MIT",
+  "added": "2026-12-24",
+  "order": 8,
+  "background": "background.jpg",
+  "opacity": 46,
+  "interval": 15,
+  "shuffle": true,
+  "crossfade": true,
+  "fade_ms": 1400,
+  "css": {
+    "dark": "dark-copper-patina.css",
+    "light": "light-copper-patina.css"
+  },
+  "appearance": "both",
+  "image": "background.jpg"
+}

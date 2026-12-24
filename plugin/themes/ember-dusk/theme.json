@@ -1,0 +1,21 @@
+{
+  "id": "ember-dusk",
+  "name": "Ember Dusk",
+  "author": "itisbryan",
+  "about": "Charcoal, burnt orange and cooling plum — campfire light after the sun drops.",
+  "license": "MIT",
+  "added": "2026-12-24",
+  "order": 2,
+  "background": "background.jpg",
+  "opacity": 46,
+  "interval": 15,
+  "shuffle": true,
+  "crossfade": true,
+  "fade_ms": 1400,
+  "css": {
+    "dark": "dark-ember-dusk.css",
+    "light": "light-ember-dusk.css"
+  },
+  "appearance": "both",
+  "image": "background.jpg"
+}

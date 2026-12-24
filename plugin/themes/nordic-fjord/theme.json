@@ -1,0 +1,21 @@
+{
+  "id": "nordic-fjord",
+  "name": "Nordic Fjord",
+  "author": "itisbryan",
+  "about": "Steel-blue water and cold mist, balanced by bright snow daylight.",
+  "license": "MIT",
+  "added": "2026-12-24",
+  "order": 5,
+  "background": "background.jpg",
+  "opacity": 46,
+  "interval": 15,
+  "shuffle": true,
+  "crossfade": true,
+  "fade_ms": 1400,
+  "css": {
+    "dark": "dark-nordic-fjord.css",
+    "light": "light-nordic-fjord.css"
+  },
+  "appearance": "both",
+  "image": "background.jpg"
+}

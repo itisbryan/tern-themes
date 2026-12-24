@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import type { CatalogTheme } from "../engine/types.ts";
+import type { CatalogTheme, Mode } from "../engine/types.ts";
 import { toast } from "../lib/store.ts";
 import { loadTheme } from "../lib/themes.ts";
 import { Icon } from "./Icon.tsx";
@@ -21,20 +21,30 @@ export async function copyText(text: string) {
   }
 }
 
-export function CopyButton({ theme, text }: { theme?: CatalogTheme; text?: () => string }) {
+/** The CSS file name Tern reads a look from: `dark-<theme>.css` or `light-<theme>.css`. */
+export const lookFile = (theme: CatalogTheme, mode: Mode) => `${mode}-${theme.slug}.css`;
+/** The CSS Tern loads for a look, with a one-line install hint at the top. */
+export async function lookCss(theme: CatalogTheme, mode: Mode): Promise<string> {
+  const loaded = await loadTheme(theme.slug);
+  const css = loaded.file.css[mode];
+  if (!css) throw new Error(`${theme.name} has no ${mode} look.`);
+  return `/* ${theme.name} (${mode}) for Tern. Save as ${lookFile(theme, mode)} in your Tern themes folder. */\n${css}`;
+}
+
+export function CopyButton({ theme, mode }: { theme: CatalogTheme; mode: Mode }) {
   const [copied, setCopied] = useState(false);
   useEffect(() => {
     if (!copied) return;
     const timer = setTimeout(() => setCopied(false), 2200);
     return () => clearTimeout(timer);
   }, [copied]);
-  useEffect(() => setCopied(false), [theme]);
+  useEffect(() => setCopied(false), [theme, mode]);
 
   const copy = async () => {
     try {
-      await copyText(theme ? (await loadTheme(theme.slug)).text : text!());
+      await copyText(await lookCss(theme, mode));
       setCopied(true);
-      toast("Theme copied", "In T3 Code, open Settings, Appearance, Add theme and paste it.");
+      toast("Theme copied", `Save it as ${lookFile(theme, mode)} in your Tern themes folder, then pick ${theme.name} in Settings › Appearance.`);
     } catch (error) {
       toast("Theme not copied", `${(error as Error).message} Try the download instead.`);
     }

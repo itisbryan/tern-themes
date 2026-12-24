@@ -7,7 +7,7 @@ import { themePage } from "./page.ts";
 
 const root = path.resolve(import.meta.dirname, "..");
 const dist = path.join(root, "dist");
-const base = process.env.BASE_PATH ?? "/t3code-themes/";
+const base = process.env.BASE_PATH ?? "/tern-themes/";
 /** Such as https://name.github.io. Pictures in shared links need a full address. */
 const origin = (process.env.SITE_ORIGIN ?? "").replace(/\/$/, "");
 
@@ -27,13 +27,13 @@ await writeFile(path.join(dist, "404.html"), shell);
 // The built files contain other people's code and fonts, so their licences ship with them.
 const notices = await Promise.all(
   [
-    "src/engine/t3code/LICENSE",
     "node_modules/lucide-static/LICENSE",
     "node_modules/@fontsource-variable/mona-sans/LICENSE",
     "node_modules/@fontsource-variable/inter/LICENSE",
     "node_modules/react/LICENSE",
   ].map(async (file) => `${file}\n\n${await readFile(path.join(root, file), "utf8")}`),
 );
+await mkdir(path.join(dist, "licenses"), { recursive: true });
 await writeFile(path.join(dist, "licenses/site.txt"), notices.join("\n\n----\n\n"));
 if (origin) {
   const urls = ["", ...hosted.map((theme) => `t/${theme.slug}/`)].map((at) => `<url><loc>${origin}${base}${at}</loc></url>`);

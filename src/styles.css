@@ -196,7 +196,7 @@ kbd { display: grid; place-items: center; min-width: 22px; height: 22px; margin-
 .palette { margin-top: clamp(40px, 7vh, 84px); view-timeline: --palette; }
 .palette-now { min-height: 1.5em; margin-bottom: 12px; color: var(--muted); }
 .palette-now b { color: var(--text); font-weight: 600; }
-.palette-band { display: flex; height: 132px; border-radius: 14px; overflow: clip; box-shadow: 0 0 0 1px var(--line); }
+.palette-band { display: flex; height: 132px; background: var(--surface); border-radius: 14px; overflow: clip; box-shadow: 0 0 0 1px var(--line); }
 .palette-band button { flex: 1 1 0; min-width: 0; transition: flex-grow 0.4s var(--out); }
 .palette-band button:hover, .palette-band button:focus-visible { flex-grow: 9; }
 .palette-band button:focus-visible { outline-offset: -4px; }
@@ -287,3 +287,6 @@ h3 { font-size: 1.125rem; font-weight: 640; }
   *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
   :root[data-ready] { transition: none; }
 }
+
+/* The hero's inline key hint: the header's search kbd is a block chip, not an inline key. */
+.hero-lead kbd { display: inline-grid; min-width: 20px; height: 20px; margin: 0 4px; padding: 0 5px; font-size: 0.8em; vertical-align: 0.08em; background: var(--raised); box-shadow: inset 0 0 0 1px var(--line); }

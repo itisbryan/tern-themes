@@ -1,0 +1,51 @@
+/* Tern theme · Golden Hour (dark)
+   Install into <config>/themes as dark-golden-hour.css */
+:root {
+  color-scheme: dark;
+  --tv-bg: #1b1210;
+  --tv-fg: #fcefe2;
+  --tv-cur: #f59e0b;
+  --tv-cur-ink: #1b1210;
+  --ansi0: #3f3532;
+  --ansi1: #ff6b6b;
+  --ansi2: #a7c957;
+  --ansi3: #ffd166;
+  --ansi4: #7fb7e6;
+  --ansi5: #dd9bdc;
+  --ansi6: #7adfd4;
+  --ansi7: #b9ada3;
+  --ansi8: #c2a18e;
+  --ansi9: #ff8686;
+  --ansi10: #b7d375;
+  --ansi11: #ffd982;
+  --ansi12: #96c4eb;
+  --ansi13: #e3ade2;
+  --ansi14: #92e5dc;
+  --ansi15: #fcefe2;
+  --page: #1b1210;
+  --panel: #2a1a14;
+  --bg-2: #2a1a14;
+  --card: #36261f;
+  --raise: #3f2f29;
+  --line: #4c3c35;
+  --ink: #fcefe2;
+  --accent: #f59e0b;
+  --accent-fill: #f59e0b;
+  --ok: #a7c957;
+  --bad: #ff6b6b;
+  --warn: #ffd166;
+  --t1: #fcefe2;
+  --t2: #c2a18e;
+  --t3: #9d8272;
+  --t4: #7c6559;
+  --omp-mdHeading: #dd9bdc;
+  --omp-mdLink: #7fb7e6;
+  --omp-mdCode: #ffd166;
+  --tk-keyword: #dd9bdc;
+  --tk-string: #a7c957;
+  --tk-number: #ffd166;
+  --tk-comment: #c2a18e;
+  --tk-function: #7fb7e6;
+  --tk-type: #7adfd4;
+  --tk-operator: #ff6b6b;
+}

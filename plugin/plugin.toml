@@ -1,0 +1,7 @@
+schema = 1
+id = "tern-themes"
+name = "Tern Themes"
+version = "0.1.0"
+description = "Community themes with wallpapers: switch a look and its background together."
+icon = "palette"
+window = "window.luau"

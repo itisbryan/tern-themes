@@ -1,0 +1,21 @@
+{
+  "id": "mono-ink",
+  "name": "Mono Ink",
+  "author": "itisbryan",
+  "about": "Warm graphite and paper white with one vermilion seal — almost colourless, fully readable.",
+  "license": "MIT",
+  "added": "2026-12-24",
+  "order": 10,
+  "background": "background.jpg",
+  "opacity": 40,
+  "interval": 15,
+  "shuffle": true,
+  "crossfade": true,
+  "fade_ms": 1400,
+  "css": {
+    "dark": "dark-mono-ink.css",
+    "light": "light-mono-ink.css"
+  },
+  "appearance": "both",
+  "image": "background.jpg"
+}
